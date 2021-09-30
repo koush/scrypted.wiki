@@ -27,5 +27,5 @@ Start troubleshooting either by console or gui
 dns-sd -Z _hap._tcp local. first on a wired computer and then on a wireless computer, if the result differ then there is still a problem getting mdns traffic between the networks :(
 ![enable dns-sd screenshot](https://scrypted.jorgen.net/img/ui4_dnssd.png)
 
-2. Gui, best tool I found is [Discovery](https://apps.apple.com/app/discovery-dns-sd-browser/id1381004916?mt=12) available booth on macos and ios
+2. Gui, best tool I found is [Discovery](https://apps.apple.com/app/discovery-dns-sd-browser/id1381004916?mt=12) available both on macOS and iOS
 ![enable Discovery screenshot](https://scrypted.jorgen.net/img/ui5_discovery.png)
