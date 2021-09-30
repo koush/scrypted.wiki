@@ -17,7 +17,7 @@ Last but not least, go to "Settings"->"Services" and choose the "MDNS" tab and a
 
 ![enable multicast dns](https://scrypted.jorgen.net/img/ui3b_multicastdns.png)
 
-But wait, you are using VLAN's to segment your network, then there is some more to do :), I borrowed a few links from ui-forum:
+But wait, if you don't want to enable MDNS and get everything reflected everywhere you can do a more granular setup, I borrowed a few links from ui-forum:
 * [Basic IoT VLAN Setup](https://www.reddit.com/r/Ubiquiti/comments/gpyude/basic_iot_vlan_setup_discussion/)
 * [My current IoT VLAN Firewall Rules](https://www.reddit.com/r/Ubiquiti/comments/glp6kp/compare_your_iot_vlan_firewall_rules_to_mine/)
 * [Apple TV / AirPlay-Specific Settings](https://www.reddit.com/r/Ubiquiti/comments/gu2yox/iot_vlan_settings_specific_to_airplay_apple_tv/)
