@@ -11,7 +11,7 @@ LAN to WLAN Multicast and Broadcast Data" is not checked!
 ![unblock lan to wlan multicast](https://scrypted.jorgen.net/img/ui2_blockmulticast.png)
 
 Then make sure that "Enable multicast enhancement (IGMPv3)" is checked, and then save again.
-[enable igmp v3](https://scrypted.jorgen.net/img/ui3_igmpv3.png)
+![enable igmp v3](https://scrypted.jorgen.net/img/ui3_igmpv3.png)
 
 But wait, you are using VLAN's to segment your network, then there is some more to do :), I borrowed a few links from ui-forum:
 * [Basic IoT VLAN Setup](https://www.reddit.com/r/Ubiquiti/comments/gpyude/basic_iot_vlan_setup_discussion/)
