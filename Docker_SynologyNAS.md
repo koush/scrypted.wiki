@@ -5,3 +5,6 @@ Start Docker and select "Registry" search for scrypted, select koush/scrypted an
 
 When the docker image is downloaded, select it and press "Launch"
 ![Picture of launch-page](https://scrypted.jorgen.net/img/2_launch.png)
+
+It will show the general settings, please press "Advanced Settings"
+![Picture of launch-page](https://scrypted.jorgen.net/img/3_general_settings.png)
