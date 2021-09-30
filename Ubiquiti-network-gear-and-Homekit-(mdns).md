@@ -14,6 +14,7 @@ Then make sure that "Enable multicast enhancement (IGMPv3)" is checked, and then
 ![enable igmp v3](https://scrypted.jorgen.net/img/ui3_igmpv3.png)
 
 Last but not least, go to "Settings"->"Services" and choose the "MDNS" tab and activate "Enable Multicast DNS" and "Apply Changes"
+
 ![enable multicast dns](https://scrypted.jorgen.net/img/ui3b_multicastdns.png)
 
 But wait, you are using VLAN's to segment your network, then there is some more to do :), I borrowed a few links from ui-forum:
