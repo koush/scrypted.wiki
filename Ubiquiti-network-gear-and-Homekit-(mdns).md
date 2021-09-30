@@ -25,7 +25,7 @@ And now, if I still can't add my Scrypted bridge?
 Start troubleshooting either by console or gui
 1. Console, if you are running macos or windows with itunes installed you can use dns-sd tool and run: 
 dns-sd -Z _hap._tcp local. first on a wired computer and then on a wireless computer, if the result differ then there is still a problem getting mdns traffic between the networks :(
-[enable dns-sd screenshot](https://scrypted.jorgen.net/img/ui4_dnssd.png)
+![enable dns-sd screenshot](https://scrypted.jorgen.net/img/ui4_dnssd.png)
 
 2. Gui, best tool I found is [Discovery](https://apps.apple.com/app/discovery-dns-sd-browser/id1381004916?mt=12) available booth on macos and ios
-[enable Discovery screenshot](https://scrypted.jorgen.net/img/ui5_discovery.png)
+![enable Discovery screenshot](https://scrypted.jorgen.net/img/ui5_discovery.png)
