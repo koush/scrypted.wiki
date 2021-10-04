@@ -13,3 +13,5 @@ You can use either cameras with built in motion alerts (Unifi, Hikvision, Amcres
 9. Wait for Home to add the camera.
 10. Tap on the camera.
 11. Tap on the gear at the top of the screen to go to camera settings in Home, and set recording options for Home and Away.
+
+You may not see the recording timeline immediately, or for some time. If you had triggered motion and nothing recorded, HomeKit decided the motion wasn't worth recording. Set your HomeKit Recording Options > More Options to "Any Motion is Detected" when testing.
