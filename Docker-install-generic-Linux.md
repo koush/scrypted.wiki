@@ -38,6 +38,8 @@ See https://docs.docker.com/compose/install/ for instructions.
 ## Step 2: Create Docker Compose Manifest
 
 After ensuring Docker Compose is installed create a new file named `docker-compose.yml` that contains the following:
+It is best to create this docker-compose.yml file in a newly created Directory. (e.g. /home/user/scrypteduser/scrypted)
+This way your config will be stored in /home/user/scrypteduser/scrypted/scrypted
 
 ```yml
 version: '3.5'
