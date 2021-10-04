@@ -7,7 +7,7 @@ You can use either cameras with built in motion alerts (Unifi, Hikvision, Amcres
 3. If using an RTSP camera, install the OpenCV plugin. At the bottom in MixinProvider, check the box to enable OpenCV for your RTSP camera.
 4. Install the prebuffer-mixin VideoCamera Rebroadcast plugin. Check the camera to enable it for that camera.
 5. Install the HomeKit plugin.
-6. On the Camera's page, check the box for homekit, no audio if it has no audio, transcode streaming and recording if it doesn't already work in h.264.
+6. On the Camera's Scrypted page, check the box for homekit, no audio if it has no audio, transcode streaming and recording if it doesn't already work in h.264.
 7. In the Home app, add accessory, using the 8 digit code in HomeKit plugin, or the barcode in HomeKit plugin's console.
 8. Add the Scrypted bridge.
 9. Wait for Home to add the camera.
