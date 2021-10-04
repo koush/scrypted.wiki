@@ -83,7 +83,7 @@ To find the IP address of your server you can run:
 hostname -I
 ```
 
-To upgrade Scrypted you will need to download the latest version of the Docker image. This can be done using the following commands:
+To upgrade the Scrypted docker image you will need to download the latest version of the Docker image. This can be done using the following commands:
 
 ```shell
 # run these commands from the same directory you created the docker-compose.yml file in
