@@ -39,7 +39,7 @@ If you're using a Shelly device as the MQTT switch, here's how to set it up:
 4. Toggling power should show a message like "mqtt message shellies/shellyuni-C45BBE5F4727/relay/0 on" This will be important soon.
 5. Give your device a name. In the 'Add Custom MQTT Handler', type the device name and click save.
 6. Go to configure this device.
-7. In the subscription URL, you want it to subscribe to your device. The url is "mqtt://localhost/shellies/shellyuni-C45BBE5F4727"
+7. In the subscription URL, you want it to subscribe to your device. The url is "mqtt://localhost/shellies/shellyuni-XXXXXXXXXXXX" - substitute your device's ID which you can find in the console messages, or in your Shelly's local web page, Settings, Device Info menu.
 8. In the code at the top of the MQTT handler device, put 
 
 ` mqtt.subscribe({
