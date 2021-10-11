@@ -45,7 +45,6 @@ If you're using a Shelly device as the MQTT switch, here's how to set it up:
 ` mqtt.subscribe({
     'relay/1': value => device.binaryState = value.text === 'on',
 });
-
 mqtt.handleTypes(ScryptedInterface.BinarySensor);`
 
 
