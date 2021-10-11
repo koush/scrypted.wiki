@@ -47,6 +47,7 @@ If you're using a Shelly device as the MQTT switch, here's how to set it up:
 });
 mqtt.handleTypes(ScryptedInterface.BinarySensor);`
 
+and click save at the top of the code entry block.
 
 This is Shelly-specific code, listening for the event that the Shelly sends for relay on. If you're using a different MQTT device, you'll have to adjust the code to reflect the different message your device sends.
 
