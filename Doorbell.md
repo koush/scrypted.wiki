@@ -17,3 +17,9 @@ the switch (zwave or mqtt)
 
 To test without an mqtt switch, you can add the plugin Dummy Binary Sensor and group it with the camera(VideoCamera) instead of the mqtt switch, and when you trigger it on the dummy binary sensor device page in the browser, it will cause the Homepod doorbell to ring and iOS devices to display the doorbell notification.
 
+If you're using a Shelly device as the MQTT switch, here's how to set it up:
+1. Navigate to the web page at the local IP of your device. (The app doesn't have this setting exposed.)
+2. In the device's Internet/Security settings,
+3. Advanced Developer Settings,
+4. Check 'Enable MQTT' and put in the user and password and IP address of Scrypted, so that Scrypted can be the MQTT broker. Scrypted uses port 1883 for Matt.
+5.
