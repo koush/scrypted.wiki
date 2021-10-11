@@ -12,11 +12,12 @@ You can create a device group that acts as a HomeKit Secure Video doorbell.
 3. Name the device group
 4. Assign it type: doorbell
 5. Select grouped devices:
-Camera (Camera) - this handles snapshots
-Camera (VideoCamera) - this handles video
-Camera (MotionSensor) - motion trigger
-Set type to Doorbell
-the switch (zwave or mqtt)
+
+* Camera (Camera) - this handles snapshots
+* Camera (VideoCamera) - this handles video
+* Camera (MotionSensor) - motion trigger
+* Set type to Doorbell
+* the switch (zwave or mqtt)
 
 To test without an MQTT switch, you can add the plugin Dummy Binary Sensor and group it with the camera(VideoCamera) instead of the MQTT switch, and when you trigger it on the dummy binary sensor device page in the browser, it will cause the Homepod doorbell to ring and iOS devices to display the doorbell notification.
 
