@@ -21,5 +21,5 @@ If you're using a Shelly device as the MQTT switch, here's how to set it up:
 1. Navigate to the web page at the local IP of your device. (The app doesn't have this setting exposed.)
 2. In the device's Internet/Security settings,
 3. Advanced Developer Settings,
-4. Check 'Enable MQTT' and put in the user and password and IP address of Scrypted, so that Scrypted can be the MQTT broker. Scrypted uses port 1883 for Matt.
+4. Check 'Enable MQTT' and put in the IP address of Scrypted, so that Scrypted can be the MQTT broker. Scrypted uses port 1883 for Matt. Scrypted does not use a User and Password for matt at this time.
 5.
