@@ -42,10 +42,12 @@ If you're using a Shelly device as the MQTT switch, here's how to set it up:
 7. In the subscription URL, you want it to subscribe to your device. The url is "mqtt://localhost/shellies/shellyuni-XXXXXXXXXXXX" - substitute your device's ID which you can find in the console messages, or in your Shelly's local web page, Settings, Device Info menu.
 8. In the code at the top of the MQTT handler device, put 
 
-` mqtt.subscribe({
+```
+mqtt.subscribe({
     'relay/1': value => device.binaryState = value.text === 'on',
 });
-mqtt.handleTypes(ScryptedInterface.BinarySensor);`
+mqtt.handleTypes(ScryptedInterface.BinarySensor);
+```
 
 and click save at the top of the code entry block.
 
