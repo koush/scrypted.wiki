@@ -29,6 +29,14 @@ If you're using a Shelly device as the MQTT switch, here's how to set it up:
 3. Advanced Developer Settings,
 4. Check 'Enable MQTT' and put in the IP address of Scrypted, so that Scrypted can be the MQTT broker. Scrypted uses port 1883 for Matt. Scrypted does not use a User and Password for mqtt at this time.
 
+#### Configuring the Shelly button
+1. Click on the channel gear icon, Settings, Button type
+2. Set button type to Activation
+3. Click on Timer
+4. Set Auto-Off timer to 1 second
+
+This will cause the button press to turn the doorbell on, and then turn it off again.
+
 ### To get the MQTT device into Scrypted, 
 1. Install the MQTT plugin.
 2. In the console for the MQTT plugin, find your device's name. Toggle power on and off for your shelly. It will be in a message that looks like 
