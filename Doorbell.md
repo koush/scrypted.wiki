@@ -33,7 +33,7 @@ If you're using a Shelly device as the MQTT switch, here's how to set it up:
 1. Install the MQTT plugin.
 2. In the console for the MQTT plugin, find your device's name. Toggle power on and off for your shelly. It will be in a message that looks like 
 
-` mqtt message $SYS/a0c64589-8cee-4342-8418-2ba9f3b59d88/new/subscribes {"clientId":"shellyuni-C45BBE5F4727","subs":[{"topic":"shellies/shellyuni-C45BBE5F4727/relay/1/command","qos":0}]} `
+`mqtt message $SYS/a0c64589-8cee-4342-8418-2ba9f3b59d88/new/subscribes {"clientId":"shellyuni-C45BBE5F4727","subs":[{"topic":"shellies/shellyuni-C45BBE5F4727/relay/1/command","qos":0}]}`
 
 3. The "shellies/shellyuni-XXXXXXXXXXXX" is the important part of the name.
 4. Toggling power should show a message like "mqtt message shellies/shellyuni-C45BBE5F4727/relay/0 on" This will be important soon.
