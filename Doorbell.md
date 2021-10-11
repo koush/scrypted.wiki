@@ -46,7 +46,7 @@ mqtt message $SYS/a0c64589-8cee-4342-8418-2ba9f3b59d88/new/subscribes {"clientId
 
 ```
 mqtt.subscribe({
-    'relay/1': value => device.binaryState = value.text === 'on',
+    'relay/0': value => device.binaryState = value.text === 'on',
 });
 mqtt.handleTypes(ScryptedInterface.BinarySensor);
 ```
