@@ -37,7 +37,7 @@ If you're using a Shelly device as the MQTT switch, here's how to set it up:
 mqtt message $SYS/a0c64589-8cee-4342-8418-2ba9f3b59d88/new/subscribes {"clientId":"shellyuni-C45BBE5F4727","subs":[{"topic":"shellies/shellyuni-C45BBE5F4727/relay/1/command","qos":0}]}
 ```
 
-3. The "shellies/shellyuni-XXXXXXXXXXXX" is the important part of the name.
+3. The "shellyuni-XXXXXXXXXXXX" is the important part of the name. This proves that the Shelly is talking to Scrypted's MQTT Broker.
 4. Toggling power should show a message like ```mqtt message shellies/shellyuni-C45BBE5F4727/relay/0 on``` This will be important soon.
 5. Give your device a name. In the 'Add Custom MQTT Handler', type the device name and click save.
 6. Go to configure this device.
