@@ -31,7 +31,10 @@ If you're using a Shelly device as the MQTT switch, here's how to set it up:
 
 ### To get the MQTT device into Scrypted, 
 1. Install the MQTT plugin.
-2. In the console for the MQTT plugin, find your device's name. Toggle power on and off for your shelly. It will be in a message that looks like mqtt message $SYS/a0c64589-8cee-4342-8418-2ba9f3b59d88/new/subscribes {"clientId":"shellyuni-C45BBE5F4727","subs":[{"topic":"shellies/shellyuni-C45BBE5F4727/relay/1/command","qos":0}]}
+2. In the console for the MQTT plugin, find your device's name. Toggle power on and off for your shelly. It will be in a message that looks like 
+
+``mqtt message $SYS/a0c64589-8cee-4342-8418-2ba9f3b59d88/new/subscribes {"clientId":"shellyuni-C45BBE5F4727","subs":[{"topic":"shellies/shellyuni-C45BBE5F4727/relay/1/command","qos":0}]}
+
 3. The "shellies/shellyuni-XXXXXXXXXXXX" is the important part of the name.
 4. Toggling power should show a message like "mqtt message shellies/shellyuni-C45BBE5F4727/relay/0 on" This will be important soon.
 5. Give your device a name. In the 'Add Custom MQTT Handler', type the device name and click save.
@@ -39,11 +42,11 @@ If you're using a Shelly device as the MQTT switch, here's how to set it up:
 7. In the subscription URL, you want it to subscribe to your device. The url is "mqtt://localhost/shellies/shellyuni-C45BBE5F4727"
 8. In the code at the top of the MQTT handler device, put 
 
-`mqtt.subscribe({
+``mqtt.subscribe({
     'relay/1': value => device.binaryState = value.text === 'on',
 });
 
-mqtt.handleTypes(ScryptedInterface.BinarySensor);`
+mqtt.handleTypes(ScryptedInterface.BinarySensor);
 
 This is Shelly-specific code, listening for the event that the Shelly sends for relay on. If you're using a different MQTT device, you'll have to adjust the code to reflect the different message your device sends.
 
