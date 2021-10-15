@@ -78,5 +78,6 @@ This is Shelly-specific code, listening for the event that the Shelly sends for 
 * Set type to Doorbell
 
 6. Add the grouped device to HomeKit plugin
-7. Reload HomeKit plugin.
+7. Make sure the Rebroadcaster plug-in is unchecked. (Checking it would have pre-buffering on the underlying camera and the grouped device. Just the underlying camera is enough.)
+8. Reload HomeKit plugin.
 
