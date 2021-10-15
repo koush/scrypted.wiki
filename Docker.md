@@ -51,3 +51,4 @@ services:
 ## Guides
 
 * [Synology NAS](https://github.com/koush/scrypted/wiki/Docker:-Synology-NAS)
+* [Raspberry Pi](https://github.com/koush/scrypted/wiki/Docker:-Raspberry-Pi)
