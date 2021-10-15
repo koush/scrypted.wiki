@@ -6,7 +6,7 @@ Set your GPU Memory as high as possible.
 
 To do this you can either use:
 * The `raspi-config` command
-* Edit your /boot/config.txt
+* Edit your `/boot/config.txt`
 
 # raspi-config Method
 
