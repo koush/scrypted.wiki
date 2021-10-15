@@ -50,4 +50,4 @@ services:
 
 ## Guides
 
-* [Synology NAS](Docker:-Synology-NAS)
+* [Synology NAS](https://github.com/koush/scrypted/wiki/Docker:-Synology-NAS)
