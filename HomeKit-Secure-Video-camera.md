@@ -18,6 +18,6 @@ You may not see the recording timeline immediately, or for some time. If you had
 
 ## Camera settings
 * resolution: 1920 x 1080
-* I Frame interval: experiment with 60 to 120 and numbers in-between.
+* I Frame interval: experiment with 60 to 120. The I frame is the initial frame, and then the interval that it captures changes to that initial frame. The lower the number, the smaller the interval between initial/I frames. experimenting with this number may make your cameras appear in Home faster.
 * encoding: h.264
 * audio: aac if you can, otherwise use audio transcoding as above
