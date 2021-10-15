@@ -16,7 +16,7 @@ Set it as high as possible, e.g, 256 for Raspberry Pi 4.
 
 # Option: /boot/config.txt
 
-Open /boot/config.txt in your favorite text editor (vi/nano...).
+Open `/boot/config.txt` in your favorite text editor (vi/nano...).
 
 ```sh
 vi /boot/config.txt
