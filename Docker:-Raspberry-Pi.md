@@ -28,6 +28,16 @@ and add a line to the end of the file with your wanted Gpu Memory Size:
 gpu_mem=256
 ```
 
+## Custom Docker Configuration
+
+The following devices must be forwarded in Docker for hardware acceleration to be available:
+
+```yaml
+- /dev/video10
+- /dev/video11
+- /dev/video12
+```
+
 ## Docker
 
 ```sh
