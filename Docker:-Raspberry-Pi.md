@@ -1,4 +1,4 @@
-This is a Raspberry Pi specific Docker configuration that enabled hardware accelerated video.
+This is a Raspberry Pi specific Docker configuration that enables hardware accelerated video.
 
 ## Docker
 
