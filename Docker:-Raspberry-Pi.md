@@ -8,16 +8,15 @@ To do this you can either use:
 * The `raspi-config` command
 * Edit your `/boot/config.txt`
 
-# raspi-config Method
+# Option: raspi-config
 
 Run `sudo raspi-config`, select `Performance Options` and then select GPU Memory.
 
 Set it as high as possible, e.g, 256 for Raspberry Pi 4.
 
-# /boot/config.txt Method
+# Option: /boot/config.txt
 
-open /boot/config.txt in your favorite text editor (vi/nano...)
-`vi /boot/config.txt`
+Open /boot/config.txt in your favorite text editor (vi/nano...): `vi /boot/config.txt`
 
 and add a line to the end of the file with your wanted Gpu Memory Size:
 
