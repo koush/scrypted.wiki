@@ -50,4 +50,4 @@ services:
 
 ## Guides
 
-* [Synology NAS](Docker_SynologyNAS)
+* [Synology NAS](Docker:-Synology-NAS)
