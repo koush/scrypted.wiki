@@ -10,7 +10,7 @@ To do this you can either use:
 
 # Option: raspi-config
 
-Run `sudo raspi-config`, select `Performance Options` and then select GPU Memory.
+Run `sudo raspi-config`, select `Performance Options` and then select `GPU Memory`.
 
 Set it as high as possible, e.g, 256 for Raspberry Pi 4.
 
