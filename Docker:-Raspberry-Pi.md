@@ -16,11 +16,17 @@ Set it as high as possible, e.g, 256 for Raspberry Pi 4.
 
 # Option: /boot/config.txt
 
-Open /boot/config.txt in your favorite text editor (vi/nano...): `vi /boot/config.txt`
+Open /boot/config.txt in your favorite text editor (vi/nano...).
+
+```sh
+vi /boot/config.txt
+```
 
 and add a line to the end of the file with your wanted Gpu Memory Size:
 
-`gpu_mem=256`
+```
+gpu_mem=256
+```
 
 ## Docker
 
