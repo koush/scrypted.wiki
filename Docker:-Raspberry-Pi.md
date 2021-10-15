@@ -14,7 +14,7 @@ Run `sudo raspi-config`, select `Performance Options` and then select GPU Memory
 
 Set it as high as possible, e.g, 256 for Raspberry Pi 4.
 
-# Editing /boot/config.txt Method
+# /boot/config.txt Method
 
 open /boot/config.txt in your favorite text editor (vi/nano...)
 `vi /boot/config.txt`
