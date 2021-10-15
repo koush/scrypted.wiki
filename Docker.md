@@ -48,6 +48,6 @@ services:
 ```
 
 
-Guides setting up docker
+## Guides
 
 * [Synology NAS](Docker_SynologyNAS)
