@@ -5,6 +5,8 @@ You can create a device group that acts as a HomeKit Secure Video doorbell.
 1. a camera with hardware motion alerts (or an RTSP camera with openCV plugin installed)
 2. a hardware switch that can send messages to Scrypted (zwave or mqtt)
 
+The advantages of doing this are that you have a wired camera, which may work better than Wi-Fi in some cases (almost all doorbell cameras are Wi-Fi.)
+
 ## Steps
 
 1. Go to Device Groups
