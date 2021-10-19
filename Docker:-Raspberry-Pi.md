@@ -29,6 +29,7 @@ gpu_mem=256
 ```
 
 Reboot your Pi.
+Continue onto the next step using Docker or Docker Compose, per your preference.
 
 ## Docker
 
