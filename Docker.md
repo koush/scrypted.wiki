@@ -33,8 +33,7 @@ services:
         environment:
             - TZ=America/Seattle
         volumes:
-            # LOCAL_STORAGE is the path on host to where the database will be written
-            - LOCAL_STORAGE/scrypted:/server/volume
+            - ~/scrypted:/server/volume
 ```
 
 ## Docker Compose with Z-Wave USB
