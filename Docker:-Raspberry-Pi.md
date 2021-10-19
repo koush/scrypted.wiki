@@ -30,18 +30,6 @@ gpu_mem=256
 
 Reboot your Pi.
 
-## Custom Docker Configuration
-
-The following video devices must be forwarded in Docker for hardware acceleration to be available:
-
-```yaml
-- /dev/video10
-- /dev/video11
-- /dev/video12
-```
-
-These devices are forwarded in the sample configurations below.
-
 ## Docker
 
 ```sh
@@ -78,3 +66,16 @@ services:
             # LOCAL_STORAGE is the path on host to where the database will be written
             - /home/pi/scrypted:/server/volume
 ```
+
+
+## Docker Configuration Notes
+
+The following video devices must be forwarded in Docker for hardware acceleration to be available:
+
+```yaml
+- /dev/video10
+- /dev/video11
+- /dev/video12
+```
+
+These devices are forwarded in the sample configurations above.
