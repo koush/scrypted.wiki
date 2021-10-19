@@ -44,7 +44,11 @@ The following devices must be forwarded in Docker for hardware acceleration to b
 # pull the image
 docker pull koush/scrypted
 # run the image, saving the database and configuration files in a subdirectory named "scrypted"
-docker run --network host -v $(pwd)/scrypted:/server/volume --device /dev/video10:/dev/video10 --device /dev/video11:/dev/video11 --device /dev/video12:/dev/video12 koush/scrypted
+docker run \
+  --network host \
+  --device /dev/video10:/dev/video10 --device /dev/video11:/dev/video11 --device /dev/video12:/dev/video12 \
+  -d --restart unless-stopped \
+  -v /home/pi/scrypted:/server/volume koush/scrypted
 ```
 
 ## Docker Compose
@@ -66,5 +70,5 @@ services:
             - /dev/video12
         volumes:
             # LOCAL_STORAGE is the path on host to where the database will be written
-            - LOCAL_STORAGE/scrypted:/server/volume
+            - /home/pi/scrypted:/server/volume
 ```
