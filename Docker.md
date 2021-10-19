@@ -1,4 +1,4 @@
-Below are the basic steps to run Scrypted in Docker. See the specific guides for hardware accelerated video setup.
+Below are the basic steps to run Scrypted in Docker. **See the specific guides below for hardware accelerated video setup.**
 
 ## Docker
 
