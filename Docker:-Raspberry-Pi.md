@@ -4,31 +4,12 @@ This is a Raspberry Pi specific Docker configuration that enables hardware accel
 
 Set your GPU Memory as high as possible.
 
-To do this you can either use:
-* The `raspi-config` command
-* Edit your `/boot/config.txt`
+1. Run `sudo raspi-config`
+2. Select `Performance Options`
+3. Select `GPU Memory`.
+4. Set it as high as possible. E.g, 256 for Raspberry Pi 4.
+5. Reboot your Pi.
 
-### Option 1: raspi-config
-
-Run `sudo raspi-config`, select `Performance Options` and then select `GPU Memory`.
-
-Set it as high as possible, e.g, 256 for Raspberry Pi 4.
-
-### Option 2: /boot/config.txt
-
-Open `/boot/config.txt` in your favorite text editor (vi/nano...).
-
-```sh
-vi /boot/config.txt
-```
-
-Add a line to the end of the file with your preferred GPU Memory Size:
-
-```
-gpu_mem=256
-```
-
-Reboot your Pi.
 Continue onto the next step using Docker or Docker Compose, per your preference.
 
 ## Docker
