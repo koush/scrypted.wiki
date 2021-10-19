@@ -32,7 +32,7 @@ Reboot your Pi.
 
 ## Custom Docker Configuration
 
-The following devices must be forwarded in Docker for hardware acceleration to be available:
+The following video devices must be forwarded in Docker for hardware acceleration to be available:
 
 ```yaml
 - /dev/video10
