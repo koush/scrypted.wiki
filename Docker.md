@@ -16,7 +16,7 @@ docker pull koush/scrypted
 docker run \
   --network host \
   -d --restart unless-stopped \
-  -v $(pwd)/scrypted:/server/volume koush/scrypted
+  -v $HOME/scrypted:/server/volume koush/scrypted
 ```
 
 ## Docker Compose
