@@ -46,7 +46,9 @@ docker pull koush/scrypted
 # run the image, saving the database and configuration files in a subdirectory named "scrypted"
 docker run \
   --network host \
-  --device /dev/video10:/dev/video10 --device /dev/video11:/dev/video11 --device /dev/video12:/dev/video12 \
+  --device /dev/video10:/dev/video10 \
+  --device /dev/video11:/dev/video11 \
+  --device /dev/video12:/dev/video12 \
   -d --restart unless-stopped \
   -v /home/pi/scrypted:/server/volume koush/scrypted
 ```
