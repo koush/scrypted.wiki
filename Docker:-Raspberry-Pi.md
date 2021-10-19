@@ -1,6 +1,6 @@
 This is a Raspberry Pi specific Docker configuration that enables hardware accelerated video.
 
-# GPU Setup
+## GPU Setup
 
 Set your GPU Memory as high as possible.
 
@@ -8,13 +8,13 @@ To do this you can either use:
 * The `raspi-config` command
 * Edit your `/boot/config.txt`
 
-## Option 1: raspi-config
+### Option 1: raspi-config
 
 Run `sudo raspi-config`, select `Performance Options` and then select `GPU Memory`.
 
 Set it as high as possible, e.g, 256 for Raspberry Pi 4.
 
-## Option 2: /boot/config.txt
+### Option 2: /boot/config.txt
 
 Open `/boot/config.txt` in your favorite text editor (vi/nano...).
 
@@ -39,6 +39,8 @@ The following devices must be forwarded in Docker for hardware acceleration to b
 - /dev/video11
 - /dev/video12
 ```
+
+These devices are forwarded in the sample configurations below.
 
 ## Docker
 
