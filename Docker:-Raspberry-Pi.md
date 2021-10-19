@@ -22,7 +22,7 @@ Open `/boot/config.txt` in your favorite text editor (vi/nano...).
 vi /boot/config.txt
 ```
 
-and add a line to the end of the file with your wanted Gpu Memory Size:
+Add a line to the end of the file with your preferred GPU Memory Size:
 
 ```
 gpu_mem=256
