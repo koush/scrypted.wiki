@@ -2,6 +2,11 @@ Below are the basic steps to run Scrypted in Docker.
 
 **See the specific guides below for hardware accelerated video setup.**
 
+## Guides
+
+* [Synology NAS](https://github.com/koush/scrypted/wiki/Docker:-Synology-NAS)
+* [Raspberry Pi](https://github.com/koush/scrypted/wiki/Docker:-Raspberry-Pi)
+
 ## Docker
 
 ```sh
@@ -52,8 +57,3 @@ services:
             - LOCAL_STORAGE/scrypted:/server/volume
 ```
 
-
-## Guides
-
-* [Synology NAS](https://github.com/koush/scrypted/wiki/Docker:-Synology-NAS)
-* [Raspberry Pi](https://github.com/koush/scrypted/wiki/Docker:-Raspberry-Pi)
