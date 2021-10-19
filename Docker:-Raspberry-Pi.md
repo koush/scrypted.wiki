@@ -28,6 +28,8 @@ and add a line to the end of the file with your wanted Gpu Memory Size:
 gpu_mem=256
 ```
 
+Reboot your Pi.
+
 ## Custom Docker Configuration
 
 The following devices must be forwarded in Docker for hardware acceleration to be available:
