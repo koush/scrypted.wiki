@@ -43,7 +43,7 @@ docker run \
   --device /dev/video11:/dev/video11 \
   --device /dev/video12:/dev/video12 \
   -d --restart unless-stopped \
-  -v /home/pi/scrypted:/server/volume koush/scrypted
+  -v ~/scrypted:/server/volume koush/scrypted
 ```
 
 ## Docker Compose
@@ -64,8 +64,8 @@ services:
             - /dev/video11
             - /dev/video12
         volumes:
-            # LOCAL_STORAGE is the path on host to where the database will be written
-            - /home/pi/scrypted:/server/volume
+            - ~/scrypted:/server/volume
+
 ```
 
 
