@@ -32,3 +32,10 @@ npm run git-serve
 
 # visit https://localhost:9443/ in a browser
 ```
+
+## Starting on Boot
+
+### Mac
+
+Add `scrypted/server/bin/mac-login-script.sh` to your Login Items:
+![Users___Groups](https://user-images.githubusercontent.com/73924/138056684-63abe1f6-1b36-46af-ad2c-c3a38c89453a.jpg)
