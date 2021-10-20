@@ -36,22 +36,6 @@ services:
             - ~/scrypted:/server/volume
 ```
 
-## Docker Compose with Z-Wave USB
+## Auto Updates
 
-```yaml
-version: '3.5'
-
-services:
-    scrypted:
-        image: koush/scrypted
-        container_name: scrypted
-        restart: unless-stopped
-        network_mode: host
-        environment:
-            - TZ=America/Seattle
-        devices:
-            - /dev/ttyACM0
-        volumes:
-            - ~/scrypted:/server/volume
-```
-
+Use [Watchtower](https://containrrr.dev/watchtower/) to automatically update your Scrypted Docker image.
