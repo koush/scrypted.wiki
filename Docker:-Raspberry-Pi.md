@@ -49,15 +49,6 @@ services:
 
 ```
 
+## Auto Updates
 
-## Docker Configuration Notes
-
-The following video devices must be forwarded in Docker for hardware acceleration to be available:
-
-```yaml
-- /dev/video10
-- /dev/video11
-- /dev/video12
-```
-
-These devices are forwarded in the sample configurations above.
+Use [Watchtower](https://containrrr.dev/watchtower/) to automatically update your Scrypted Docker image.
