@@ -6,7 +6,6 @@ Running on Docker is highly recommended, but not possible on Windows or Mac. Bel
 ### Prerequisites
 
 * Node v16 (other versions, including v17, may not work)
-* Windows is not supported, but may work.
 
 ### Linux Prerequisites
 
