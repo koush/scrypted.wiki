@@ -37,5 +37,6 @@ npm run git-serve
 
 ### Mac
 
-Add `scrypted/server/bin/mac-login-script.sh` to your Login Items:
-![Users___Groups](https://user-images.githubusercontent.com/73924/138056684-63abe1f6-1b36-46af-ad2c-c3a38c89453a.jpg)
+Add `scrypted/server/bin/scrypted-login-script-mac.sh` to your Login Items:
+
+![Users___Groups](https://user-images.githubusercontent.com/73924/138057360-44b91b97-00a8-4080-9b94-46f53e7a3923.jpg)
