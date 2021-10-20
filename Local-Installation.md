@@ -1,5 +1,5 @@
-Running on Docker is highly recommended, but not possible on Windows or Mac. Below are the instructions to run Scrypted locally.
-
+Running on Docker is highly recommended on Linux, but option is not available on Windows or Mac.
+Below are the instructions to run Scrypted locally.
 
 ## Run Locally
 
