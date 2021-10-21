@@ -24,7 +24,7 @@ sudo apt install libavahi-compat-libdnssd-dev
 npm install -g npx
 
 # install and start the scrypted server
-npx scrypted serve
+npx -y scrypted serve
 
 # visit https://localhost:9443/ in a browser
 ```
@@ -35,7 +35,7 @@ npx scrypted serve
 
 ```
 # create a login script
-echo npx scrypted serve > ~/scrypted-serve.sh
+echo npx -y scrypted serve > ~/scrypted-serve.sh
 chmod +x ~/scrypted-serve.sh
 ```
 
