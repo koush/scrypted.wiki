@@ -32,5 +32,5 @@ npx scrypted serve
 ## Installation Notes
 
 `npx scrypted serve` will install scrypted to your `$HOME/.scrypted`, and will contain the following directories:
-  * volume - the database
-  * node_modules - the app
+  * `volume` - the database
+  * `node_modules` - the app
