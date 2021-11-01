@@ -6,6 +6,7 @@ Below are the instructions to run Scrypted locally.
 ### Prerequisites
 
 * Node v16 (other versions, including v17, may not work)
+* ffmpeg
 
 ### Linux Prerequisites (including Raspberry Pi)
 
