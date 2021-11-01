@@ -35,8 +35,8 @@ npx -y scrypted serve
 
 ### Linux
 
+Create `scrypted.service` in `/etc/systemd/system/` with the following contents:
 
-- Create `scrypted.service` in `/etc/systemd/system/` with the following contents:
 ```
 [Unit]
 Description=Scrypted service
@@ -54,7 +54,11 @@ RestartSec=3
 [Install]
 WantedBy=multi-user.target
 ```
-- Enable the service with: `sudo systemctl enable scrypted.service && sudo systemctl start scrypted.service`
+
+Enable the service with:
+```
+sudo systemctl enable scrypted.service && sudo systemctl start scrypted.service
+```
 
 ### Mac
 
