@@ -14,8 +14,6 @@ Below are the instructions to run Scrypted locally.
 sudo apt install curl && curl -sSL https://deb.nodesource.com/setup_16.x | sudo bash -
 # dependencies
 sudo apt install ffmpeg libavahi-compat-libdnssd-dev nodejs gcc g++ make -y
-# npx
-sudo npm install -g npx
 ```
 
 ### Raspberry Pi
@@ -47,7 +45,7 @@ WantedBy=multi-user.target
 # Mac M1 (Apple Silicon) should uncomment the next line to switch to x64 mode
 # arch -x86_64 zsh
 
-# install npx if you don't have it
+# install npx if you don't have it. May need `sudo` on Linux.
 npm install -g npx
 
 # install and start the scrypted server
