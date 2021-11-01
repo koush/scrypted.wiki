@@ -16,7 +16,25 @@ sudo apt install curl && curl -sSL https://deb.nodesource.com/setup_16.x | sudo 
 sudo apt install ffmpeg libavahi-compat-libdnssd-dev nodejs gcc g++ make -y
 ```
 
-### Raspberry Pi
+### Run in Terminal (Linux/Mac)
+
+```sh
+# Mac M1 (Apple Silicon) should uncomment the next line to switch to x64 mode
+# arch -x86_64 zsh
+
+# install npx if you don't have it. May need `sudo` on Linux.
+npm install -g npx
+
+# install and start the scrypted server
+npx -y scrypted serve
+
+# visit https://localhost:9443/ in a browser
+```
+
+## Running on Boot
+
+### Linux
+
 
 - Create `scrypted.service` in `/etc/systemd/system/` with the following contents:
 ```
@@ -37,24 +55,6 @@ RestartSec=3
 WantedBy=multi-user.target
 ```
 - Enable the service with: `sudo systemctl enable scrypted.service && sudo systemctl start scrypted.service`
-
-### Run in Terminal (Linux/Mac)
-
-
-```sh
-# Mac M1 (Apple Silicon) should uncomment the next line to switch to x64 mode
-# arch -x86_64 zsh
-
-# install npx if you don't have it. May need `sudo` on Linux.
-npm install -g npx
-
-# install and start the scrypted server
-npx -y scrypted serve
-
-# visit https://localhost:9443/ in a browser
-```
-
-## Running on Boot
 
 ### Mac
 
