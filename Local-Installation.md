@@ -33,7 +33,7 @@ npx -y scrypted serve
 
 ## Running on Boot
 
-### Linux
+### Linux (including Raspberry Pi)
 
 Create `scrypted.service` in `/etc/systemd/system/` with the following contents (replace the service user `pi` as appropriate):
 
