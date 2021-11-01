@@ -13,7 +13,7 @@ Below are the instructions to run Scrypted locally.
 # node 16 repository
 sudo apt install curl && curl -sSL https://deb.nodesource.com/setup_16.x | sudo bash -
 # dependencies
-sudo apt install libavahi-compat-libdnssd-dev nodejs gcc g++ make -y
+sudo apt install ffmpeg libavahi-compat-libdnssd-dev nodejs gcc g++ make -y
 ```
 
 ### Raspberry Pi
