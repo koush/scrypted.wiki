@@ -62,8 +62,9 @@ sudo systemctl enable scrypted.service && sudo systemctl start scrypted.service
 
 ### Mac
 
+Create a login script:
+
 ```
-# create a login script
 echo npx -y scrypted serve > ~/scrypted-serve.sh
 chmod +x ~/scrypted-serve.sh
 ```
