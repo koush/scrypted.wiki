@@ -35,7 +35,7 @@ npx -y scrypted serve
 
 ### Linux
 
-Create `scrypted.service` in `/etc/systemd/system/` with the following contents:
+Create `scrypted.service` in `/etc/systemd/system/` with the following contents (replace the service user `pi` as appropriate):
 
 ```
 [Unit]
