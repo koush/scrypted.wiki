@@ -7,17 +7,19 @@ Below are the instructions to run Scrypted locally.
 
 * Node v16 (other versions, including v17, may not work)
 
-### Linux Prerequisites
+### Linux Prerequisites (including Raspberry Pi)
 
 ```sh
-sudo apt install libavahi-compat-libdnssd-dev
+# node 16 repository
+sudo apt install curl && curl -sSL https://deb.nodesource.com/setup_16.x | sudo bash -
+# dependencies
+sudo apt install ffmpeg libavahi-compat-libdnssd-dev nodejs gcc g++ make -y
+# npx
+sudo npm install -g npx
 ```
 
 ### Raspberry Pi
-- Install nodejs 16 with `sudo apt install curl && curl -sSL https://deb.nodesource.com/setup_16.x | sudo bash -`
-- Prepare packages with `sudo apt install ffmpeg libavahi-compat-libdnssd-dev nodejs gcc g++ make -y`
-- Install npx if needed `sudo npm install -g npx`
-- Install Scrypted with `npx -y scrypted serve`
+
 - Create `scrypted.service` in `/etc/systemd/system/` with the following contents:
 ```
 [Unit]
