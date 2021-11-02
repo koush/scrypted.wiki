@@ -40,12 +40,9 @@ services:
         network_mode: host
         environment:
             - TZ=America/Seattle
-        devices:
-            - /dev/video10
-            - /dev/video11
-            - /dev/video12
         volumes:
             - ~/scrypted:/server/volume
+            - /opt/vc:/opt/vc
 
 ```
 
