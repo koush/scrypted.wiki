@@ -23,6 +23,7 @@ docker run \
   --network host \
   -d --restart unless-stopped \
   -e LD_LIBRARY_PATH=/opt/vc/lib \
+  -e SCRYPTED_FFMPEG_PATH_ENV_VARIABLE=SCRYPTED_RASPBIAN_FFMPEG_PATH \
   -v /opt/vc:/opt/vc \
   -v ~/scrypted:/server/volume koush/scrypted
 ```
@@ -42,6 +43,7 @@ services:
         environment:
             - TZ=America/Seattle
             - LD_LIBRARY_PATH=/opt/vc/lib
+            - SCRYPTED_FFMPEG_PATH_ENV_VARIABLE=SCRYPTED_RASPBIAN_FFMPEG_PATH
         volumes:
             - ~/scrypted:/server/volume
             - /opt/vc:/opt/vc
