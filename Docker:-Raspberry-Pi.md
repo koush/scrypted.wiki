@@ -41,6 +41,7 @@ services:
         network_mode: host
         environment:
             - TZ=America/Seattle
+            - LD_LIBRARY_PATH=/opt/vc/lib
         volumes:
             - ~/scrypted:/server/volume
             - /opt/vc:/opt/vc
