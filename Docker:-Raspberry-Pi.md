@@ -19,11 +19,10 @@ Continue onto the next step using Docker or Docker Compose, per your preference.
 docker pull koush/scrypted
 # run the image, saving the database and configuration files in a subdirectory named "scrypted"
 docker run \
+  --privileged \
   --network host \
-  --device /dev/video10:/dev/video10 \
-  --device /dev/video11:/dev/video11 \
-  --device /dev/video12:/dev/video12 \
   -d --restart unless-stopped \
+  -v /opt/vc:/opt/vc \
   -v ~/scrypted:/server/volume koush/scrypted
 ```
 
@@ -34,6 +33,7 @@ version: '3.5'
 
 services:
     scrypted:
+        privileged: true
         image: koush/scrypted
         container_name: scrypted
         restart: unless-stopped
