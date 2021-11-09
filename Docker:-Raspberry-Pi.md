@@ -11,7 +11,7 @@ Set your GPU Memory as high as possible.
 4. Return to the `Main Menu`. Navigate to `Advanced Options`.
   * Select `GL Driver`.
   * Select `GL (Fake KMS) Open GL Desktop Driver`
-5. Finish and Save. Reboot your Pi.
+5. `Finish` and Save. Reboot your Pi.
 
 Continue onto the next step using Docker or Docker Compose, per your preference.
 
