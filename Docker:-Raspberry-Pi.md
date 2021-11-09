@@ -7,7 +7,10 @@ Set your GPU Memory as high as possible.
 1. Run `sudo raspi-config`
 2. Select `Performance Options`
 3. Select `GPU Memory`.
-4. Set it as high as possible. E.g, 256 for Raspberry Pi 4.
+  * Set it as high as possible. E.g, 256 for Raspberry Pi 4.
+4. Return to the Main Menu. Navigate to Advanced Options.
+  * Select GL Driver.
+  * Select GL (Fake KMS) Open GL Desktop Driver
 5. Reboot your Pi.
 
 Continue onto the next step using Docker or Docker Compose, per your preference.
