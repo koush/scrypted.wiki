@@ -22,8 +22,7 @@ sudo apt install ffmpeg libavahi-compat-libdnssd-dev nodejs gcc g++ make -y
 # Mac M1 (Apple Silicon) should uncomment the next line to switch to x64 mode
 # arch -x86_64 zsh
 
-# install npx if you don't have it. May need `sudo` on Linux.
-npm install -g npx
+# node should come with `npx` if you don't have it. install it if you don't have it.
 
 # install and start the scrypted server
 npx -y scrypted serve
