@@ -25,7 +25,7 @@ docker run \
   -e LD_LIBRARY_PATH=/opt/vc/lib \
   -e SCRYPTED_FFMPEG_PATH_ENV_VARIABLE=SCRYPTED_RASPBIAN_FFMPEG_PATH \
   -v /opt/vc:/opt/vc \
-  -v ~/scrypted:/server/volume koush/scrypted
+  -v ~/.scrypted/volume:/server/volume koush/scrypted
 ```
 
 ## Docker Compose
@@ -45,7 +45,7 @@ services:
             - LD_LIBRARY_PATH=/opt/vc/lib
             - SCRYPTED_FFMPEG_PATH_ENV_VARIABLE=SCRYPTED_RASPBIAN_FFMPEG_PATH
         volumes:
-            - ~/scrypted:/server/volume
+            - ~/.scrypted/volume:/server/volume
             - /opt/vc:/opt/vc
 
 ```
