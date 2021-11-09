@@ -33,7 +33,7 @@ services:
         environment:
             - TZ=America/Seattle
         volumes:
-            - ~/scrypted:/server/volume
+            - ~/.scrypted/volume:/server/volume
 ```
 
 ## Auto Updates
