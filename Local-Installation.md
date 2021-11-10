@@ -22,6 +22,9 @@ sudo apt install ffmpeg libavahi-compat-libdnssd-dev nodejs gcc g++ make -y
 # Mac M1 (Apple Silicon) should uncomment the next line to switch to x64 mode
 # arch -x86_64 zsh
 
+# Verify node version ~v16.13.0
+node -v
+
 # node should come with `npx` if you don't have it. install it if you don't have it.
 
 # install and start the scrypted server
