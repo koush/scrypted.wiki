@@ -19,7 +19,7 @@ The advantages of doing this are that you have a wired camera, which may work be
 * Camera (VideoCamera) - this handles video
 * Camera (MotionSensor) - motion trigger
 * Set type to Doorbell
-* the switch (zwave or mqtt)
+* The button (BinarySensor) (zwave, mqtt, dummy, etc)
 
 To test without an MQTT switch, you can add the plugin Dummy Binary Sensor and group it with the camera(VideoCamera) instead of the MQTT switch, and when you trigger it on the dummy binary sensor device page in the browser, it will cause the Homepod doorbell to ring and iOS devices to display the doorbell notification.
 
