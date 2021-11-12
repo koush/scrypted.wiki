@@ -22,9 +22,7 @@ sudo apt install ffmpeg libavahi-compat-libdnssd-dev nodejs gcc g++ make -y
 # Verify node version ~v16.13.0
 node -v
 
-# node should come with `npx`. install it if you don't have it:
-# npm -g install npx
-
+# node should come with `npx`.
 # install and start the scrypted server
 npx -y scrypted serve
 
