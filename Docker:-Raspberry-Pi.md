@@ -1,5 +1,9 @@
 This is a Raspberry Pi specific Docker configuration that enables hardware accelerated video.
 
+## Pi Setup
+
+Install Raspbian Lite.
+
 ## GPU Setup
 
 Set your GPU Memory as high as possible.
