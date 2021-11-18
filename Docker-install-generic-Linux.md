@@ -75,7 +75,7 @@ docker-compose up -d
 
 The Scrypted web interface will allow you to install, remove and update plugins and manage other aspects of your Scrypted service.
 
-Login to the web interface by going to `http://<ip address of your server>:9443`.
+Login to the web interface by going to `http://<ip address of your server>:10443`.
 
 To find the IP address of your server you can run:
 
