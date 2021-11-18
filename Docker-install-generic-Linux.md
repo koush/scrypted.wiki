@@ -56,7 +56,7 @@ services:
         volumes:
             - ./scrypted:/server/volume # ./scrypted will be your data volume, created in the same folder
         healthcheck: # this will give you a meaningful container status
-          test: ["CMD", "curl", "-f", "-k", "-L", "https://localhost:9443/"]
+          test: ["CMD", "curl", "-f", "-k", "-L", "https://localhost:10443/"]
           interval: 1m30s
           timeout: 10s
           retries: 3
