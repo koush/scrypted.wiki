@@ -30,7 +30,6 @@ docker run \
   --network host \
   -d --restart unless-stopped \
   -e LD_LIBRARY_PATH=/opt/vc/lib \
-  -e SCRYPTED_FFMPEG_PATH_ENV_VARIABLE=SCRYPTED_RASPBIAN_FFMPEG_PATH \
   -v /opt/vc:/opt/vc \
   -v ~/.scrypted/volume:/server/volume koush/scrypted
 ```
@@ -60,3 +59,11 @@ services:
 ## Auto Updates
 
 Use [Watchtower](https://containrrr.dev/watchtower/) to automatically update your Scrypted Docker image.
+
+
+### Notes
+
+Hardware accelerated can be enabled on older Rasbpians with:
+`  -e SCRYPTED_FFMPEG_PATH_ENV_VARIABLE=SCRYPTED_RASPBIAN_FFMPEG_PATH \`
+or
+`            - SCRYPTED_FFMPEG_PATH_ENV_VARIABLE=SCRYPTED_RASPBIAN_FFMPEG_PATH`
