@@ -49,7 +49,6 @@ services:
         environment:
             - TZ=America/Seattle
             - LD_LIBRARY_PATH=/opt/vc/lib
-            - SCRYPTED_FFMPEG_PATH_ENV_VARIABLE=SCRYPTED_RASPBIAN_FFMPEG_PATH
         volumes:
             - ~/.scrypted/volume:/server/volume
             - /opt/vc:/opt/vc
