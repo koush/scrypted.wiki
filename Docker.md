@@ -36,7 +36,7 @@ services:
             - ~/.scrypted/volume:/server/volume
 ```
 
-### Scrypted Management Console
+## Scrypted Management Console
 
 Open https://localhost:10443/
 
