@@ -57,8 +57,7 @@ services:
 
 ## Scrypted Management Console
 
-Open https://localhost:10443/
-
+Open https://localhost:10443/ (Change localhost as necessary to the IP address of the server)
 
 ## Auto Updates
 
