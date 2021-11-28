@@ -55,6 +55,11 @@ services:
 
 ```
 
+## Scrypted Management Console
+
+Open https://localhost:10443/
+
+
 ## Auto Updates
 
 Use [Watchtower](https://containrrr.dev/watchtower/) to automatically update your Scrypted Docker image.
