@@ -38,7 +38,8 @@ If you're using a Shelly device as the MQTT switch, here's how to set it up:
 
 This will cause the button press to turn the doorbell on, and then turn it off again.
 
-### To get the MQTT device into Scrypted, 
+### Adding the Shelly MQTT button to Scrypted
+ 
 1. Install the MQTT plugin.
 2. In the console for the MQTT plugin, find your device's name. Toggle power on and off for your shelly. It will be in a message that looks like 
 
