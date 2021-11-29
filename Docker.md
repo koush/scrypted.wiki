@@ -6,6 +6,7 @@ Below are the basic steps to run Scrypted in Docker. Be aware that Docker is int
 
 * [Synology NAS](https://github.com/koush/scrypted/wiki/Docker:-Synology-NAS)
 * [Raspberry Pi](https://github.com/koush/scrypted/wiki/Docker:-Raspberry-Pi)
+* [ReadyNAS](https://github.com/koush/scrypted/wiki/Docker:-ReadyNAS)
 
 ## Docker
 
