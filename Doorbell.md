@@ -1,9 +1,8 @@
-
-You can create a device group that acts as a HomeKit Secure Video doorbell.
+You can create a DIY doorbell using Scrypted Grouped Device that acts as a HomeKit Secure Video doorbell. Instructions are below, or a [video is also available](https://www.youtube.com/watch?v=7EwktsvRkCE) if preferred.
 
 ## Requirements:
 1. a camera with hardware motion alerts (or an RTSP camera with openCV plugin installed)
-2. a hardware switch that can send messages to Scrypted (zwave or mqtt)
+2. a hardware switch that can send messages to Scrypted (zwave, mqtt, webhook, etc) or HomeKit
 
 The advantages of doing this are that you have a wired camera, which may work better than Wi-Fi in some cases (almost all doorbell cameras are Wi-Fi.)
 
@@ -21,7 +20,7 @@ The advantages of doing this are that you have a wired camera, which may work be
 * Set type to Doorbell
 * The button (BinarySensor) (zwave, mqtt, dummy, etc)
 
-To test without an MQTT switch, you can add the plugin Dummy Binary Sensor and group it with the camera(VideoCamera) instead of the MQTT switch, and when you trigger it on the dummy binary sensor device page in the browser, it will cause the Homepod doorbell to ring and iOS devices to display the doorbell notification.
+To test without an MQTT switch, you can add the plugin Dummy Binary Sensor and group it with the camera (VideoCamera) instead of the MQTT switch, and when you trigger it on the dummy binary sensor device page in the browser, it will cause the Homepod doorbell to ring and iOS devices to display the doorbell notification.
 
 ### Setting up the Shelly
 
