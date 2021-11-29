@@ -10,7 +10,7 @@ Be aware that Docker is intended for use on Linux based host operating systems. 
 * [Raspberry Pi](https://github.com/koush/scrypted/wiki/Docker:-Raspberry-Pi)
 * [ReadyNAS](https://github.com/koush/scrypted/wiki/Docker:-ReadyNAS)
 
-## Docker
+## Docker (Generic Linux)
 
 ```sh
 # pull the image
