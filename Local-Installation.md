@@ -22,7 +22,7 @@ sudo apt install ffmpeg libavahi-compat-libdnssd-dev nodejs gcc g++ make -y
 # Verify node version ~v16.13.0
 node -v
 
-# Mac M1 users should force x64 mode, native M1 support is experimental:
+# Mac M1 users should uncomment the next line to force x64 mode, native M1 support is experimental:
 # arch -x86_64 /bin/bash
 
 # node should come with "npx".
