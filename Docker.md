@@ -1,4 +1,4 @@
-Below are the basic steps to run Scrypted in Docker. Be aware that Docker is intended for use on Linux based host operating systems. Docker on Mac or Windows will have limited functionality due to host networking (`--network host`) not being properly supported (namely, HomeKit pairing will fail).
+Below are the basic steps to run Scrypted in Docker. Be aware that Docker is intended for use on Linux based host operating systems. Docker on Mac or Windows will have limited functionality due to host networking (`--network host`) not being properly supported: namely, HomeKit pairing will fail.
 
 **See the specific guides below for hardware accelerated video setup.**
 
