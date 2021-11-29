@@ -1,10 +1,10 @@
 You can create a DIY doorbell using Scrypted Grouped Device that acts as a HomeKit Secure Video doorbell. Instructions are below, or a [video is also available](https://www.youtube.com/watch?v=7EwktsvRkCE) if preferred.
 
 ## Requirements:
-1. a camera with hardware motion alerts (or an RTSP camera with openCV plugin installed)
-2. a hardware switch that can send messages to Scrypted (zwave, mqtt, webhook, etc) or HomeKit
+1. Camera with hardware motion alerts (or an RTSP camera with OpenCV plugin installed)
+2. Hardware switch that can send messages to Scrypted (zwave, mqtt, webhook, etc) or HomeKit
 
-The advantages of doing this are that you have a wired camera, which may work better than Wi-Fi in some cases (almost all doorbell cameras are Wi-Fi.)
+The advantages of doing this are that you can use any combination of camera and button you want. The camera can be PoE and does not need to be attached to the button itself.
 
 ## Steps
 
