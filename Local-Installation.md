@@ -22,6 +22,9 @@ sudo apt install ffmpeg libavahi-compat-libdnssd-dev nodejs gcc g++ make -y
 # Verify node version ~v16.13.0
 node -v
 
+# Mac M1 users should force x64 mode, native M1 support is experimental:
+# arch -x86_64 /bin/bash
+
 # node should come with "npx".
 # install and start the scrypted server
 npx -y scrypted serve
