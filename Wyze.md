@@ -49,10 +49,11 @@ createMotionSensor({
 18. For snapshot url use: http://root:password_from_step7@ip.address.of.camera/cgi-bin/currentpic.cgi
 19. For RTSP Stream URL use: rtsp://ip.address.of.camera:8554/unicast
 This field won't display a green paper airplane icon for saving. Instead click the "Save RTSP Stream URL" button.
-20. Under "Homekit", Linked Motion Sensor, select the mqtt motion sensor you created in step 10.
-21. The remaining settings I left as default.
-22. You might need to restart scrypted (in settings) to ensure everything is working. 
+20. Under "Rebroadcasting: Stream 1", "Audio Codec Transcoding", select "MP2/MP3 Audio".
+21. Under "Homekit", "Linked Motion Sensor", select the mqtt motion sensor you created in step 10. 
+22. The remaining settings I left as default.
+23. You might need to restart scrypted (in settings) to ensure everything is working. 
 
 ### Homekit
-23. From the plugins page, open the Homekit plugin. In the settings panel, you can see the pairing info needed to add Scrypted to homekit.
-24. In the "Homekit" panel, click console button to view the homekit QR code.
+24. From the plugins page, open the Homekit plugin. In the settings panel, you can see the pairing info needed to add Scrypted to homekit.
+25. In the "Homekit" panel, click console button to view the homekit QR code.
