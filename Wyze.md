@@ -9,7 +9,7 @@ This guide documents how to set up Wyze Cameras with the Dafang-Hack mod to enab
 ### MQTT
 2. In the Dafang-Hacks web ui of your camera, go to the gear icon located in the top navigation bar then network services.
 3. Enter the ip address of Scrypted. The default server port is 1883. If you didn't set up a user id and password in your MQTT plugin, you can leave those fields blank. Set your Location and Device to whatever you'd like. I used "Home" for location on all my cameras and whatever room the camera is in as the device name, i.e. "Garage". 
- * Ensure that MQTT notifications are enabled, they may not be by default.
+ * Ensure that MQTT notifications and Motion Detection are enabled, they may not be by default.
 
 ### Camera Settings
 
