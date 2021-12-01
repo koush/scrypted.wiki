@@ -25,10 +25,6 @@
 10. From the plugins page, open the mqtt plugin, and type the name of the device into the "Add MQTT Custom Handler" field inside the "Settings" panel. Then click the green paper airplane icon to add it. Click on your new device which should now be showing in the "Providing Things" panel.
 11. In the "MQTT Handler" panel, I replaced all of the default code with:
 ```ts
-// this assumes that hass publishes stuff to
-// mqtt://hass-ip/wherever/your/thing/is/value-topic
-// with the value 'on' as text when the motion is on
-
 createMotionSensor({
     topic: 'motion',
     when: ({text}) => text === 'ON',
