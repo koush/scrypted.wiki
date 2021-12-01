@@ -16,7 +16,9 @@
 7. Go to gear icon, system, properties. Set your http root password. (ID should be "root" by default.) This is supposed to set your password protection for dafang's web ui, but I can't remember if I ever have been asked to enter my password. This will be used for the snapshot url later in Scrypted.
 8. Go to gear icon, camera, video, network/security. Set your user id and password. These will be used for your rtsp stream later in Scrypted.
 
-### Scrypted
+## Scrypted
+
+## Plugins
 9. In the Scrypted web ui, go to the plugins page and click "Install Plugin". Install the following plugins: mqtt, rtsp, prebuffer-mixin, and homekit.
 
 ### MQTT
