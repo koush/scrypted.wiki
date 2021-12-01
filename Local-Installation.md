@@ -68,6 +68,8 @@ Create a login script:
 ```
 echo npx -y scrypted serve > ~/scrypted-serve.sh
 chmod +x ~/scrypted-serve.sh
+
+# older Macs (Catalina and prior), may need to name the file scrypted-serve.command
 ```
 
 ![Users___Groups](https://user-images.githubusercontent.com/73924/138226109-ae8582f6-b6cb-42c9-8d7d-c91d62bb0c9e.jpg)
