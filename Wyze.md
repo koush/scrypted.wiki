@@ -14,6 +14,7 @@ This guide documents how to set up Wyze Cameras with the Dafang-Hack mod to enab
 ### Camera Settings
 
 4. Go to gear icon, camera, video, format. The settings I use which give me reliable streaming are: H264, 1280x720, 299kbps, FixedQp, 15FPS. This should allow you to stream through Scrypted without transcoding (copy).
+  * Community reports also indicate H264, 1280x720, 2000kbps, VBR, 15FPS works well.
 5. Go to Audio, change the audio format to MP3. This will further prevent any streaming issues.
 6. Go to the wrench/screwdriver icon, services. Ensure that "MQTT Live Status Updates" control is set to start and autostart is set to on. I believe these are already activated by default.
 
