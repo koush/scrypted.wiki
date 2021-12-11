@@ -12,7 +12,7 @@ Below are the instructions to run Scrypted locally.
 ```sh
 # script to download all dependencies including node 16
 # requires apt (ie, Debian, Raspbian, Ubuntu, etc)
-curl -s https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scrypted-dependencies-linux.sh | bash -e
+curl -s https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scrypted-dependencies-linux.sh | sudo bash -e
 ```
 
 ### Run in Terminal (Linux/Mac)
