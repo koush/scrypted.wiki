@@ -1,10 +1,16 @@
 # Scrypted Installation
 
-Installation Methods:
+### Server
+
+Scrypted can run on Linux, Mac, or Windows. Though Debian (like Raspberry Pi) and Mac are the preferred hosts. Notes:
+* Use a wired connection for both servers and cameras if at all possible. Scrypted has significant network traffic when using the Rebroadcast plugin.
+* You may want to consider disabling the rebroadcast plugin on wifi cameras that have hardware motion detection.
+
+### Installation Methods
 * [Docker Installation](https://github.com/koush/scrypted/wiki/Docker)
 * [Local Installation](https://github.com/koush/scrypted/wiki/Local-Installation)
 
-Developers:
+### Developers
 * [Plugins](https://developer.scrypted.app/)
 * [Development Checkout](https://github.com/koush/scrypted): This is not necessary for plugins, only if you're interested in developing the Scrypted server itself.
 
