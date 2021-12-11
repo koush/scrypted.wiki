@@ -6,6 +6,6 @@ Installation Methods:
 
 Developers:
 * [Plugins](https://developer.scrypted.app/)
-* [Development Checkout](https://github.com/koush/scrypted). This is not necessary for plugins, only if you're interested in developing the Scrypted server itself.
+* [Development Checkout](https://github.com/koush/scrypted): This is not necessary for plugins, only if you're interested in developing the Scrypted server itself.
 
 View the sidebar for other topics.
