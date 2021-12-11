@@ -19,6 +19,14 @@ Other operating systems or manual installations follow below.
 * Node v16 (other versions, including v17, may not work)
 * You may also view the necessary dependencies in the Scrypted [Dockerfile](https://github.com/koush/scrypted/blob/main/docker/Dockerfile.common).
 
+#### Mac Prerequisites
+
+```
+brew install gst-python
+pip3 install --upgrade pip
+pip3 install aiofiles debugpy typing_extensions typing 
+```
+
 ### Run in Terminal (Linux/Mac)
 
 ```sh
