@@ -12,8 +12,9 @@ curl -s https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scr
 
 ### Mac Installation
 
-This script will download all the dependencies, **NOT** including [node 16](https://nodejs.org/en/download/), python, and install Scrypted as a service. See
-below for manual instructions.
+This script does **NOT** install [node 16](https://nodejs.org/en/download/) or [Homebrew](https://brew.sh). Please do that before running.
+
+This script will download all other dependencies. See below for manual instructions.
 
 ```sh
 curl -s https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scrypted-dependencies-mac.sh | bash -e
