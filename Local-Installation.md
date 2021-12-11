@@ -3,7 +3,7 @@ Below are the instructions to run Scrypted locally.
 
 ### Linux Installation (including Raspberry Pi)
 
-This script will download all the dependencies, including node 16, python, and install Scrypted as a service. See
+This [script](https://github.com/koush/scrypted/blob/main/docker/install-scrypted-dependencies-linux.sh) will download all the dependencies, including node 16, python, and install Scrypted as a service. See
 below for manual instructions.
 
 ```sh
@@ -12,7 +12,7 @@ curl -s https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scr
 
 ### Mac Installation
 
-This script does **NOT** install [node 16](https://nodejs.org/en/download/) or [Homebrew](https://brew.sh). Please do that before running.
+This [script](https://github.com/koush/scrypted/blob/main/docker/install-scrypted-dependencies-mac.sh) does **NOT** install [node 16](https://nodejs.org/en/download/) or [Homebrew](https://brew.sh). Please do that before running.
 
 This script will download all other dependencies. See below for manual instructions.
 
