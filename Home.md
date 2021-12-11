@@ -3,7 +3,7 @@
 ### Server
 
 Scrypted can run on Linux, Mac, or Windows. Though Debian (like Raspberry Pi) and Mac are the preferred hosts. Notes:
-* Use a wired connection for both servers and cameras if at all possible. Scrypted has significant network traffic when using the Rebroadcast plugin.
+* Use a wired connection for the Scrypted server, Home Hub (Apple TV recommended), and all cameras. Scrypted has notable network traffic when using the Rebroadcast plugin.
 * You may want to consider disabling the rebroadcast plugin on wifi cameras that have hardware motion detection.
 
 ### Installation Methods
