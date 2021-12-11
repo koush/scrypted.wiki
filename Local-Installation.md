@@ -1,21 +1,23 @@
 Running on Docker is highly recommended on Linux, but option is not available on Windows or Mac.
 Below are the instructions to run Scrypted locally.
 
-## Run Locally
-
-### Prerequisites
-
-* Node v16 (other versions, including v17, may not work)
-
 ### Linux Installation (including Raspberry Pi)
 
-This script will download all the dependencies, including node 16, and install Scrypted as a service. See
+This script will download all the dependencies, including node 16, python, and install Scrypted as a service. See
 below for manual instructions.
 You may also view the necessary dependencies in the Scrypted [Dockerfile](https://github.com/koush/scrypted/blob/main/docker/Dockerfile.common).
 
 ```sh
 curl -s https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scrypted-dependencies-linux.sh | sudo SERVICE_USER=$USER bash -e
 ```
+
+## Run Locally
+
+Other operating systems or manual installations follow below.
+
+### Prerequisites
+
+* Node v16 (other versions, including v17, may not work)
 
 ### Run in Terminal (Linux/Mac)
 
