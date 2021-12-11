@@ -48,7 +48,6 @@ services:
             - LD_LIBRARY_PATH=/opt/vc/lib
         volumes:
             - ~/.scrypted/volume:/server/volume
-            - /opt/vc:/opt/vc
 
 ```
 
