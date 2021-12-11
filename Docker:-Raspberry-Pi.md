@@ -14,4 +14,4 @@ Set your GPU Memory as high as possible.
   * Set it as high as possible. E.g, `256` for Raspberry Pi 4.
 4. `Finish` and Save. Reboot your Pi.
 
-Continue by completing the [typical Linux Docker instructions](https://github.com/koush/scrypted/wiki/Docker).
+Continue by completing the [generic Linux Docker instructions](https://github.com/koush/scrypted/wiki/Docker#docker-generic-linux).
