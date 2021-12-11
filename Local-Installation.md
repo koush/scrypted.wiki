@@ -17,7 +17,7 @@ Other operating systems or manual installations follow below.
 ### Prerequisites
 
 * Node v16 (other versions, including v17, may not work)
-* You may also view the necessary dependencies in the Scrypted [Dockerfile](https://github.com/koush/scrypted/blob/main/docker/Dockerfile.common).
+* The below list may not be up to date. You may view all the dependencies in the Scrypted [Dockerfile](https://github.com/koush/scrypted/blob/main/docker/Dockerfile.common).
 
 #### Mac Prerequisites
 
