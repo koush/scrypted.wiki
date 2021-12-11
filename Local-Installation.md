@@ -27,16 +27,7 @@ Other operating systems or manual installations follow below.
 ### Prerequisites
 
 * Node v16 (other versions, including v17, may not work)
-* Other various dependencies can be found in the Scrypted [Dockerfile](https://github.com/koush/scrypted/blob/main/docker/Dockerfile.common).
-
-#### Mac Prerequisites
-
-```
-brew install gstreamer gst-plugins-base gst-plugins-good gst-plugins-bad gst-plugins-ugly
-brew install gst-python
-pip3 install --upgrade pip
-pip3 install aiofiles debugpy typing_extensions typing 
-```
+* Other various dependencies can be found in the Scrypted [Dockerfile](https://github.com/koush/scrypted/blob/main/docker/Dockerfile.common) for Linux or the [Mac install script](https://github.com/koush/scrypted/blob/main/docker/install-scrypted-dependencies-mac.sh).
 
 ### Run in Terminal (Linux/Mac)
 
@@ -44,14 +35,11 @@ pip3 install aiofiles debugpy typing_extensions typing
 # Verify node version ~v16.13.0
 node -v
 
-# Mac M1 users should uncomment the next line to force x64 mode, native M1 support is experimental:
-# arch -x86_64 /bin/bash
-
 # node should come with "npx".
 # install and start the scrypted server
 npx -y scrypted serve
 
-# visit https://localhost:9443/ in a browser
+# visit https://localhost:10443/ in a browser
 ```
 
 ## Running on Boot
