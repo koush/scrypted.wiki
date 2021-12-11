@@ -1,9 +1,10 @@
 # Scrypted Installation
 
-### Server
+### Hardware and Server Setup
 
 Scrypted can run on Linux, Mac, or Windows. Though Debian (like Raspberry Pi) and Mac are the preferred hosts. Notes:
-* Use a wired connection for the Scrypted server, Home Hub (Apple TV recommended), and all cameras. Scrypted has notable network traffic when using the Rebroadcast plugin.
+* For HomeKit, it is recommended to have a wired Apple TV Home Hub, and not wireless HomePods or iPads which are unreliable.
+* Use a wired connection for the Scrypted server and all cameras. Scrypted has notable network traffic when using the Rebroadcast plugin.
 * Consider disabling the Rebroadcast plugin on WiFi cameras that have hardware motion detection.
 
 ### Installation Methods
