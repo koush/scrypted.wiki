@@ -15,6 +15,8 @@ Below are the instructions to run Scrypted locally.
 curl -s https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scrypted-dependencies-linux.sh | sudo bash -e
 ```
 
+You may also view the necessary dependencies in the Scrypted [Dockerfile](https://github.com/koush/scrypted/blob/main/docker/Dockerfile.common).
+
 ### Run in Terminal (Linux/Mac)
 
 ```sh
