@@ -59,16 +59,3 @@ Open https://localhost:10443/ (Change localhost as necessary to the IP address o
 ## Auto Updates
 
 Use [Watchtower](https://containrrr.dev/watchtower/) to automatically update your Scrypted Docker image.
-
-
-## Notes
-
-Hardware accelerated can be enabled on older Rasbpians with:
-
-`  -e SCRYPTED_FFMPEG_PATH_ENV_VARIABLE=SCRYPTED_RASPBIAN_FFMPEG_PATH \`
-
-
-or
-
-
-`            - SCRYPTED_FFMPEG_PATH_ENV_VARIABLE=SCRYPTED_RASPBIAN_FFMPEG_PATH`
