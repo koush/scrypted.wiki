@@ -26,8 +26,6 @@ docker run \
   --privileged \
   --network host \
   -d --restart unless-stopped \
-  -e LD_LIBRARY_PATH=/opt/vc/lib \
-  -v /opt/vc:/opt/vc \
   -v ~/.scrypted/volume:/server/volume koush/scrypted
 ```
 
