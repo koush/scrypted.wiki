@@ -22,6 +22,7 @@ Other operating systems or manual installations follow below.
 #### Mac Prerequisites
 
 ```
+brew install gstreamer gst-plugins-base gst-plugins-good gst-plugins-bad gst-plugins-ugly
 brew install gst-python
 pip3 install --upgrade pip
 pip3 install aiofiles debugpy typing_extensions typing 
