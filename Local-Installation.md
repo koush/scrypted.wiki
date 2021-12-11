@@ -10,10 +10,9 @@ Below are the instructions to run Scrypted locally.
 ### Linux Prerequisites (including Raspberry Pi)
 
 ```sh
-# node 16 repository
-sudo apt install curl && curl -sSL https://deb.nodesource.com/setup_16.x | sudo bash -
-# dependencies
-sudo apt install ffmpeg libavahi-compat-libdnssd-dev nodejs gcc g++ make -y
+# script to download all dependencies including node 16
+# requires apt (ie, Debian, Raspbian, Ubuntu, etc)
+curl -s https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scrypted-dependencies-linux.sh | bash -e
 ```
 
 ### Run in Terminal (Linux/Mac)
