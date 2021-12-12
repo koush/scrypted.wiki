@@ -24,6 +24,10 @@ docker run \
 
 ## Docker Compose
 
+Using docker compose is recommended. You can install it with `brew install docker-compose` (Mac) or `sudo apt install docker-compose` (Debian/Linux).
+
+Create the following file `docker-compose.yml`, and then run `docker-compose up`.
+
 ```yaml
 version: '3.5'
 
