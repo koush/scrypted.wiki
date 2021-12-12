@@ -37,8 +37,6 @@ services:
         container_name: scrypted
         restart: unless-stopped
         network_mode: host
-        environment:
-            - TZ=America/Seattle
         volumes:
             - ~/.scrypted/volume:/server/volume
 ```
