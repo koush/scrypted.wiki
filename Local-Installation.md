@@ -10,6 +10,8 @@ below for manual instructions.
 curl -s https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scrypted-dependencies-linux.sh | sudo SERVICE_USER=$USER bash -e
 ```
 
+Scrypted should now be 
+
 ### Mac Installation
 
 This [script](https://github.com/koush/scrypted/blob/main/docker/install-scrypted-dependencies-mac.sh) does **NOT** install [node 16](https://nodejs.org/en/download/) or [Homebrew](https://brew.sh). Please do that before running.
@@ -20,9 +22,13 @@ This script will download all other dependencies. See below for manual instructi
 curl -s https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scrypted-dependencies-mac.sh | bash -e
 ```
 
+## Scrypted Management Console
+
+Open https://localhost:10443/ (Change localhost as necessary to the IP address of the server).
+
 ## Run Locally
 
-Other operating systems or manual installations follow below.
+Other operating systems or manual installations follow below. **This is for reference purposes only. This is not necessary if you were able to complete the steps above.**
 
 ### Prerequisites
 
