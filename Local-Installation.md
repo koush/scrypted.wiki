@@ -23,6 +23,6 @@ curl -s https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scr
 
 Open https://localhost:10443/ (Change localhost as necessary to the IP address of the server).
 
-## Run Locally
+## Local Installation (Advanced Users)
 
 Other operating systems or detailed notes are available [here](https://github.com/koush/scrypted/wiki/Local-Installation-(Advanced)). **This is for reference purposes or custom installation only. This is not necessary if you were able to complete the steps above.**
