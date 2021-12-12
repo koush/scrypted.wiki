@@ -25,4 +25,4 @@ Open https://localhost:10443/ (Change localhost as necessary to the IP address o
 
 ## Run Locally
 
-Other operating systems or manual installations are available [here](https://github.com/koush/scrypted/wiki/Local-Installation-(Advanced)). **This is for reference purposes or custom installation only. This is not necessary if you were able to complete the steps above.**
+Other operating systems or detailed notes are available [here](https://github.com/koush/scrypted/wiki/Local-Installation-(Advanced)). **This is for reference purposes or custom installation only. This is not necessary if you were able to complete the steps above.**
