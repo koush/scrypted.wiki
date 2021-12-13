@@ -6,7 +6,7 @@ Below are the instructions to run Scrypted locally.
 This [script](https://github.com/koush/scrypted/blob/main/docker/install-scrypted-dependencies-linux.sh) will download all the dependencies, including node 16, python, and install Scrypted as a service. Use the copy to clipboard button to copy the script below and then paste it into a terminal.
 
 ```sh
-curl -s https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scrypted-dependencies-linux.sh | sudo SERVICE_USER=$USER bash -e
+curl -s https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scrypted-dependencies-linux.sh | sudo SERVICE_USER=$USER bash
 ```
 
 ### Mac Installation
@@ -16,7 +16,7 @@ This [script](https://github.com/koush/scrypted/blob/main/docker/install-scrypte
 This script will download all other dependencies. See below for manual instructions.
 
 ```sh
-curl -s https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scrypted-dependencies-mac.sh | bash -e
+curl -s https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scrypted-dependencies-mac.sh | bash
 ```
 
 ## Scrypted Management Console
