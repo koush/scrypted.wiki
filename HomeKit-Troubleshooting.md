@@ -1,4 +1,4 @@
-#Secure Video Not Recording
+# Secure Video Not Recording
 
 If recordings dont work, it's generally because of a few reasons, **follow the steps to determine where it is failing before asking for help**:
 
