@@ -7,7 +7,7 @@ Be aware that Docker is intended for use on Linux based host operating systems. 
 ## Guides
 
 * [Synology NAS](https://github.com/koush/scrypted/wiki/Docker:-Synology-NAS)
-* [Raspberry Pi](https://github.com/koush/scrypted/wiki/Docker:-Raspberry-Pi)
+* [Raspberry Pi](#raspberry-pi)
 * [ReadyNAS](https://github.com/koush/scrypted/wiki/Docker:-ReadyNAS)
 
 ## Docker (Generic Linux)
