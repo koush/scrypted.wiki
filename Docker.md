@@ -73,5 +73,5 @@ You can check your Raspbian version by running `cat /etc/os-release` in a shell 
 
 ## Docker Installation
 
-Continue by completing the [generic Linux Docker instructions](https://github.com/koush/scrypted/wiki/Docker#docker-generic-linux).
+Continue by completing the [generic Linux Docker instructions](#docker-generic-linux).
 
