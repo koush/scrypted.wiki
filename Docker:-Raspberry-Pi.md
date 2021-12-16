@@ -16,7 +16,7 @@ Set your GPU Memory as high as possible.
 
 ## Check Raspbian Version
 
-If you are running Raspbian Buster, you must use `koush/scrypted:16` due to bugs in the Raspbian OS. You can check your Raspbian version by running `cat /etc/os-release`.
+If you are running Raspbian Buster, you must use `koush/scrypted:16` due to bugs in the Raspbian OS. You can check your Raspbian version by running `cat /etc/os-release` in a shell on your Pi.
 
 ## Docker Installation
 
