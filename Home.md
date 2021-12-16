@@ -8,7 +8,7 @@ Scrypted can run on Linux, Mac, or Windows. Though Debian (like Raspberry Pi) an
 * Consider disabling the Rebroadcast plugin on WiFi cameras that have hardware motion detection.
 
 ### Installation Methods
-* [Docker Installation](https://github.com/koush/scrypted/wiki/Docker)
+* [Docker Installation (Recommended)](https://github.com/koush/scrypted/wiki/Docker)
 * [Local Installation](https://github.com/koush/scrypted/wiki/Local-Installation)
 
 ### Developers
