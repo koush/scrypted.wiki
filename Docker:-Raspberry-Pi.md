@@ -18,5 +18,7 @@ Set your GPU Memory as high as possible.
 
 If you are running Raspbian Buster, you must use `koush/scrypted:16` due to bugs in the Raspbian OS. You can check your Raspbian version by running `cat /etc/os-release`.
 
+## Docker
+
 Continue by completing the [generic Linux Docker instructions](https://github.com/koush/scrypted/wiki/Docker#docker-generic-linux).
 
