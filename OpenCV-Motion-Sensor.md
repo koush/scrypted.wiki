@@ -10,4 +10,4 @@ HomeKit Secure Video requires a motion sensor to trigger recordings on the Home 
 4. Install the Video Analysis Plugin.
 5. Install the OpenCV Plugin.
 6. Enable the OpenCV on the low resolution sub stream. It is not important to process the high resolution stream, as decoding this video for only motion will be detrimental.
-7. Install and Enable HomeKit on the camera. This should be the last step. Do not add HomeKit until the camera has a functional OpenCV Motion sensor.
+7. Install and Enable the HomeKit plugin on the camera. This should be the last step. Do not add the camera to HomeKit until the camera has a functional OpenCV Motion sensor.
