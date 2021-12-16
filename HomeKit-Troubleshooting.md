@@ -1,4 +1,4 @@
-# HomeKit Secure Video Not Recording
+#Secure Video Not Recording
 
 If recordings dont work, it's generally because of a few reasons, **follow the steps to determine where it is failing before asking for help**:
 
@@ -12,12 +12,12 @@ If recordings dont work, it's generally because of a few reasons, **follow the s
 
 5) If your camera is on a separate VLAN, try disabling that to see if that is the issue.
 
-# HomeKit Discovery and Pairing Issues
+# Discovery and Pairing Issues
 
 If HomeKit is not discoverable, make sure LAN/WLAN multicast is enabled on your router.
 If HomeKit fails while pairing during a Docker install, ensure host networking is being used.
 
-# HomeKit Recordings are working but Live Streaming times out
+# Recordings are working but Live Streaming times out
 
 This is a networking issue with multiple interfaces. This is the problem 100% of the time. Use the HomeKit Address Override setting, and set it to the IP Address of your ethernet manually.
 If your camera is on a separate VLAN, try disabling that to see if that is the issue.
