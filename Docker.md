@@ -39,6 +39,11 @@ services:
         network_mode: host
         volumes:
             - ~/.scrypted/volume:/server/volume
+        logging:
+            driver: "json-file"
+            options:
+               max-size: "10m"
+               max-file: "10"
 ```
 
 ## Scrypted Management Console
