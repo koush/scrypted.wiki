@@ -70,9 +70,9 @@ Use [Watchtower](https://containrrr.dev/watchtower/) to automatically update you
 
 ## Hardware Guides
 
-This is a Raspberry Pi specific Docker configuration that enables hardware accelerated video.
-
 ### Raspberry Pi
+
+This is the Raspberry Pi specific Docker configuration that enables hardware accelerated video.
 
 #### Check Raspbian Version
 
