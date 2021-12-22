@@ -13,6 +13,8 @@ sh get-docker.sh
 
 ## Guides
 
+If you're running on the specific hardware below, it is recommended to check the guide first for optimal settings.
+
 * [Synology NAS](https://github.com/koush/scrypted/wiki/Docker:-Synology-NAS)
 * [Raspberry Pi](#raspberry-pi)
 * [ReadyNAS](https://github.com/koush/scrypted/wiki/Docker:-ReadyNAS)
