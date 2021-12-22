@@ -76,7 +76,13 @@ This is a Raspberry Pi specific Docker configuration that enables hardware accel
 
 #### Check Raspbian Version
 
-You can check your Raspbian **Lite** version by running `cat /etc/os-release` in a shell on your Pi. If you are running Raspbian Buster, you  should update to the latest version of Raspbian. If this is not possible, must use the `koush/scrypted:16` docker image due to bugs in the Raspbian OS. Upgrading the OS is recommended.
+You can check your Raspbian **Lite** version by running `cat /etc/os-release` in a shell on your Pi. If you are running Raspbian Buster, you should update to the latest version of Raspbian:
+
+```sh
+sudo apt update && sudo apt upgrade && sudo apt dist-upgrade
+```
+
+If this is not possible, must use the `koush/scrypted:16` docker image due to bugs in the Raspbian OS. Upgrading the OS is recommended.
 
 #### GPU Setup
 
