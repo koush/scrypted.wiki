@@ -6,7 +6,7 @@ Be aware that Docker is intended for use on Linux based host operating systems. 
 
 ## Installing Docker (Linux)
 
-If you do not have docker installed, you can install it easily with this script.
+If you do not have docker installed, you can install it easily with [this script](https://github.com/docker/docker-install).
 
 ```sh
 curl -fsSL https://get.docker.com -o get-docker.sh
