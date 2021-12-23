@@ -24,7 +24,7 @@ If you're running on the specific hardware below, it is recommended to check the
 * [Raspberry Pi](#raspberry-pi)
 * [ReadyNAS](https://github.com/koush/scrypted/wiki/Docker:-ReadyNAS)
 
-## Docker (Generic Linux)
+## Docker
 
 ```sh
 # pull the image
@@ -98,5 +98,5 @@ Set your GPU Memory as high as possible.
 
 #### Docker Installation
 
-Continue by completing the [generic Linux Docker instructions](#docker-generic-linux).
+Continue by completing the [generic Linux Docker instructions](#docker).
 
