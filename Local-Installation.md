@@ -19,6 +19,8 @@ This script will download all other dependencies. See below for manual instructi
 curl -s https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scrypted-dependencies-mac.sh | bash
 ```
 
+You can make this Scrypted start automatically by creating a [Login Script](https://github.com/koush/scrypted/wiki/Local-Installation-(Advanced)#mac).
+
 ## Scrypted Management Console
 
 Open https://localhost:10443/ (Change localhost as necessary to the IP address of the server).
