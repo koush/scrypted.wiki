@@ -12,8 +12,7 @@ If you do not have docker installed, you can install it easily with [this script
 curl -fsSL https://get.docker.com -o get-docker.sh
 sh get-docker.sh
 sudo usermod -aG docker $USER
-
-# log out and log back in to apply the changes to the docker group
+newgrp docker
 ```
 
 ## Guides
