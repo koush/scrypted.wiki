@@ -9,6 +9,7 @@ Scrypted can run on Linux, Mac, or Windows. Though Debian (like Raspberry Pi) an
 
 ### Installation Methods
 * [Docker Installation (Recommended)](https://github.com/koush/scrypted/wiki/Docker)
+  * [Video](https://www.youtube.com/watch?v=ybc1YE3aUdg&feature=youtu.be)
 * [Local Installation](https://github.com/koush/scrypted/wiki/Local-Installation)
 
 ### Developers
