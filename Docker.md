@@ -24,6 +24,8 @@ If you're running on the specific hardware below, it is recommended to check the
 * [Raspberry Pi](#raspberry-pi)
 * [ReadyNAS](https://github.com/koush/scrypted/wiki/Docker:-ReadyNAS)
 
+There is also a [Video](https://www.youtube.com/watch?v=ybc1YE3aUdg&feature=youtu.be) available for general Linux/Pi installation.
+
 ## Docker
 
 ```sh
