@@ -28,7 +28,7 @@ If you're using a Shelly device as the MQTT switch, here's how to set it up:
 1. Navigate to the web page at the local IP of your Shelly device. (The app doesn't have this setting exposed.)
 2. In the device's Internet/Security settings,
 3. Advanced Developer Settings,
-4. Check 'Enable MQTT' and put in the IP address of Scrypted, so that Scrypted can be the MQTT broker. Scrypted uses port 1883 for Matt. Scrypted does not use a User and Password for mqtt at this time.
+4. Check 'Enable MQTT' and put in the IP address of Scrypted, so that Scrypted can be the MQTT broker. Scrypted uses port 1883 for Matt. Scrypted does not use a User and Password for MQTT at this time.
 
 #### Configuring the Shelly button
 1. Click on the channel gear icon, Settings, Button type
@@ -41,18 +41,19 @@ This will cause the button press to turn the doorbell on, and then turn it off a
 ### Adding the Shelly MQTT button to Scrypted
  
 1. Install the MQTT plugin.
-2. In the console for the MQTT plugin, find your device's name. Toggle power on and off for your shelly. It will be in a message that looks like 
+2. Activate the MQTT Broker in MQTT plugin settings.
+3. In the console for the MQTT plugin, find your device's name. Toggle power on and off for your shelly. It will be in a message that looks like 
 
 ```
 mqtt message $SYS/a0c64589-8cee-4342-8418-2ba9f3b59d88/new/subscribes {"clientId":"shellyuni-C45BBE5F4727","subs":[{"topic":"shellies/shellyuni-C45BBE5F4727/relay/1/command","qos":0}]}
 ```
 
-3. The "shellyuni-XXXXXXXXXXXX" is the important part of the name. This proves that the Shelly is talking to Scrypted's MQTT Broker.
-4. Toggling power should show a message like ```mqtt message shellies/shellyuni-C45BBE5F4727/relay/0 on``` This will be important for the subscription URL and knowing what event to listen for.
-5. Give your device a name. In the 'Add Custom MQTT Handler', type the device name and click save.
-6. Go to configure this device.
-7. In the subscription URL, you want it to subscribe to your device. The url is formatted like ```mqtt://localhost/shellies/shellyuni-XXXXXXXXXXXX``` - substitute your device's ID which you can find in the console messages, or in your Shelly's local web page, Settings, Device Info menu.
-8. In the code at the top of the MQTT handler device, put 
+4. The "shellyuni-XXXXXXXXXXXX" is the important part of the name. This proves that the Shelly is talking to Scrypted's MQTT Broker.
+5. Toggling power should show a message like ```mqtt message shellies/shellyuni-C45BBE5F4727/relay/0 on``` This will be important for the subscription URL and knowing what event to listen for.
+6. Give your device a name. In the 'Add Custom MQTT Handler', type the device name and click save.
+7. Go to configure this device.
+8. In the subscription URL, you want it to subscribe to your device. The url is formatted like ```mqtt://localhost/shellies/shellyuni-XXXXXXXXXXXX``` - substitute your device's ID which you can find in the console messages, or in your Shelly's local web page, Settings, Device Info menu.
+9. In the code at the top of the MQTT handler device, put 
 
 ```
 mqtt.subscribe({
