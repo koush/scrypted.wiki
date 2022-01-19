@@ -34,6 +34,9 @@ docker pull koush/scrypted
 # run the image, saving the database and configuration files in a subdirectory named "scrypted"
 docker run \
   --network host \
+  --device=/dev/video10:/dev/video10 \
+  --device=/dev/video11:/dev/video11 \
+  --device=/dev/video12:/dev/video12 \
   -d --restart unless-stopped \
   -v ~/.scrypted/volume:/server/volume koush/scrypted
 ```
@@ -53,6 +56,10 @@ services:
         container_name: scrypted
         restart: unless-stopped
         network_mode: host
+        devices:
+            - /dev/video10:/dev/video10
+            - /dev/video11:/dev/video11
+            - /dev/video12:/dev/video12
         volumes:
             - ~/.scrypted/volume:/server/volume
         logging:
