@@ -56,10 +56,12 @@ services:
         container_name: scrypted
         restart: unless-stopped
         network_mode: host
-        devices:
-            - /dev/video10:/dev/video10
-            - /dev/video11:/dev/video11
-            - /dev/video12:/dev/video12
+# uncomment to pass through hardware acceleration devices.
+# this is generally not necessary, and not supported on some systems.
+#        devices:
+#            - /dev/video10:/dev/video10
+#            - /dev/video11:/dev/video11
+#            - /dev/video12:/dev/video12
         volumes:
             - ~/.scrypted/volume:/server/volume
         logging:
