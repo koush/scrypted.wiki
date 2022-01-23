@@ -3,7 +3,7 @@ Below are the instructions to run Scrypted locally.
 
 ### Linux Installation (including Raspberry Pi)
 
-**Please be aware that a local installation will download Node 16 which may cause problems with other software that relies on older versions of Node.**
+**Raspberry Pi** users should not perform a local installation on top of anything but the *latest* official Raspbian Lite image. Installing on top of other software OS distributions (**such as Homebridge or HOOBS) will cause conflicts. [Docker](https://github.com/koush/scrypted/wiki/Docker#raspberry-pi) is highly recommended to keep the systems isolated.
 
 This [script](https://github.com/koush/scrypted/blob/main/docker/install-scrypted-dependencies-linux.sh) will download all the dependencies, including node 16, python, and install Scrypted as a service. Use the copy to clipboard button to copy the script below and then paste it into a terminal.
 
