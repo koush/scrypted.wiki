@@ -1,4 +1,4 @@
-HomeKit Secure Video requires a motion sensor to trigger recordings on the Home Hub (AppleTV, HomePod, etc). If a camera is not supported by a plugin, OpenCV can be used with the generic RTSP plugin to analyze the video for motion.
+HomeKit Secure Video requires a motion sensor to trigger recordings on the Home Hub (AppleTV, HomePod, etc). If a camera is not supported by a plugin, OpenCV can be used with the generic RTSP plugin to analyze the video for motion. Instructions are available below, or a [video is available if preferred](https://youtu.be/41y-rR6WRpo).
 
 # OpenCV Plugin Setup
 
