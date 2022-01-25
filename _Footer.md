@@ -1,0 +1,1 @@
+*PAM-Diff can be used instead, but for the purpose of this tutorial openCV will be used. OpenCV will perform better than PAM-Diff, but will use more CPU
