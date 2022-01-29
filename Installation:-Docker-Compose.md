@@ -20,12 +20,13 @@ services:
                 max-size: "10m"
                 max-file: "10"
 
-watchtower:
-    image: containrrr/watchtower
-    volumes:
-        - /var/run/docker.sock:/var/run/docker.sock
-        - /root/.docker/config.json:/config.json
-    command: --interval 30
+    # watchtower manages auto updates
+    watchtower:
+        image: containrrr/watchtower
+        volumes:
+            - /var/run/docker.sock:/var/run/docker.sock
+            - /root/.docker/config.json:/config.json
+        command: --interval 30
 ```
 
 
