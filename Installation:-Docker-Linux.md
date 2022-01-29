@@ -1,5 +1,5 @@
 1. [Install Docker](https://github.com/koush/scrypted/wiki/Installing-Docker-(Linux)) if necessary.
-2. [Install Watchtower](https://containrrr.dev/watchtower/) to automatically update your Scrypted Docker image after installation.
+2. [Install Watchtower](https://containrrr.dev/watchtower/). This will handle autoupdates of Scrypted.
 3. Run the following in Terminal to install Scrypted:
 
 ```sh
