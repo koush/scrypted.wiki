@@ -11,5 +11,3 @@
     * This is optional but highly recommended. It keeps a short video loop of the stream in memory leading up to the motion.  
 6. Pair with the Scrypted Server accessory using your HomeKit app on iOS or Mac.
 7. Enable recording on the cameras in HomeKit.
-
-View the sidebar for other topics.
