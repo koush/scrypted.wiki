@@ -15,5 +15,5 @@ Select "Volume" tab and press "Add Folder", choose a folder on the nas where you
 Then choose the "Network" tab and select "Use the same network as Docker host" 
 ![Picture of launch-page](http://scrypted.jorgen.net/img/6_adv_network.png)
 
-Press "Apply" and you will see the summary, press done and if you selected "Run this container after the wizard is finished" you can now connect to Scrypted at https://{IP of nas}:9443/
+Press "Apply" and you will see the summary, press done and if you selected "Run this container after the wizard is finished" you can now connect to Scrypted at https://{IP of nas}:10443/
 ![Picture of launch-page](http://scrypted.jorgen.net/img/7_summary.png)
