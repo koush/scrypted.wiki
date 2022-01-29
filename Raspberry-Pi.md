@@ -1,4 +1,4 @@
-#### Check Raspbian Version
+## Check Raspbian Version
 
 Install the latest Raspbian Lite (no UI).
 
@@ -6,13 +6,13 @@ If you are already running Raspbian **Lite** version by running `cat /etc/os-rel
 
 If upgrading is not possible, use the `koush/scrypted:16` docker image if you encounter any startup errors.
 
-#### Preparing the Raspberry Pi
+## Preparing the Raspberry Pi
 
 ```sh
 sudo apt update && sudo apt upgrade
 ```
 
-#### GPU Setup
+## GPU Setup
 
 Set your GPU Memory as high as possible.
 
