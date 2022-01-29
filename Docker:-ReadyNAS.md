@@ -29,7 +29,7 @@ IMAGE3_TBD
 * Name: koush/scrypted:latest (Registry: DockerHub)
 * Always pull the image: Yes
 * Publish all exposed ports: Yes
-* Port mapping: host 9443 — container 9443 (TCP)
+* Port mapping: host 10443 — container 10443 (TCP)
 
 ### Advanced container settings:
 
