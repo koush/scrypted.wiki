@@ -13,7 +13,7 @@ Set your GPU Memory as high as possible.
   * Set it as high as possible. E.g, `256` for Raspberry Pi 4.
 4. `Finish` and Save. Reboot your Pi.
 
-#### Installation
+## 3. Installation
 
 Install using one of the following methods:
  * [Docker](https://github.com/koush/scrypted/wiki/Installation:-Docker-Linux) - This is the recommended method. Local installation may interfere with other software, like Homebridge, Home Assistant, or HOOBS.
