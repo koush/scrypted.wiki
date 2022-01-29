@@ -1,5 +1,5 @@
 1. [Install Docker](https://github.com/koush/scrypted/wiki/Installing-Docker-(Linux)) if necessary.
-  * The following steps assume you added your user to the docker group. Otherwise the commands will fail without `sudo` (do not use this).
+  * The following steps assume you added your user to the docker group.
 2. Install Watchtower. This will handle autoupdates of Scrypted.
 
 ```
