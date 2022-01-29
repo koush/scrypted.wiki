@@ -52,6 +52,9 @@ sudo systemctl enable scrypted.service && sudo systemctl start scrypted.service
 Create a login script:
 
 ```
+
+
+sudo nano /Library/LaunchDaemons/com.scrypted.server.plist
 echo npx -y scrypted serve > ~/scrypted-serve.sh
 chmod +x ~/scrypted-serve.sh
 
