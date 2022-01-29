@@ -8,4 +8,4 @@ newgrp docker
 # you may need to log out and back in to apply the user changes.
 ```
 
-Docker is now installed. You can continue with the [Scrypted Docker Installation](https://github.com/koush/scrypted/wiki/Installation:-Docker-Linux).
+Docker is now installed. You can continue with the [Scrypted Installation](https://github.com/koush/scrypted/wiki/Installation:-Docker-Linux).
