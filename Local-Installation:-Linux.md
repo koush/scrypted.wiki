@@ -4,8 +4,6 @@ This [script](https://github.com/koush/scrypted/blob/main/docker/install-scrypte
 curl -s https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scrypted-dependencies-linux.sh | sudo SERVICE_USER=$USER bash
 ```
 
-You're done.
-
-Scrypted is running at: https://localhost:10443/
+Scrypted is now running at: https://localhost:10443/
 
 Note that it is `https` and that you'll be asked to approve/ignore the website certificate.
