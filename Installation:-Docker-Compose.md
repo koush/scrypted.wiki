@@ -20,7 +20,7 @@ services:
                 max-size: "10m"
                 max-file: "10"
 
-    # watchtower manages auto updates
+    # watchtower manages auto updates. this is optional.
     watchtower:
         image: containrrr/watchtower
         volumes:
