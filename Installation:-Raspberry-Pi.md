@@ -24,5 +24,5 @@ Set your GPU Memory as high as possible.
 
 #### Installation
 
-Continue with [Local Installation](https://github.com/koush/scrypted/wiki/Local-Installation) or [Docker instructions](#docker).
+Continue with [Local Installation](https://github.com/koush/scrypted/wiki/Installation:-Linux) or [Docker instructions](#docker).
 
