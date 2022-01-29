@@ -1,6 +1,10 @@
 1. [Install Docker](https://github.com/koush/scrypted/wiki/Installing-Docker-(Linux)) if necessary.
 2. Install Watchtower. This will handle autoupdates of Scrypted.
-  * `docker run -d --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower`
+
+```
+docker run -d --name watchtower -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower
+```
+
 3. Run the following in Terminal to install Scrypted:
 
 ```sh
