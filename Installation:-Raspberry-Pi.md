@@ -15,9 +15,4 @@ Set your GPU Memory as high as possible.
 
 ## 3. Installation
 
-Your Raspberry Pi is now ready.
-
-Install using one of the following methods:
- * [Docker](https://github.com/koush/scrypted/wiki/Installation:-Docker-Linux) - This is the recommended method. Local installation may interfere with other software, like Homebridge, Home Assistant, or HOOBS.
- * [Docker Compose](https://github.com/koush/scrypted/wiki/Installation:-Docker-Compose)
- * [Local Installation](https://github.com/koush/scrypted/wiki/Installation:-Linux) - Use this if Docker scares you or whatever.
+Your Raspberry Pi is now ready. Continue with one of the generic [Linux Installation](https://github.com/koush/scrypted/blob/main/README.md#installation) options.
