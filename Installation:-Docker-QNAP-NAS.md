@@ -1,0 +1,19 @@
+Start Container Station(Docker) and select "Create" search for scrypted, select koush/scrypted and press "Install" 
+
+![Install Screen](https://sanity.fail/Scrypted/Install.png)
+
+It will show the general settings, please press "Advanced Settings" 
+
+![Advanced Settings](https://sanity.fail/Scrypted/Container.png)
+
+Select "Shared Folder" tab and press "Add" from the Volume on Host, choose a folder on the nas where you would like to store all files used by Scrypted (that way all settings will survive upgrades of the docker image)
+
+![Volume](https://sanity.fail/Scrypted/Volume.png)
+
+Then choose the "Network" tab and change the "Network Mode" to "Host"
+
+![Network Mode](https://sanity.fail/Scrypted/Network-Mode.png) 
+
+Select "Create" and you will see the summary, press "Ok" and you can now connect to Scrypted at https://{IP of nas}:10443/ 
+
+![Summary Page](https://sanity.fail/Scrypted/Summary.png)
