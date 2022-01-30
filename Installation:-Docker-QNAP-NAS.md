@@ -1,4 +1,4 @@
-Start Container Station(Docker) and select "Create" search for scrypted, select koush/scrypted and press "Install" 
+Start "Container Station" and select "Create" search for scrypted, select koush/scrypted and press "Install" 
 
 ![Install Screen](https://sanity.fail/Scrypted/Install.png)
 
