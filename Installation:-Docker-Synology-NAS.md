@@ -1,5 +1,7 @@
 [List of Synology NAS that can run docker](https://www.synology.com/en-global/dsm/packages/Docker)
 
+Before you start, make sure the homekit and apple devices with home app can access the synology. If you can't access the Synology, make sure to turn off the Synology's firewall under "Control Panel > Security > Firewall" or make exception for all ports for them. Homekit uses dynamic ports to access the scrypted.
+
 Start Docker and select "Registry" search for scrypted, select koush/scrypted and press "Download"
 ![Picture of download-page](http://scrypted.jorgen.net/img/1_download.png)
 
