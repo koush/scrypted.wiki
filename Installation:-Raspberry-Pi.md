@@ -1,6 +1,6 @@
 ## 1. Check Raspbian Version
 
-Install the latest Raspbian Lite (no UI).
+Install the latest Raspbian Lite (no UI) using the [Raspberry Pi memory card creator](https://www.raspberrypi.com/software/).
   * If you are already running Raspbian **Lite**, verify it is the latest version by running `cat /etc/os-release` in a Terminal. If you are running Raspbian Buster, you should [update to the latest version of Raspbian](https://www.raspberrypi.com/documentation/computers/getting-started.html) by doing a brand new installation. You may also apply [upgrade the OS in place](https://www.tomshardware.com/how-to/upgrade-raspberry-pi-os-to-bullseye-from-buster), but this is error prone and not recommended.
 
 <!---
