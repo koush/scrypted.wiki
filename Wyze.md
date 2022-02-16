@@ -9,6 +9,9 @@ This guide documents how to set up Wyze Cameras with the Dafang-Hack mod to enab
 ### Flashing Dafang-Hacks
 It should be noted that as of [Some of the more recent Wyze Cam firmware releases](https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks/issues/669), you will not be able to flash the firmware without a bit of trickery BEYOND the recommended procedure. I would recommend heading to the [Dafang-Hacks](https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks) repo and pulling a FULL copy from the page. In there, you will find older firmware under [/firmware_original/](https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks/tree/master/firmware_original) directory for your camera. The older the better in this case. You can also use the Way Back machine to go to Wyze's support pages and pull an old firmware. This can be mixed though and sub optimal.
 
+IF YOU ARE ON THE NEW FIRMWARE:
+Grab the old firmware unplug the USB cable, remove the card and remove all files on the SD card, place the demo.bin file in the root, insert the card, hold the Setup button and plug in the USB cable and continue to hold the setup button for 10 seconds. Then wait 3-5 minutes. Once done, we are ready to get started.
+
 How to flash. [Original source here](https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks/blob/master/hacks/install_cfw.md)
 
 1. Take the micro SD card you wish to use and format it to **FAT32 SPECIFICALLY**. Other formats won't work, so its suggested you use this. If your SD card is large (larger than 4gb) I would suggest either finding a smaller one, or you COULD partition a small bit of it. This latter method may not work though. You can also just leave it as is but formatted to FAT32. I do this, and it seems to work just fine.
