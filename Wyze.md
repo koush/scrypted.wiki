@@ -86,15 +86,22 @@ This field won't display a green paper airplane icon for saving. Instead click t
 # FAQ.
 
 Q. Can Dafang Hacks be installed on a Wyze Cam V3, outdoor, or Pan V2
+
 A. UNSURE. Their documentation isn't exactly clear on this over at Dafang Hacks. You can try it though and see if it works. There are some nuances for V3's though. Doorbells are outright not supported. Outdoor cameras should be treated like a static V2 (not Pan)
 
+
 Q. Why should I go with Dafang hacks instead of RTSP firmware/Docker-bridge?
+
 A. First, Dafang hacks lets you forward motion events gained on the camera to MQTT. This will mean you do not need to use OpenCV, and therefore, is lighter on resources. The camera already does motion processing, so this is a distinct advantage. Second, Dafang Hacks cameras dont talk to anything other than GitHub occasionally for updates. Wyze can't come through and remove or convert your firmware. If Wyze goes down or out of business, you still can use the camera (the are LAN only). Finally, they are hyper customizable allowing you to get full audio in Scrypted. The Docker bridge project is also very early as well and is therefore less viable at this time.
 
+
 Q. Can I build the SD card on a Pi?
+
 A. Yes :) if you know how to work with it.
 
+
 Q. What are the advantage/disadvantages of each?
+
 A. Lets go into this.
 
 Dafang Hacks Pros:
@@ -139,7 +146,9 @@ Cons:
 7. Not a lot of customization with the Wyze firmware. So you are a bit limited.
 8. OpenCV is REQUIRED for motion processing for use of HomeKit Secure Video which uses more resources.
 
+
 Q. Which firmware should I use?
+
 A. Depends on platform. I will say Dafang Hacks is always the best, but newer cameras can't work it. You need to pick from the options and review the Pros/Cons stated above. For more information, here are some links to each project.
 
 [Dafang Hacks GitHub page](https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks)
