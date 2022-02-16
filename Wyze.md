@@ -1,4 +1,4 @@
-This guide documents how to set up Wyze Cameras with the Dafang-Hack mod to enable motion alerts and RTSP streams.
+This guide documents how to set up Wyze Cameras with the Dafang-Hack mod to enable motion alerts, RTSP streams, and enable to use of HomeKit Secure Video (HKSV).
 
 ## MQTT
 
@@ -82,3 +82,66 @@ This field won't display a green paper airplane icon for saving. Instead click t
 ### Homekit
 24. From the plugins page, open the Homekit plugin. In the settings panel, you can see the pairing info needed to add Scrypted to homekit.
 25. In the "Homekit" panel, click console button to view the homekit QR code.
+
+# FAQ.
+
+Q. Can Dafang Hacks be installed on a Wyze Cam V3, outdoor, or Pan V2
+A. UNSURE. Their documentation isn't exactly clear on this over at Dafang Hacks. You can try it though and see if it works. There are some nuances for V3's though. Doorbells are outright not supported. Outdoor cameras should be treated like a static V2 (not Pan)
+
+Q. Why should I go with Dafang hacks instead of RTSP firmware/Docker-bridge?
+A. First, Dafang hacks lets you forward motion events gained on the camera to MQTT. This will mean you do not need to use OpenCV, and therefore, is lighter on resources. The camera already does motion processing, so this is a distinct advantage. Second, Dafang Hacks cameras dont talk to anything other than GitHub occasionally for updates. Wyze can't come through and remove or convert your firmware. If Wyze goes down or out of business, you still can use the camera (the are LAN only). Finally, they are hyper customizable allowing you to get full audio in Scrypted. The Docker bridge project is also very early as well and is therefore less viable at this time.
+
+Q. Can I build the SD card on a Pi?
+A. Yes :) if you know how to work with it.
+
+Q. What are the advantage/disadvantages of each?
+A. Lets go into this.
+
+Dafang Hacks Pros:
+1. Cloud indépendance. It doesn't collect data, and you get the privacy you want.
+2. On device motion processing forwarded via MQTT (less stressful on your server running Scrypted) for HKSV
+3. The ability to use the MP3 audio spec and get compatible audio for HomeKit
+4. The ability to adjust a LOT of things on the camera. Not just image/audio.
+5. It also runs its own RTSP server, so if you are gonna do the official firmware, might as well do this.
+6. LOTS of notification types, from Telegram to email on top of HomeKit with HKSV.
+
+Cons:
+1. Its tough to install when users are already on latest WYZE firmware
+2. You can't use Wyze devices that depend on the camera (contact sensors)
+4. Doesn't support ALL cameras. Some models use a different chipset, and are thus not supported.
+
+Docker Bridge Pros:
+1. Self contained bridge you can forward to anything using its own RTSP addresses (if you run scrypted or Home Assistant, this is a no brainer)
+2. An official Home Assistant add-on (need a Supervised install or hassOS)
+3. You dont need to do ANY firmware flashing. It runs on the latest stock firmware cameras.
+
+Cons:
+1. The bridge project is new, and breaks down A LOT with the frequent requests Scrypted makes.
+2. Need to use OpenCV for image processing for HKSV which is harder on your Scrypted Server.
+3. Could be made obsolete by WYZE should they not want anyone to do this.
+4. The bridge may do ONLINE only mode, or LAN only mode. Online only can eat bandwidth.
+5. The project doesn't get tons of development at the moment.
+6. Cloud dependent. Wyze gets your data, and you still need them to exist to a certain extent.
+7. Audio needs to be transcoded unless removed from the stream in Scrypted.
+
+OFFICIAL RTSP FIRMWARE Pros:
+1. Made by wyze and only needs to be flashed. After that, they update it, and it's "supported". 
+2. Supports the Wyze Cam V3 (officially, not theoretically)
+3. Still lets you integrate it to the Wyze app and use their motion events for NON HomeKit users for notifications.
+
+Cons:
+1. This is a beta, not actively developed firmware from Wyze. They seem not very keen on integrating it. And seeing as they killed off the ability to flash a CFW without a bit more work, it seems they dont want to add it in.
+2. No doorbells. Sorry :(
+3. Wyze may kill this off and move you to stock firmware at ANY time as the project is dead.
+4. Cloud dependent. While you can stream with RTSP, their official firmware doesn't like to be offline for long and will often error out because of it (in my experience)
+5. This firmware is BUGGY. They never fixed it all the way, and many things go wrong.
+6. Audio needs to be transcoded. No way around it unless you remove audio all together.
+7. Not a lot of customization with the Wyze firmware. So you are a bit limited.
+8. OpenCV is REQUIRED for motion processing for use of HomeKit Secure Video which uses more resources.
+
+Q. Which firmware should I use?
+A. Depends on platform. I will say Dafang Hacks is always the best, but newer cameras can't work it. You need to pick from the options and review the Pros/Cons stated above. For more information, here are some links to each project.
+
+[Dafang Hacks GitHub page](https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks)
+[Wyze Cam official RTSP firmware](https://support.wyze.com/hc/en-us/articles/360026245231-Wyze-Cam-RTSP)
+[Docker-Wyze-Bridge GitHub](https://github.com/mrlt8/docker-wyze-bridge)
