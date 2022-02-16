@@ -25,7 +25,7 @@ How to flash. [Original source here](https://github.com/EliasKotlyar/Xiaomi-Dafa
 9. On the SD card, duplicate `config/wpa_supplicant.conf.dist` and rename the NEW file `wpa_supplicant.conf`
 10. (For those not using reserved IP addressed on their router) Take the file at `config/staticip.conf.dist`, duplicate it, and rename it to `staticip.conf`
 11. Open `wpa_supplicant.conf` and give the proper SSID and password for your network. Make sure they are in quotes and spelled EXACTLY. For `key_mgmt`, ONLY change it if you need too. For everyone else, `WPA-PSK` (WPA2) is totally fine.
-12. Open the `staticip.conf` file and make sure you put in the DESIRED IP address and subnet mask. You dont have to make this change if you set the reserved IP on your router. (MAC address is on the camera body). The format is `192.168.x.x net mask 255.255.255.0` as an example
+12. Open the `staticip.conf` file and make sure you put in the DESIRED IP address and subnet mask. You dont have to make this change if you set the reserved IP on your router. (MAC address is on the camera body). The format is `192.168.x.x netmask 255.255.255.0` as an example
 11. Remove the card, insert it into the camera and power it on. Then, head to your browser and enter the IP address of the camera. The default username is `root` and password `ismart12`. It is suggested you change these as anyone can look these up.
 
 Additional issues with flashing can be troubleshooted on their GitHub or looked up on their issues tab.
