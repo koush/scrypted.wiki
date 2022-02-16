@@ -6,6 +6,27 @@ This guide documents how to set up Wyze Cameras with the Dafang-Hack mod to enab
 
 ## Dafang-Hacks
 
+### Flashing Dafang-Hacks
+It should be noted that as of [Some of the more recent Wyze Cam firmware releases](https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks/issues/669), you will not be able to flash the firmware without a bit of trickery BEYOND the recommended procedure. I would recommend heading to the [Dafang-Hacks](https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks) repo and pulling a FULL copy from the page. In there, you will find older firmware under [/firmware_original/](https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks/tree/master/firmware_original) directory for your camera. The older the better in this case. You can also use the Way Back machine to go to Wyze's support pages and pull and old firmware. This can be mixed though.
+
+How to flash. [Original source here](https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks/blob/master/hacks/install_cfw.md)
+
+1. Take the micro SD card you wish to use and format it to **FAT32 SPECIFICALLY**. Other formats won't work, so its suggested you use this. If your SD card is large (larger than 4gb) I would suggest either finding a smaller one, or you COULD partition a small bit of it. This latter method may not work though.
+2. Head over to their [GitHub](https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks) and clone the full repository. You can do it as a .zip file as we will need the whole thing. Be sure to extract it.
+3. Next, I would head to the [install guide page and reference Step 1](https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks/blob/master/hacks/install_cfw.md). They will have a CFW binary for YOUR camera. Grab it and extract it. Then name it to `demo.bin`.
+4. Place the `demo.bin` file to the root of the SD card. This SD card CANNOT have any file (including the hidden macOS ones). Make sure they are deleted outright, and trash emptied. 
+5. Remove the cable from your camera and insert the card.
+6. **IMPORTANT**: while HOLDING the setup button, insert the USB cable and continue to hold that button for 10 seconds.
+7. Wait 3-5 minutes. Wyze Cam Pan models will move when done, but for static cameras, you will need to wait the full length. At the end of the wait unplug the camera and remove the card.
+8. Next, we need to copy everything from inside the `firmware_mod` folder on our cloned repo to the root of the SD card. Then we need to make a few duplicate file's and rename them.
+9. On the SD card, duplicate `config/wpa_supplicant.conf.dist` and rename the NEW file `wpa_supplicant.conf`
+10. (For those not using reserved IP addressed on their router) Take the file at `config/staticip.conf.dist`, duplicate it, and rename it to `staticip.conf`
+11. Open `wpa_supplicant.conf` and give the proper SSID and password for your network. Make sure they are in quotes and spelled EXACTLY. For `key_mgmt`, ONLY change it if you need too. For everyone else, `WPA-PSK` (WPA2) is totally fine.
+12. Open the `staticip.conf` file and make sure you put in the DESIRED IP address and subnet mask. You dont have to make this change if you set the reserved IP on your router. (MAC address is on the camera body). The format is `192.168.x.x net mask 255.255.255.0` as an example
+11. Remove the card, insert it into the camera and power it on. Then, head to your browser and enter the IP address of the camera. The default username is `root` and password `ismart13`. It is suggested you change these as anyone can look these up.
+
+Additional issues with flashing can be troubleshooted on their GitHub or looked up on their issues tab.
+
 ### MQTT
 2. In the Dafang-Hacks web ui of your camera, go to the gear icon located in the top navigation bar then network services.
 3. Enter the ip address of Scrypted. The default server port is 1883. If you didn't set up a user id and password in your MQTT plugin, you can leave those fields blank. Set your Location and Device to whatever you'd like. I used "Home" for location on all my cameras and whatever room the camera is in as the device name, i.e. "Garage". 
