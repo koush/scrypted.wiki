@@ -18,12 +18,12 @@ How to flash. [Original source here](https://github.com/EliasKotlyar/Xiaomi-Dafa
 5. Remove the cable from your camera and insert the card.
 6. **IMPORTANT**: while HOLDING the setup button, insert the USB cable and continue to hold that button for 10 seconds.
 7. Wait 3-5 minutes. Wyze Cam Pan models will move when done, but for static cameras, you will need to wait the full length. At the end of the wait unplug the camera and remove the card.
-8. Next, we need to copy everything from inside the `firmware_mod` folder on our cloned repo to the root of the SD card. Then we need to make a few duplicate file's and rename them.
+8. Next, we need to copy everything from inside the `firmware_mod` folder on our cloned repo to the root of the SD card. Then we need to duplicate a couple files and rename them.
 9. On the SD card, duplicate `config/wpa_supplicant.conf.dist` and rename the NEW file `wpa_supplicant.conf`
 10. (For those not using reserved IP addressed on their router) Take the file at `config/staticip.conf.dist`, duplicate it, and rename it to `staticip.conf`
 11. Open `wpa_supplicant.conf` and give the proper SSID and password for your network. Make sure they are in quotes and spelled EXACTLY. For `key_mgmt`, ONLY change it if you need too. For everyone else, `WPA-PSK` (WPA2) is totally fine.
 12. Open the `staticip.conf` file and make sure you put in the DESIRED IP address and subnet mask. You dont have to make this change if you set the reserved IP on your router. (MAC address is on the camera body). The format is `192.168.x.x net mask 255.255.255.0` as an example
-11. Remove the card, insert it into the camera and power it on. Then, head to your browser and enter the IP address of the camera. The default username is `root` and password `ismart13`. It is suggested you change these as anyone can look these up.
+11. Remove the card, insert it into the camera and power it on. Then, head to your browser and enter the IP address of the camera. The default username is `root` and password `ismart12`. It is suggested you change these as anyone can look these up.
 
 Additional issues with flashing can be troubleshooted on their GitHub or looked up on their issues tab.
 
