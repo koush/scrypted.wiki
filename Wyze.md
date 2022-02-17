@@ -154,3 +154,8 @@ A. Depends on platform. I will say Dafang Hacks is always the best, but newer ca
 [Dafang Hacks GitHub page](https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks)
 [Wyze Cam official RTSP firmware](https://support.wyze.com/hc/en-us/articles/360026245231-Wyze-Cam-RTSP)
 [Docker-Wyze-Bridge GitHub](https://github.com/mrlt8/docker-wyze-bridge)
+
+
+Q. 2 way audio?
+
+A. The answer, no. but theoretically yes with defang. Dafang hacks may potentially let you, and does through the browser. But, the issue we have is that the plugin we are using here is a general all purpose RTSP feed plugin. It just doesn't have a way to feed information for 2 way audio. Way back, for the homebridge-dafang plugin, it was rumored that an update would be made to interface it. Basically, someone has to make a dedicated plugin for it and make it work within HomeKits very strict standards for 2 way audio.
