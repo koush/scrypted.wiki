@@ -19,7 +19,10 @@ sudo rm /etc/systemd/system/scrypted.service
 
 ## Mac
 
-Delete the [login script](https://github.com/koush/scrypted/wiki/Local-Installation-(Advanced)#mac) you created and restart your computer.
+Delete the launchd service and restart your computer:
+```
+rm ~/Library/LaunchAgents/app.scrypted.server.plist
+```
 
 ## Delete Local Files
 
