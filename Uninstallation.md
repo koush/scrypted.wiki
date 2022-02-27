@@ -19,8 +19,9 @@ sudo rm /etc/systemd/system/scrypted.service
 
 ## Mac
 
-Delete the LaunchAgent and restart your computer:
+Unload and delete the LaunchAgent and restart your computer:
 ```
+launchctl unload ~/Library/LaunchAgents/app.scrypted.server.plist 
 rm ~/Library/LaunchAgents/app.scrypted.server.plist
 ```
 
