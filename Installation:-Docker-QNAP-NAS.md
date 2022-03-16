@@ -6,7 +6,7 @@ It will show the general settings, please press "Advanced Settings"
 
 ![Advanced Settings](https://sanity.fail/Scrypted/Container.png)
 
-Select "Shared Folder" tab and press "Add" from the Volume on Host, choose a folder on the nas where you would like to store all files used by Scrypted (that way all settings will survive upgrades of the docker image)
+Select "Shared Folder" tab and press "Add" from the Volume on Host, choose a folder on the nas where you would like to store all files used by Scrypted (that way all settings will survive upgrades of the docker image). Specify the Mount Point as /server/volume.
 
 ![Volume](https://sanity.fail/Scrypted/Volume.png)
 
