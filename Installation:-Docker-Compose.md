@@ -28,7 +28,7 @@ services:
             - /var/run/docker.sock:/var/run/docker.sock
             - /root/.docker/config.json:/config.json
         # check for updates once a day (interval is in seconds)
-        command: --interval 86400
+        command: --interval 86400 --cleanup
 ```
 
 After creating the file, run `docker-compose up`.
