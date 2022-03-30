@@ -23,6 +23,7 @@ services:
     # watchtower manages auto updates. this is optional.
     watchtower:
         image: containrrr/watchtower
+        restart: unless-stopped
         volumes:
             - /var/run/docker.sock:/var/run/docker.sock
             - /root/.docker/config.json:/config.json
