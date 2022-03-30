@@ -7,7 +7,7 @@ docker run \
   --name watchtower \
   -v /var/run/docker.sock:/var/run/docker.sock \
   containrrr/watchtower \
-  --interval 86400 --cleanup
+  --interval 3600 --cleanup
 ```
 
 3. Run the following in Terminal to install Scrypted:
