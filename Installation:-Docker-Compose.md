@@ -1,7 +1,7 @@
 
 Using docker compose instead of the command line is recommended. You can install it with `brew install docker-compose` (Mac) or `sudo apt install docker-compose` (Debian/Linux).
 
-Create the following file `docker-compose.yml`, and then run `docker-compose up`.
+Create the following file `docker-compose.yml`.
 
 ```yaml
 version: "3.5"
@@ -30,6 +30,7 @@ services:
         command: --interval 86400
 ```
 
+After creating the file, run `docker-compose up`.
 
 Scrypted is now running at: https://localhost:10443/
 
