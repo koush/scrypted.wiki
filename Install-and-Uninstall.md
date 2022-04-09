@@ -90,7 +90,7 @@ Docker is now installed. You can continue with the [Scrypted Installation](https
 ## Docker for QNAP NAS
 Start "Container Station" and select "Create" search for scrypted, select koush/scrypted and press "Install" 
 
-![Install Screen](https://sanity.fail/Scrypted/Install.png =x250)
+![Install Screen](https://sanity.fail/Scrypted/Install.png | width=250)
 
 It will show the general settings, please press "Advanced Settings" 
 
