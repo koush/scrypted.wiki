@@ -7,11 +7,11 @@ After successful installation Scrypted is accessible at: https://localhost:10443
 
 Note that it is `https` and that you'll be asked to approve/ignore the website certificate.
 
-# Docker
+# Installation
 Docker (via `docker compose`) is the preferred install method.
 
 ## Linux Docker
-1. [Install Docker](https://github.com/koush/scrypted/wiki/Installing-Docker-(Linux)) if necessary. The following steps assume you added your user to the docker group.
+1. [Install Docker](https://github.com/koush/scrypted/wiki/Install-and-Uninstall-(work-in-progress)#install-docker-linux) if necessary. The following steps assume you added your user to the docker group.
 2. Install Watchtower. This will handle autoupdates of Scrypted.
 
 ```
@@ -47,7 +47,7 @@ newgrp docker
 # you may need to log out and back in to apply the user changes.
 ```
 
-Docker is now installed. You can continue with the [Scrypted Installation](https://github.com/koush/scrypted/wiki/Installation:-Docker-Linux).
+Docker is now installed. You can continue with the [Scrypted Installation](https://github.com/koush/scrypted/wiki/Install-and-Uninstall-(work-in-progress)#linux-docker).
 
 
 # Local Install (without Docker)
@@ -95,3 +95,41 @@ npx -y scrypted serve
   * `volume` - the database
   * `node_modules` - the app
 
+
+# Uninstall
+Uninstall method depends on how you installed Scrypted.
+
+## Docker
+
+Simply stop the container.
+
+```sh
+# get container id
+docker ps
+docker kill <id>
+```
+
+## Local
+After uninstall for Linux or Mac, do not forget to [Cleanup (Delete Local Files)](https://github.com/koush/scrypted/wiki/Install-and-Uninstall-(work-in-progress)#cleanup)
+
+### Linux
+
+```sh
+sudo systemctl stop scrypted.service
+sudo rm /etc/systemd/system/scrypted.service
+```
+
+### Mac
+
+Unload and delete the LaunchAgent and restart your computer:
+```
+launchctl unload ~/Library/LaunchAgents/app.scrypted.server.plist 
+rm ~/Library/LaunchAgents/app.scrypted.server.plist
+```
+
+### Cleanup (Delete Local Files)
+After Scrypted is stopped, the local files can be found and removed:
+
+```sh
+sudo rm -rf ~/.scrypted
+```
