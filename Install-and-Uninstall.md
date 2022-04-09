@@ -108,7 +108,43 @@ Select "Create" and you will see the summary, press "Ok" and you can now connect
 
 ![Summary Page](https://sanity.fail/Scrypted/Summary.png)
 
+## Docker ReadyNAS
+First of all, you need **Intel-based ReadyNAS** (tested on ancient ReadyNAS Ultra 2) and ReadyNAS OS.
 
+Looks like Netgear almost abandoned ReadyNAS(OS) so it can be tricky to install and run Docker.
+
+### Install Docker for ReadyNAS
+The only (easy) way to get Docker is to install Docker CE CLI from ReadyNAS OS store or from [.deb package](https://github.com/Mhynlo/readynas-docker-cli) thru ReadyNAS OS web-interface (Main menu - Apps - Upload).
+
+IMAGE1_TBD
+
+In same way we can install Portainer (web-interface for Docker) [from here](https://github.com/Mhynlo/readynas-portainer). Beware, version from ReadyNAS store is broken and will not install!
+
+### Portainer setup
+
+You should manually add a container to store Scrypted data.
+
+IMAGE2_TBD
+
+### Scrypted setup
+
+* Containers — Add container
+
+IMAGE3_TBD
+
+**Basic settings**
+
+* Name: koush/scrypted:latest (Registry: DockerHub)
+* Always pull the image: Yes
+* Publish all exposed ports: Yes
+* Port mapping: host 10443 — container 10443 (TCP)
+
+**Advanced container settings**
+
+* Volumes - Map additional volume — (here add a container from step LINK_HERE_TBD)
+* Restart policy — always (or Unless stopped, you choose)
+
+Last one step is to press big blue "Deploy the container" button
 
 ## Docker Desktop
 Docker Desktop for Mac/Windows is **not supported**.
@@ -119,9 +155,9 @@ Docker Desktop for Mac or Windows will have limited functionality due to host ne
 
 
 
-# Local Install (without Docker)
+## Local Install (without Docker)
 
-## MacOS
+### MacOS
 1. Install [node 16](https://nodejs.org/en/download/).
 2. Install [Homebrew](https://brew.sh).
 3. Copy and paste the following script into Terminal to complete the installation of Scrypted itself.
@@ -130,7 +166,7 @@ Docker Desktop for Mac or Windows will have limited functionality due to host ne
 curl -s https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scrypted-dependencies-mac.sh | bash
 ```
 
-## Linux
+### Linux
 This [script](https://github.com/koush/scrypted/blob/main/docker/install-scrypted-dependencies-linux.sh) will download all the dependencies, including node 16, python, and install Scrypted as a service. Use the copy to clipboard button to copy the script below and then paste it into a terminal.
 
 ```sh
@@ -141,13 +177,12 @@ curl -s https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scr
 
 
 
-## (Advanced) Local Install for Linux/Mac
-### Prerequisites
-
+### (Advanced) Local Install for Linux/Mac
+**Prerequisites**
 * Node v16 (other versions, including v17, may not work)
 * Other various dependencies can be found in the Scrypted [Linux Dockerfile](https://github.com/koush/scrypted/blob/main/docker/Dockerfile.common) or the [Mac install script](https://github.com/koush/scrypted/blob/main/docker/install-scrypted-dependencies-mac.sh).
 
-### Run in Terminal (Linux/Mac)
+**Run in Terminal (Linux/Mac)**
 
 ```sh
 # Verify node version ~v16.13.0
@@ -158,7 +193,7 @@ node -v
 npx -y scrypted serve
 ```
 
-### Installation Notes
+**Installation Notes**
 
 `npx scrypted serve` will install scrypted to your `$HOME/.scrypted`, and will contain the following directories:
   * `volume` - the database
