@@ -1,6 +1,5 @@
-1. Install [node 16](https://nodejs.org/en/download/).
-2. Install [Homebrew](https://brew.sh).
-3. Copy and paste the following script into Terminal to complete the installation of Scrypted itself.
+1. Install [Homebrew](https://brew.sh).
+2. Copy and paste the following script into Terminal to complete the installation of Scrypted itself.
 
 ```sh
 curl -s https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scrypted-dependencies-mac.sh | bash
