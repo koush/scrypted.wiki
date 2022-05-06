@@ -26,7 +26,6 @@ services:
         restart: unless-stopped
         volumes:
             - /var/run/docker.sock:/var/run/docker.sock
-            - /root/.docker/config.json:/config.json
         # check for updates once a day (interval is in seconds)
         command: --interval 3600 --cleanup
 ```
