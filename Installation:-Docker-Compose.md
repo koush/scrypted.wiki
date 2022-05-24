@@ -30,7 +30,7 @@ services:
         command: --interval 3600 --cleanup
 ```
 
-After creating the file, run `docker-compose up`.
+After creating the file, run `docker-compose up -d`.
 
 Scrypted is now running at: https://localhost:10443/
 
