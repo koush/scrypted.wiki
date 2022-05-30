@@ -26,7 +26,7 @@ services:
         restart: unless-stopped
         volumes:
             - /var/run/docker.sock:/var/run/docker.sock
-        # check for updates once a day (interval is in seconds)
+        # check for updates once an hour (interval is in seconds)
         command: --interval 3600 --cleanup
 ```
 
