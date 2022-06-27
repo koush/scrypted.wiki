@@ -3,7 +3,7 @@ This [script](https://github.com/koush/scrypted/blob/main/docker/install-scrypte
 ```sh
 mkdir -p ~/.scrypted
 curl -s https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scrypted-dependencies-linux.sh > ~/.scrypted/install-scrypted-dependencies-linux.sh 
-bash ~/.scrypted/install-scrypted-dependencies-mac.sh
+bash ~/.scrypted/install-scrypted-dependencies-linux.sh
 ```
 
 Scrypted is now running at: https://localhost:10443/
