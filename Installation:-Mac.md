@@ -1,5 +1,5 @@
 1. Install [Homebrew](https://brew.sh).
-2. Use the copy to clipboard button to copy the entire script, and then paste the contents into Terminal to install Scrypted.
+2. Use the Copy button in the snippet below to copy the entire script, and then paste the contents into Terminal to install Scrypted.
 
 ```sh
 mkdir -p ~/.scrypted
