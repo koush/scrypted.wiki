@@ -4,8 +4,9 @@ Use the Copy button in the snippet below to copy the entire script, and then pas
 
 ```sh
 mkdir -p ~/.scrypted
-curl -s https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scrypted-dependencies-linux.sh > ~/.scrypted/install-scrypted-dependencies-linux.sh 
-sudo SERVICE_USER=$USER bash ~/.scrypted/install-scrypted-dependencies-linux.sh
+curl -s https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scrypted-dependencies-linux.sh > ~/.scrypted/install-scrypted-dependencies-linux.sh
+chmod +x ~/.scrypted/install-scrypted-dependencies-linux.sh
+sudo SERVICE_USER=$USER ~/.scrypted/install-scrypted-dependencies-linux.sh
 ```
 
 Scrypted is now running at: https://localhost:10443/
