@@ -1,4 +1,4 @@
-This [script](https://github.com/koush/scrypted/blob/main/docker/install-scrypted-dependencies-mac/sh) will download all the dependencies, including node, python, and install Scrypted as a service.
+This [script](https://github.com/koush/scrypted/blob/main/docker/install-scrypted-dependencies-mac.sh) will download all the dependencies, including node, python, and install Scrypted as a service.
 
 1. Install [Homebrew](https://brew.sh).
 2. Use the Copy button in the snippet below to copy the entire script, and then paste the contents into Terminal to install Scrypted.
