@@ -33,13 +33,13 @@ Run `node` in Terminal and paste/run the following:
 var Service = require('node-windows').Service;
 
 var svc = new Service({
-  name:'Scrypted',
+  name: 'Scrypted',
   description: 'Scrypted Home Automation',
-  script: '$($SERVICE_JS_ESCAPED_PATH)',
+  script: process.env.HOME + '\\service.js',
   env: [
     {
       name: "USERPROFILE",
-      value: '$($USER_HOME_ESCAPED)'
+      value: process.env.HOME
     },
   ]
 });
