@@ -1,4 +1,4 @@
-Windows Installation is still experimental.
+Windows Installation is still experimental. Please report any issues.
 
 This [script](https://github.com/koush/scrypted/blob/main/docker/install-scrypted-dependencies-win.ps1) will download all the dependencies, including node, python, and install Scrypted as a service.
 
