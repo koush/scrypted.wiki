@@ -17,4 +17,9 @@ Please add and update your experiences to help other users determine
 ## AD410 Doorbell
 |Status|Firmware Version|Settings|Plugin Version|Doorbell Type|Two-way Audio|Comments|
 |:------|:------|:------|:------|:------|:------|:------|
-|Working|1.000.0000000.7.R.210220|Default|0.0.95|Amcrest|Amcrest|No issues and speaker volume normal. (Example item by jjishere)|
+|Working|1.000.0000000.7.R.210220|Default|0.0.95|Amcrest|Amcrest|No issues and speaker volume normal. (Example item by jjishere)
+
+## Dahua DHI-VTO2211G-WP Doorbell
+|Status|Firmware Version|Settings|Plugin Version|Doorbell Type|Two-way Audio|Comments|
+|:------|:------|:------|:------|:------|:------|:------|
+|Working|4.511.0000000.0.R.211116|Default|0.0.103|Dahua|ONVIF|No issues and speaker volume normal.
