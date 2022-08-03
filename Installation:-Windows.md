@@ -3,7 +3,7 @@ Windows Installation is still experimental. Please report any issues.
 This [script](https://github.com/koush/scrypted/blob/main/docker/install-scrypted-dependencies-win.ps1) will download all the dependencies, including node, python, and install Scrypted as a service.
 
 1. During installation, a firewall permission dialog may be shown. This must be set to allow all networks, including public networks.
-2. Use the Copy button in the snippet below to copy the entire script, and then paste the contents into a PowerShell Terminal to install Scrypted.
+2. Use the Copy button in the snippet below to copy the entire script, and then paste the contents into a **PowerShell Terminal** to install Scrypted.
 
 ```sh
 iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scrypted-dependencies-win.ps1'))
