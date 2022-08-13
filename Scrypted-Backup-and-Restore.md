@@ -1,4 +1,4 @@
-The Scrypted database can be copied to another PC by migrating the `volume`. The `volume` path depends on your current installation host platform:
+The Scrypted database can be copied to another server by copying the `volume` directory. The `volume` path depends on your current installation host platform:
 
 * Linux
   * `~/.scrypted/volume`
