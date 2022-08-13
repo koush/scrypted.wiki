@@ -1,13 +1,10 @@
-The Scrypted database can be copied to another PC by migrating the `volume`. The `volume` path depends on your current installation method:
+The Scrypted database can be copied to another PC by migrating the `volume`. The `volume` path depends on your current installation host platform:
 
-* Docker
-   * the directory mapped with the `-v` argument. Typically `~/.scrypted/volume` if you followed a guide.
-* Docker Compose
-   * the directory mapped under `volumes`. Typically `~/.scrypted/volume` if you followed a guide.
-* npx
-   * `~/.scrypted/volume`
-* git checkout
-   * `cd /path/to/checkout/of/scrypted`
-   * the volume is located in `server/volume`
+* Linux
+ * `~/.scrypted/volume`
+* Mac
+ * `~/.scrypted/volume`
+* Windows
+ * `C:\Users\USERNAME\.scrypted\volume`
 
-Copy the `volume` to your new host, and place it in the appropriate location.
+Copy the `volume` to your new host platform, and place it in the appropriate location. The volume can be restored on any other Scrypted installation, even an architecture or host OS.
