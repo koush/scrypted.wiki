@@ -6,7 +6,7 @@ sh get-docker.sh
 # add current user to docker group
 sudo usermod -aG docker $USER
 newgrp docker
-# reboot to ensure system changes take effect.
+# reboot your server to ensure system changes take effect
 ```
 
 Docker is now installed. You can continue with the [Scrypted Installation](https://github.com/koush/scrypted/wiki/Installation:-Docker-Linux).
