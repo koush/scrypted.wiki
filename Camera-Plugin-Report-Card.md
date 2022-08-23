@@ -1,5 +1,5 @@
 |Manufacturer|Local|Codecs|Motion|Two Way Audio|Snapshots|Doorbell|Notes                                             |
-|------------|-----|------|------|-------------|---------|--------|--------------------------------------------------|
+|------------|-----|------|------|-------------|---------|--------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |Unifi       |    Y|     A|     A|            A|        B|       Y| This is the only local camera known to support the Opus audio codec, which is the ideal codec for streaming. Snapshots are only refreshed every 10 seconds. Offers 3 streams.|
 |Amcrest     |    Y|    A-|  A   |            B|A        |       Y| Amcrest Two Way Audio is buggy. If the camera supports ONVIF Two Way Audio, use that.                                                  |
 |Hikvision   |    Y|    A-|  A   |            B|         A|      N|Hikvision Two Way Audio is buggy. If the camera supports ONVIF Two Way Audio, use that.                                                  |
