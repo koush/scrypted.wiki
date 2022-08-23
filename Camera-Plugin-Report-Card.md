@@ -9,3 +9,5 @@ This report card is intended to help guide your purchasing decisions. Do not buy
 |Synology    |    Y|    A-| A    |            F|         A|      N|Setup can be finicky with the web hooks.|
 |Ring        |  Y/N|     C|     D|            A|         D|      Y|Motion is cloud delivered and slow/buggy. Snapshots must be pulled from a live stream, which can be expensive and use excessive bandwidth. Ring edge supports local video streams. Unable to configure codecs which may be unsuitable for remote streaming due to high bandwidth, and requires transcoding.|
 |Arlo        |    N|     C|     D|            F|         D|      N|Two Way Audio is not implemented. Motion is cloud delivered and slow/buggy. Snapshots must be pulled from a live stream, which can be expensive and use excessive bandwidth.|
+|Google Gen 2|    N|     A|     F|            F|         F|      Y|Spotty motion events. Difficult setup. No snapshots. Do not buy.|
+|Nest        |    N|     F|     D|            F|         D|      Y| Spotty motion events. Difficult setup. Spotty snapshots. Do not buy.|
