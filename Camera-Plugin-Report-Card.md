@@ -1,3 +1,5 @@
+This report card is intended to help guide your purchasing decisions. Do not buy cloud cameras if you want smooth HomeKit streaming or NVR support.
+
 |Manufacturer|Local|Codecs|Motion|Two Way Audio|Snapshots|Doorbell|Notes                                             |
 |------------|-----|------|------|-------------|---------|--------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |Unifi       |    Y|     A|     A|            A|        B|       Y| This is the only local camera known to support the Opus audio codec, which is the ideal codec for streaming. Snapshots are only refreshed every 10 seconds. Offers 3 streams.|
