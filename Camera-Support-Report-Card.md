@@ -2,12 +2,12 @@ This report card is intended to help guide your purchasing decisions. Do not buy
 
 |Manufacturer|Local|Codecs|Motion|Two Way Audio|Snapshots|Doorbell|Notes                                             |
 |------------|-----|------|------|-------------|---------|--------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|Unifi       |    Y|     A|     A|            A|        B|       Y| This is the only local camera known to support the Opus audio codec, which is the ideal codec for streaming. Snapshots are only refreshed every 10 seconds. Offers 3 streams.|
-|Amcrest     |    Y|    A-|  A   |            B|A        |       Y| Amcrest Two Way Audio is buggy. If the camera supports ONVIF Two Way Audio, use that.                                                  |
-|Hikvision   |    Y|    A-|  A   |            B|         A|      N|Hikvision Two Way Audio is buggy. If the camera supports ONVIF Two Way Audio, use that.                                                  |
-|ONVIF       |    Y|    A-| A    |            A|         A|      Y|ONVIF Profile T supports motion notifications, which is not supported by all ONVIF cameras. Not all cameras support ONVIF Two Way Audio.|
-|Synology    |    Y|    A-| A    |            F|         A|      N|Setup can be finicky with the web hooks.|
-|Ring        |   N*|     C|     D|            A|         D|      Y|Motion is cloud delivered and slow/buggy. Snapshots must be pulled from a live stream, which can be expensive and use excessive bandwidth. Ring edge supports local video streams. Unable to configure codecs which may be unsuitable for remote streaming due to high bandwidth, and requires transcoding.|
-|Arlo        |    N|     C|     D|            F|         D|      N|Two Way Audio is not implemented. Motion is cloud delivered and slow/buggy. Snapshots must be pulled from a live stream, which can be expensive and use excessive bandwidth.|
-|Google Gen 2|    N|     A|     F|            F|         F|      Y|Spotty motion events. Difficult setup. No snapshots. Do not buy.|
-|Nest        |    N|     F|     D|            F|         D|      Y| Spotty motion events. Difficult setup. Spotty snapshots. Do not buy.|
+|Unifi       |Local|     A|     A|            A|        B|       Y| This is the only local camera known to support the Opus audio codec, which is the ideal codec for streaming. Snapshots are only refreshed every 10 seconds. Offers 3 streams.|
+|Amcrest     |Local|    A-|  A   |            B|A        |       Y| Amcrest Two Way Audio is buggy. If the camera supports ONVIF Two Way Audio, use that.                                                  |
+|Hikvision   |Local|    A-|  A   |            B|         A|      N|Hikvision Two Way Audio is buggy. If the camera supports ONVIF Two Way Audio, use that.                                                  |
+|ONVIF       |Local|    A-| A    |            A|         A|      Y|ONVIF Profile T supports motion notifications, which is not supported by all ONVIF cameras. Not all cameras support ONVIF Two Way Audio.|
+|Synology    |Local|    A-| A    |            F|         A|      N|Setup can be finicky with the web hooks.|
+|Ring        |Cloud|     C|     D|            A|         D|      Y|Motion is cloud delivered and slow/buggy. Snapshots must be pulled from a live stream, which can be expensive and use excessive bandwidth. Ring edge supports local video streams. Unable to configure codecs which may be unsuitable for remote streaming due to high bandwidth, and requires transcoding.|
+|Arlo        |Cloud|     C|     D|            F|         D|      N|Two Way Audio is not implemented. Motion is cloud delivered and slow/buggy. Snapshots must be pulled from a live stream, which can be expensive and use excessive bandwidth.|
+|Google Gen 2|Cloud|     A|     F|            F|         F|      Y|Spotty motion events. Difficult setup. No snapshots. Do not buy.|
+|Nest        |Cloud|     F|     D|            F|         D|      Y| Spotty motion events. Difficult setup. Spotty snapshots. Do not buy.|
