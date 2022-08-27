@@ -1,6 +1,6 @@
 This report card is intended to help guide your purchasing decisions.
 * Do not buy cloud cameras if you want smooth HomeKit streaming or NVR support.
-* Cameras with a B Codec rating are non-configurable and not recommended.
+* Cameras with a B Codec rating or lower are non-configurable and not recommended.
 
 |Manufacturer|Local|Codecs|Motion|Two Way Audio|Snapshots|Doorbell|Notes                                             |
 |------------|-----|------|------|-------------|---------|--------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
