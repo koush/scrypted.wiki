@@ -1,4 +1,4 @@
-WSL2 (Windows Subsystem For Linux) is very experimental and not recommended. There are very few users using this method, and it is not well documented.
+WSL2 (Windows Subsystem For Linux) installation is experimental and not recommended. There are very few users using this method, and it is not well documented.
 
 ## Main steps
 
