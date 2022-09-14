@@ -23,3 +23,8 @@ Please add and update your experiences to help other users determine
 |Status|Firmware Version|Settings|Plugin Version|Doorbell Type|Two-way Audio|Comments|
 |:------|:------|:------|:------|:------|:------|:------|
 |Working|4.511.0000000.0.R.211116|Default|0.0.103|Dahua|ONVIF|No issues and speaker volume normal.
+
+## Hikvision DS-KV6113-WPE1(B) Doorbell
+|Status|Firmware Version|Settings|Plugin Version|Doorbell Type|Two-way Audio|Comments|
+|:------|:------|:------|:------|:------|:------|:------|
+|Partial|V2.2.53 build 220713|Default|Hikvision 0.0.101|Hikvision|Hikvision|Onvif broken. Streaming video & audio and 2-way intercom work perfectly using Hikvision plugin. Not reporting events either through Onvif or ISAPI (alertStream endpoint exists but broken - not even giving heartbeat).
