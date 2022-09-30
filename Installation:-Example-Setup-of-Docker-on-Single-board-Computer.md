@@ -39,28 +39,32 @@ The version for Raspberry Pi works really well and, in my opinion anyway, is _mu
 
 ⚠ NOTE: all the remaining setup/config steps are done whilst logged in as the root user
 
-⇒ Make a convenient mount point for the SSD (eg /mnt/surveillance, whatever), plug in the USB drive, run 'blkid' to get the UUID, and use that to create a sensible entry in /etc/fstab, eg: "UUID=\<the UUID from blkid> /mnt/surveillance exfat defaults,noatime,errors=remount-ro 0 2"
+⇒ Make a convenient mount point for the SSD (eg `mkdir /mnt/surveillance`, whatever), plug in the USB drive, run `blkid` to get the UUID, and use that to create a sensible entry in `/etc/fstab`, eg: "`UUID=\<the UUID from blkid> /mnt/surveillance exfat defaults,noatime,errors=remount-ro 0 2`"
 
 ### Docker
 
 Use the Repository Install method for Docker Engine as per instructions at [https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository](https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository).
 
-This is literally copy/pasta 7 commands & you're done.  With the added benefit of 'apt upgrade' from then on.
+This is literally copy/pasta 7 commands & you're done.  With the added benefit of '`apt upgrade`' from then on.
 
-⚠ NOTE: Do **NOT** install docker-compose.  This is now deprecated, with the replacement built straight into docker (you'll see that the install instructions include docker-compose-plugin).
+⚠ NOTE: Do **NOT** install `docker-compose`.  This is now deprecated, with the replacement built straight into docker (you'll see that the install instructions include `docker-compose-plugin`).
 
 ### Scrypted
 
-*   Make a directory somewhere for scrypted (eg /mnt/surveillance/scrypted)
+*   Make a directory somewhere for scrypted (eg `mkdir /mnt/surveillance/scrypted`)
 *   Make a couple of directories for Scrypted to use, for example  
-        - /mnt/surveillance/scrypted/volume <- this is where all of Scrypted's configuration is written, and where its database is saved  
-        - /mnt/surveillance/scrypted/hksv-clips <- this is where hksv files will end up being written... if you set up ‘HomeKit Secure Video Local Copy’
-*   Create a 'compose.yml' file in your scrypted directory (eg: mkdir /mnt/surveillance/scrypted/compose.yml)
-*   Run 'docker compose up -d'  <== note: 'docker compose', not ‘docker-compose’
+       - /mnt/surveillance/scrypted/volume <- this is where all of Scrypted's configuration is written, and where its database is saved  
+       - /mnt/surveillance/scrypted/hksv-clips <- this is where hksv files will end up being written... if you set up ‘HomeKit Secure Video Local Copy’
+*   Create a '`compose.yaml`' file in your scrypted directory
+```
+mkdir /mnt/surveillance/scrypted
+nano compose.yaml
+```
+*   Run '`docker compose up -d`'  <== note: '`_docker compose_`', not ‘`_docker-compose_`’
 *   Wait about 5 minutes for everything to download & set up
 *   Et voila, connect to your new Scrypted instance at https://\<hostaddress>:10443/
 
-My compose.yml file:
+My compose.yaml file:
 ```yaml
 version: "3.5"
 
@@ -87,18 +91,36 @@ services:
 Notes:
 
 *   **host** network mode so that Scrypted's network is 'directly connected' to the host machine's network.  Everything then 'just works'.  Alternative is to map lots of port ranges but that can be a real pain & quite tricky to get right (depending on what sort of services you want to run).  Generally, you really need to understand what you're doing if you're going to go down that particular alternative rabbit hole
-*   the TZ environment variable (assuming you set your correct value: https://en.wikipedia.org/wiki/List_of_tz_database_time_zones), plus the /etc/localtime mapping (assuming you've set timezone up properly on the host, but that's part of the guided setup anyways and is a no-brainer), assures that everything that runs in the container is in the right timezone and properly localised
-*   Assuming the SSD is mounted on /mnt/surveillance, then all your config, scrypted DB, video clips etc are written to the SSD in their own directories.  This makes it super-easy to back up, copy to other places, update the Scrypted docker image, move your whole install to another host (ie a more powerful PC) by just plugging the SSD into another box, etc etc.  Also means that all the DB update writes are going to SSD rather than microSD, which will significantly reduce SSD wear
-*   strictly speaking, the hksv-clips mapping isn't necessary. If you didn't have it then you could simply dive into the /mnt/surveillance/scrypted/volume/plugins/@scrypted/homekit/files/hksv directory.  Having a separate mapping though  
+*   the TZ environment variable (assuming you set your correct value: https://en.wikipedia.org/wiki/List_of_tz_database_time_zones), plus the `/etc/localtime` mapping (assuming you've set timezone up properly on the host, but that's part of the guided setup anyways and is a no-brainer), assures that everything that runs in the container is in the right timezone and properly localised
+*   Assuming the SSD is mounted on `/mnt/surveillance`, then all your config, scrypted DB, video clips etc are written to the SSD in their own directories.  This makes it super-easy to back up, copy to other places, update the Scrypted docker image, move your whole install to another host (ie a more powerful PC) by just plugging the SSD into another box, etc etc.  Also means that all the DB update writes are going to SSD rather than microSD, which will significantly reduce SSD wear
+*   strictly speaking, the hksv-clips mapping isn't necessary. If you didn't have it then you could simply dive into the `/mnt/surveillance/scrypted/volume/plugins/@scrypted/homekit/files/hksv` directory.  Having a separate mapping though  
        - makes it easier to find the clips, and  
        - through the power of Docker lets you 'split' off the hksv files (so they appear in the scrypted/hksv-clips directory, and the abovementioned deep directory is empty).  
 *   This means you could store your config and database on one drive, and your clips on another, just by having two different mount points if you wanted
 *   By using the syslog logging driver instead of the default Docker JSON driver (assuming you have syslog set up - but that comes pre-rolled with Armbian) I integrate several different log sources which sometimes makes it easier to debug problems because you can see what else is going on as well.  Also, in theory, reduces SD card writes as well
-*   I don't user Watchtower.  Not a big fan of automatic ad-hoc fundamental changes to your entire platform.  I prefer to review changes and understand what I'm getting into before doing an update.  And updates in this config are trivial  
-       - cd /mnt/surveillance/scrypted  
-       - docker compose down  
-       - docker compose pull  
-       - docker compose up -d  
-    ... and you're done!
+*   I don't user Watchtower.  Not a big fan of automatic ad-hoc fundamental changes to your entire platform.  I prefer to review changes and understand what I'm getting into before doing an update.  
+
+### Updating the Docker image
+
+Updates to the Docker image in this config are trivial"
+```cd /mnt/surveillance/scrypted  
+docker compose down  
+docker compose pull  
+docker compose up -d
+```
+... and you're done!
+
+### Moving to a different machine
+A great advantage of putting your config & mapped volumes on an external SSD is how easy it makes it to migrate to a different machine (for instance, your Pi isn't powerful enough to run the AI image processing & recognition, so you want to run it on a NUC, or old desktop machine with a GPU).
+
+The really cool thing is that you can move between machine types and operating systems.  For instance from a Raspberry Pi to a Macbook.
+
+Assuming the 'new' machine has docker installed and running, then it's as simple as:
+*   Plug the SSD into the new machine
+*   Mount the SSD as per the requirements of the operating system
+*   Open a command prompt ('admin' or 'root' privileges)
+*   Change to the directory containing the `compose.yaml` file 
+*   Type `docker compose up -d`
+*   You're done!
 
 Anyways, hope someone finds this useful!
