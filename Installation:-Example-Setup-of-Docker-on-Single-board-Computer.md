@@ -79,7 +79,7 @@ services:
             - TZ=Antarctica/McMurdo
         volumes:
             - /mnt/surveillance/scrypted/volume:/server/volume
-            - /mnt/surveillance/scrypted/hksv-clips:/server/volume/plugins/@scrypted/homekit/files
+            - /mnt/surveillance/scrypted/hksv-clips:/server/volume/plugins/@scrypted/homekit/files/hksv
             - /etc/localtime:/etc/localtime:ro
         logging:
             driver: syslog
