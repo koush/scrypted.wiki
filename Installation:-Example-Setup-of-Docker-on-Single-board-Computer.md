@@ -39,7 +39,7 @@ The version for Raspberry Pi works really well and, in my opinion anyway, is _mu
 
 ⚠ NOTE: all the remaining setup/config steps are done whilst logged in as the root user
 
-⇒ Make a convenient mount point for the SSD (eg `mkdir /mnt/surveillance`, whatever), plug in the USB drive, run `blkid` to get the UUID, and use that to create a sensible entry in `/etc/fstab`, eg: "`UUID=<the UUID from blkid> /mnt/surveillance exfat defaults,noatime,errors=remount-ro 0 2`"
+⇒ Make a convenient mount point for the SSD (eg `mkdir -p /mnt/surveillance`, whatever), plug in the USB drive, run `blkid` to get the UUID, and use that to create a sensible entry in `/etc/fstab`, eg: "`UUID=<the UUID from blkid> /mnt/surveillance exfat defaults,noatime,errors=remount-ro 0 2`"
 
 ### Docker
 
@@ -51,13 +51,14 @@ This is literally copy/pasta 7 commands & you're done.  With the added benefit 
 
 ### Scrypted
 
-*   Make a directory somewhere for scrypted (eg `mkdir /mnt/surveillance/scrypted`)
+*   Make a directory somewhere for scrypted (eg `mkdir -p /mnt/surveillance/scrypted`)
 *   Make a couple of directories for Scrypted to use, for example  
        - /mnt/surveillance/scrypted/volume <- this is where all of Scrypted's configuration is written, and where its database is saved  
        - /mnt/surveillance/scrypted/hksv-clips <- this is where hksv files will end up being written... if you set up ‘HomeKit Secure Video Local Copy’
 *   Create a '`compose.yaml`' file in your scrypted directory
 ```
-mkdir /mnt/surveillance/scrypted
+mkdir -p /mnt/surveillance/scrypted
+cd /mnt/surveillance/scrypted
 nano compose.yaml
 ```
 *   Run '`docker compose up -d`'  <== note: '`_docker compose_`', not ‘`_docker-compose_`’
