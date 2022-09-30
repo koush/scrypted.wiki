@@ -39,7 +39,7 @@ The version for Raspberry Pi works really well and, in my opinion anyway, is _mu
 
 ⚠ NOTE: all the remaining setup/config steps are done whilst logged in as the root user
 
-⇒ Make a convenient mount point for the SSD (eg `mkdir /mnt/surveillance`, whatever), plug in the USB drive, run `blkid` to get the UUID, and use that to create a sensible entry in `/etc/fstab`, eg: "`UUID=\<the UUID from blkid> /mnt/surveillance exfat defaults,noatime,errors=remount-ro 0 2`"
+⇒ Make a convenient mount point for the SSD (eg `mkdir /mnt/surveillance`, whatever), plug in the USB drive, run `blkid` to get the UUID, and use that to create a sensible entry in `/etc/fstab`, eg: "`UUID=<the UUID from blkid> /mnt/surveillance exfat defaults,noatime,errors=remount-ro 0 2`"
 
 ### Docker
 
