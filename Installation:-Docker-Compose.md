@@ -1,51 +1,14 @@
 1. [Install Docker](https://github.com/koush/scrypted/wiki/Installing-Docker-(Linux)) if necessary. The following steps assume you added your user to the docker group.
-2. Create the following file `docker-compose.yml`.
+2. Use the Copy button in the snippet below to copy the entire script, and then paste the contents into Terminal to install Scrypted.
 
-```yaml
-version: "3.5"
-
-services:
-    scrypted:
-        environment:
-            - SCRYPTED_WEBHOOK_UPDATE_AUTHORIZATION=Bearer SET_THIS_TO_SOME_RANDOM_TEXT
-            - SCRYPTED_WEBHOOK_UPDATE=http://localhost:10444/v1/update
-        image: koush/scrypted
-        container_name: scrypted
-        restart: unless-stopped
-        network_mode: host
-        volumes:
-            - ~/.scrypted/volume:/server/volume
-        logging:
-            driver: "json-file"
-            options:
-                max-size: "10m"
-                max-file: "10"
-        labels:
-            - "com.centurylinklabs.watchtower.scope=scrypted"
-
-    # watchtower manages updates for Scrypted.
-    watchtower:
-        environment:
-            - WATCHTOWER_HTTP_API_TOKEN=SET_THIS_TO_SOME_RANDOM_TEXT
-            - WATCHTOWER_HTTP_API_UPDATE=true
-            # remove the following line to never allow docker to auto update.
-            # this is not recommended.
-            - WATCHTOWER_HTTP_API_PERIODIC_POLLS=true
-        image: containrrr/watchtower
-        volumes:
-            - /var/run/docker.sock:/var/run/docker.sock
-        labels:
-            - "com.centurylinklabs.watchtower.scope=scrypted"
-        ports:
-            # The auto update port 10444 can be configured
-            # Must match the port in the auto update url above.
-            - 10444:8080
-        # check for updates once an hour (interval is in seconds)
-        command: --interval 3600 --cleanup
+```sh
+curl -s https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scrypted-dependencies-linux.sh | sudo SERVICE_USER=$USER bash
 ```
-
-After creating the file, run `docker compose up -d`.
 
 Scrypted is now running at: https://localhost:10443/
 
 Note that it is `https` and that you'll be asked to approve/ignore the website certificate.
+
+## Advanced
+
+The [docker-compose.yml](https://github.com/koush/scrypted/blob/main/docker/docker-compose.yml) is stored at `~/.scrypted/docker-compose.yml`.
