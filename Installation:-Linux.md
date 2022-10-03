@@ -1,4 +1,4 @@
-[Docker Compose is the recommended installation method on Linux](https://github.com/koush/scrypted/wiki/Installation:-Docker-Compose). Docker Compose is a zero maintenance installation method, consider using that instead.
+**[Docker Compose is the recommended installation method on Linux](https://github.com/koush/scrypted/wiki/Installation:-Docker-Compose). Docker Compose is a zero maintenance installation method, consider using that instead.**
 
 This [script](https://github.com/koush/scrypted/blob/main/docker/install-scrypted-dependencies-linux.sh) will download all the dependencies, including node 16, python, and install Scrypted as a service.
 
