@@ -1,4 +1,5 @@
-Create the following file `docker-compose.yml`.
+1. [Install Docker](https://github.com/koush/scrypted/wiki/Installing-Docker-(Linux)) if necessary. The following steps assume you added your user to the docker group.
+2. Create the following file `docker-compose.yml`.
 
 ```yaml
 version: "3.5"
