@@ -1,4 +1,4 @@
-**[Docker Compose is the recommended installation method on Linux](https://github.com/koush/scrypted/wiki/Installation:-Docker-Compose). Docker Compose is a zero maintenance installation method, consider using that instead.**
+**[Docker Compose is the recommended installation method on Linux](https://github.com/koush/scrypted/wiki/Installation:-Docker-Compose). It is a zero maintenance installation method, consider using that instead.**
 
 
 ***
