@@ -1,5 +1,9 @@
 [Docker Compose is the recommended installation method on Linux](https://github.com/koush/scrypted/wiki/Installation:-Docker-Compose). Docker Compose is the zero maintenance installation method.
 
+
+***
+
+
 1. [Install Docker](https://github.com/koush/scrypted/wiki/Installing-Docker-(Linux)) if necessary. The following steps assume you added your user to the docker group.
 2. Install Watchtower. This will handle autoupdates of Scrypted.
 
