@@ -1,5 +1,3 @@
-
-Using docker compose instead of the command line is recommended.
 Create the following file `docker-compose.yml`.
 
 ```yaml
