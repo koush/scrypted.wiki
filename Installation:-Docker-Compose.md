@@ -1,5 +1,6 @@
-1. [Install Docker](https://github.com/koush/scrypted/wiki/Installing-Docker-(Linux)) if necessary. The following steps assume you added your user to the docker group.
-2. Use the Copy button in the snippet below to copy the entire script, and then paste the contents into Terminal to install Scrypted.
+This [script](https://github.com/koush/scrypted/blob/main/docker/install-scrypted-docker-compose.sh) will download all the dependencies, including docker and the docker-compose.yml and install Scrypted as a service.
+
+Use the Copy button in the snippet below to copy the entire script, and then paste the contents into Terminal to install Scrypted.
 
 ```sh
 curl -s https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scrypted-docker-compose.sh | sudo SERVICE_USER=$USER bash
