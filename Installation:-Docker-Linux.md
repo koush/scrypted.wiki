@@ -1,4 +1,4 @@
-Using plain Docker is not. [Docker Compose is recommended](https://github.com/koush/scrypted/wiki/Installation:-Docker-Compose).
+Using plain Docker is not recommended. [Use Docker Compose instead](https://github.com/koush/scrypted/wiki/Installation:-Docker-Compose).
 
 1. [Install Docker](https://github.com/koush/scrypted/wiki/Installing-Docker-(Linux)) if necessary. The following steps assume you added your user to the docker group.
 2. Install Watchtower. This will handle autoupdates of Scrypted.
