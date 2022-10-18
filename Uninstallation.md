@@ -1,11 +1,20 @@
 # Docker
 
-Simply stop the container.
+Stop the container.
 
 ```sh
-# get container id
+# get container ids for Scrypted and Watchtower (if in use).
 docker ps
-docker kill <id>
+docker kill <scrypted-id> <watchtower-id>
+```
+
+# Docker Compose
+
+Stop the compose services.
+
+```sh
+cd ~/.scrypted
+docker compose down
 ```
 
 # Local Installation
