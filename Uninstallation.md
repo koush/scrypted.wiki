@@ -3,8 +3,9 @@
 Stop the container.
 
 ```sh
-# get container ids for Scrypted and Watchtower (if in use).
 docker ps
+# the previous command will print the container ids for Scrypted and Watchtower (if in use).
+# replace scrypted-id and watchtower-id below with those values.
 docker kill scrypted-id watchtower-id
 ```
 
