@@ -5,7 +5,7 @@ Stop the container.
 ```sh
 # get container ids for Scrypted and Watchtower (if in use).
 docker ps
-docker kill <scrypted-id> <watchtower-id>
+docker kill scrypted-id watchtower-id
 ```
 
 # Docker Compose
