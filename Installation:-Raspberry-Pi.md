@@ -1,3 +1,5 @@
+Scrypted should only be installed on a Raspberry Pi 4 or later. Earlier models have poor networking performance and are not suitable for continuous video streaming.
+
 ## 1. Check Raspbian Version
 
 Install the latest Raspbian Lite (no UI) using the [Raspberry Pi Imager](https://www.raspberrypi.com/software/) on a memory card.
