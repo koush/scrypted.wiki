@@ -1,4 +1,4 @@
-Scrypted should only be installed on a Raspberry Pi 4 or later. Earlier models have poor networking performance and are not suitable for continuous video streaming.
+Scrypted should only be installed on a Raspberry Pi 4 or later. Earlier models have poor networking performance and insufficient memory. They and are not suitable for continuous video streaming.
 
 ## 1. Check Raspbian Version
 
