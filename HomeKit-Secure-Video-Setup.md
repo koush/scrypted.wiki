@@ -9,5 +9,5 @@
 4. Install the Rebroadcast plugin.
     * This is optional but highly recommended. It keeps a short video loop of the stream in memory leading up to the motion.  
 5. In the Camera's Scrypted settings, scan the QR code in the HomeKit app on iOS or Mac.
-  * Do not use the QR code in the the HomeKit Plugin, this plugin is a bridge for bridging non-camera devices like switches, thermostats, etc. Cameras are run in standalone accessory mode by default, and are not bridged.
+    * Do not use the QR code in the the HomeKit Plugin, this plugin is a bridge for bridging non-camera devices like switches, thermostats, etc. Cameras are run in standalone accessory mode by default, and are not bridged.
 6. Enable recording on the cameras in the HomeKit app.
