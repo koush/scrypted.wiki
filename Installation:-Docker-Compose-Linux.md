@@ -19,5 +19,5 @@ The [docker-compose.yml](https://github.com/koush/scrypted/blob/main/docker/dock
 Running the script will attempt to install docker. If you already have docker installed and wish to skip this step, define the environment variable `SKIP_DOCKER_INSTALL` when running the script:
 
 ```
-curl -s https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scrypted-docker-compose.sh | SKIP_DOCKER_INSTALL=true sudo SERVICE_USER=$USER bash
+curl -s https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scrypted-docker-compose.sh | SKIP_DOCKER_INSTALL=true sudo -E SERVICE_USER=$USER bash
 ```
