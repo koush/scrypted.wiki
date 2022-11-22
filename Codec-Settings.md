@@ -1,6 +1,4 @@
-# Scrypted Codec Settings
-
-These codec settings are the optimal settings for streaming destinations within Scrypted. Streaming destinations include:
+These following codec settings are the optimal settings for streaming destinations within Scrypted. Streaming destinations include:
 * HomeKit
 * Google Home
 * Alexa
