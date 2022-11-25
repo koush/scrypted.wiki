@@ -5,7 +5,7 @@ These following codec settings are the optimal settings for streaming destinatio
 * Chromecast
 * Web
 
-# Stream Settings
+# Stream Setup
 
 * Configure all the available streams on your camera. Most cameras will have one 1 main stream and 1 substream. Some may only have 1 main stream. Cameras with 1 main stream and 2 sub streams are ideal. The streams subsection after this bulleted list.
 
@@ -33,7 +33,7 @@ These following codec settings are the optimal settings for streaming destinatio
   * Sub Stream 1 or 2:
     * 640x360, 500 Kbit variable bitrate
 
-# Codec Settings
+# Configure Stream Codecs
 
 * These settings apply for all the above streams.
 * h264 video. Do **NOT** use H.264+, "Super" H.264, H.264B, or any other fancy variant. **TURN IT OFF**. Sometimes this unsupported variant setting is called "Smart Code(c)" and it should be set to "Close" or "Off".
