@@ -15,6 +15,11 @@ For optimal Scrypted performance in HomeKit, Alexa, Google Home, and [Scrypted N
 
 I strongly recommend buying Unifi cameras, but this Buyer's Guide will focus on cameras that do not require adoption into the Unifi ecosystem. One can generally find better cameras at lower prices and more flexibility in choices.
 
+## Doorbell
+
+[Amcrest AD410](https://www.amazon.com/Amcrest-Doorbell-Detection-Weatherproof-Wide-Angle/dp/B091KMT9GB/ref=sr_1_1?crid=1Y6SVFORAH6GS&keywords=ad410&qid=1669356288&s=electronics&sprefix=ad410%2Celectronics%2C145&sr=1-1&ufe=app_do%3Aamzn1.fos.18ed3cb5-28d5-4975-8bc7-93deae8f9840) is the only good choice besides the Unifi G4 Doorbells.
+Using a two way audio camera and combining it with a smart button to create a device group doorbell in Scrypted can be a flexible solution. See the [DIY Doorbell](https://github.com/koush/scrypted/wiki/Do-It-Yourself-Doorbell).
+
 ## 4K Cameras
 
   * One Way Audio
