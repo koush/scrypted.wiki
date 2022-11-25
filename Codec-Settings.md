@@ -11,7 +11,7 @@ These following codec settings are the optimal settings for streaming destinatio
 
 ### 1 Main Stream
   * Main Stream
-    * 1920x1080, 2 Mbit variable bitrate (remote streaming may suffer due to lack of substreams)
+    * 1920x1080, 2 Mbit variable bitrate (remote streaming may suffer due to lack of sub streams)
 
 ### 1 Main Stream, 1 Sub Stream
 
