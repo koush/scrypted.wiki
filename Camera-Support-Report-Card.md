@@ -10,7 +10,7 @@
 For optimal Scrypted performance in HomeKit, Alexa, Google Home, and [Scrypted NVR](https://demo.scrypted.app/#/demo), look for:
   * Local RTSP
   * H264 support (have rarely seen an H265 only camera)
-  * 2-3 (sub)streams. This provides Scrypted with the flexibility to provide the best stream for any connection.
+  * 2-3 (sub)streams. More sub streams provides Scrypted with the flexibility to provide the best stream for any connection.
   * Configurable bitrate.
 
 I strongly recommend buying Unifi cameras, but this Buyer's Guide will focus on cameras that do not require adoption into the Unifi ecosystem. One can generally find better cameras at lower prices and more flexibility in choices.
