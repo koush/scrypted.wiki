@@ -8,7 +8,7 @@ These following codec settings are the optimal settings for streaming destinatio
 # Stream Setup
 
 Configure all the available streams on your camera. Most cameras will have one 1 main stream and 1 substream. Some may only have 1 main stream. Cameras with 1 main stream and 2 sub streams are ideal.
-* Some cameras, such as Hikvision or Amcrest, allow more stream options when AI is disabled. The camera AI is not used within Scrypted, and can be disabled for better performance.
+    * Some cameras, such as Hikvision or Amcrest, allow more stream options when AI is disabled. The camera AI is not used within Scrypted, and can be disabled for better performance.
 
 ### 1 Main Stream
   * Main Stream
