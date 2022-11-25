@@ -35,13 +35,14 @@ Using a two way audio camera and combining it with a smart button to create a de
 
   * PoE
     * One Way Audio
+      * [Amcrest IP5M-T1179EW](https://www.amazon.com/Amcrest-5-Megapixel-NightVision-Weatherproof-IP5M-T1179EW-28MM/dp/B083G9KT4C/ref=sr_1_2_sspa?crid=3GF8K377TKHYI&keywords=amcrest+4mp&qid=1669361597&sprefix=amcrest+4mp%2Caps%2C156&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1)
       * Any Amcrest, Hikvision (Hitosino), or Reolink is fine really.
     * Two Way Audio
       * [Hikvision DS-2CD2346G2-ISU/SL](https://www.amazon.com/HITOSINO-Acusense-Darkfighter-Camera-Built/dp/B092MGTHNS/ref=sr_1_10?crid=1SNGDCXTCUTQ7&keywords=hitosino%2Btwo%2Bway&qid=1669354931&s=electronics&sprefix=hitosino%2Btwo%2Bway%2Celectronics%2C105&sr=1-10&ufe=app_do%3Aamzn1.fos.18ed3cb5-28d5-4975-8bc7-93deae8f9840&th=1)
   * Wireless
     * One Way Audio
       * [Tapo C310](https://www.amazon.com/security-camera-wireless-outdoor-tapo/dp/B08LHG2W7Y/ref=asc_df_B08LHG2W7Y/?tag=hyprod-20&linkCode=df0&hvadid=600153859656&hvpos=&hvnetw=g&hvrand=18132377741092454297&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9033320&hvtargid=pla-1129824239938&th=1)
-      * Reolink is a good option.
+      * Reolink is a good option for wireless cameras.
     * Two Way Audio
       * [Amcrest IP4M-1041](https://www.amazon.com/Amcrest-UltraHD-Security-4-Megapixel-IP4M-1041W/dp/B095XD17K5/ref=sr_1_1_sspa?crid=27ASRHBUE0BM4&keywords=4mp+amcrest&qid=1669355229&s=electronics&sprefix=4mp+amcrest%2Celectronics%2C107&sr=1-1-spons&ufe=app_do%3Aamzn1.fos.18ed3cb5-28d5-4975-8bc7-93deae8f9840&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1): Indoor only. Have not found a good outdoor wireless two way audio camera besides the Unifi G4 Instant.
 
