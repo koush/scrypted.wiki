@@ -82,7 +82,7 @@ This is the only local camera known to support the Opus audio codec, which is th
 
 ## Amcrest
 
-The `Amcrest Two Way Audio` option can be buggy. If the camera supports ONVIF Two Way Audio, use that. Do not buy Amcrest Smart Home `ASH-` models. Those are not compatible with Scrypted. The `AD-` models work great.                                                
+The `Amcrest Two Way Audio` option can be buggy. If the camera supports `ONVIF Two Way Audio`, use that. Do not buy Amcrest Smart Home `ASH-` models. Those are not compatible with Scrypted. The `AD-` models work great.                                                
 
 ## Hikvision
 
