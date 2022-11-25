@@ -60,6 +60,12 @@ This report card is intended to help guide your purchasing decisions.
 |Hikvision   |Local|     A|      A|     A|            A|        A|       N|   A|
 |ONVIF       |Local|     A|      A|     A|            A|        A|       Y|   A|
 |Reolink     |Local|    A-|      A|     A|            F|        A|       Y|   A|
+
+
+### DO NOT BUY
+
+|Manufacturer|Local|Codecs|Bitrate|Motion|Two Way Audio|Snapshots|Doorbell|HKSV|
+|------------|-----|------|-------|------|-------------|---------|--------|----|
 |Ring        |Cloud|     D|      F|     D|            A|        D|       Y|   C|
 |Tuya        |Cloud|     C|      F|     B|            F|        D|       N|   C|
 |Arlo        |Cloud|     C|      F|     D|            F|        D|       N|   C|
