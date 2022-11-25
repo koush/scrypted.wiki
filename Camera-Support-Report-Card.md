@@ -29,7 +29,7 @@ Using a two way audio camera and combining it with a smart button to create a de
     * Hivkision models with 3 streams such as DS-2CD2086G2-IU.
     * Reolinks are cheap but only have 2 streams.
   * Two Way Audio
-    * [Hikvision DS-2CD2386G2-ISU/SL](https://www.amazon.com/Outdoor-AcuSense-Security-Detection-DS-2CD2386G2-ISU/dp/B09H2T93W5/ref=sr_1_5?crid=30V71OA4O3K4W&keywords=DS-2CD2386G2-ISU%2FSL&qid=1669360972&sprefix=ds-2cd2386g2-isu%2Fsl%2Caps%2C106&sr=8-5&ufe=app_do%3Aamzn1.fos.18ed3cb5-28d5-4975-8bc7-93deae8f9840&th=1): Stunning picture quality.
+    * [Hikvision (Hitosino) DS-2CD2386G2-ISU/SL](https://www.amazon.com/Outdoor-AcuSense-Security-Detection-DS-2CD2386G2-ISU/dp/B09H2T93W5/ref=sr_1_5?crid=30V71OA4O3K4W&keywords=DS-2CD2386G2-ISU%2FSL&qid=1669360972&sprefix=ds-2cd2386g2-isu%2Fsl%2Caps%2C106&sr=8-5&ufe=app_do%3Aamzn1.fos.18ed3cb5-28d5-4975-8bc7-93deae8f9840&th=1): Stunning picture quality.
 
 ## 2K Cameras
 
