@@ -37,7 +37,7 @@ Using a two way audio camera and combining it with a smart button to create a de
     * One Way Audio
       * Any Amcrest, Hikvision (Hitosino), or Reolink is fine really.
     * Two Way Audio
-      * [Hitosino](https://www.amazon.com/HITOSINO-Acusense-Darkfighter-Camera-Built/dp/B092MGTHNS/ref=sr_1_10?crid=1SNGDCXTCUTQ7&keywords=hitosino%2Btwo%2Bway&qid=1669354931&s=electronics&sprefix=hitosino%2Btwo%2Bway%2Celectronics%2C105&sr=1-10&ufe=app_do%3Aamzn1.fos.18ed3cb5-28d5-4975-8bc7-93deae8f9840&th=1)
+      * [Hikvision DS-2CD2346G2-ISU/SL](https://www.amazon.com/HITOSINO-Acusense-Darkfighter-Camera-Built/dp/B092MGTHNS/ref=sr_1_10?crid=1SNGDCXTCUTQ7&keywords=hitosino%2Btwo%2Bway&qid=1669354931&s=electronics&sprefix=hitosino%2Btwo%2Bway%2Celectronics%2C105&sr=1-10&ufe=app_do%3Aamzn1.fos.18ed3cb5-28d5-4975-8bc7-93deae8f9840&th=1)
   * Wireless
     * One Way Audio
       * [Tapo C310](https://www.amazon.com/security-camera-wireless-outdoor-tapo/dp/B08LHG2W7Y/ref=asc_df_B08LHG2W7Y/?tag=hyprod-20&linkCode=df0&hvadid=600153859656&hvpos=&hvnetw=g&hvrand=18132377741092454297&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9033320&hvtargid=pla-1129824239938&th=1)
