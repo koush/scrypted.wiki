@@ -10,7 +10,8 @@ These following codec settings are the optimal settings for streaming destinatio
 * Configure all the available streams on your camera. Most cameras will have one 1 main stream and 1 substream. Some may only have 1 main stream. Cameras with 1 main stream and 2 sub streams are ideal. The streams subsection after this bulleted list.
 
 ### 1 Main Stream
-  * Main Stream: 1920x1080, 2 Mbit variable bitrate (remote streaming may suffer due to lack of substreams)
+  * Main Stream
+    * 1920x1080, 2 Mbit variable bitrate (remote streaming may suffer due to lack of substreams)
 
 ### 1 Main Stream, 1 Sub Stream
 
