@@ -68,7 +68,7 @@ This report card is intended to help guide your purchasing decisions.
 
 ## Unifi
 
-This is the only local camera known to support the Opus audio codec, which is the ideal codec for streaming. Snapshots are only refreshed every 10 seconds. Offers 3 streams. Unifi does not support per stream configurable bitrate. This leaves Scrypted NVR's adaptive bitrate a bit crippled.
+This is the only local camera known to support the Opus audio codec, which is the ideal codec for streaming. Snapshots are only refreshed every 10 seconds. Offers 3 streams. Unifi does not support per stream configurable bitrate. This leaves Scrypted NVR's adaptive bitrate feature a bit crippled.
 
 ## Amcrest
 
