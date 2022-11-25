@@ -18,7 +18,9 @@ I strongly recommend buying Unifi cameras, but this Buyer's Guide will focus on 
 ## 4K Cameras
 
   * One Way Audio
-    * [Amcrest 4K AI](https://www.amazon.com/gp/product/B08CWGJY37/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1): At $100, this really seems to be mispriced?
+    * [Amcrest 4K AI](https://www.amazon.com/gp/product/B08CWGJY37/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1): At $100, this has 3 streams, and seems to be mispriced?
+    * Hivkision models with 3 streams such as DS-2CD2086G2-IU.
+    * Reolinks are cheap but only have 2 streams.
   * Two Way Audio
     * [Hitosino](https://www.amazon.com/Security-OEM-Outdoor-Audible-Detection/dp/B09DG6P8XD/ref=sr_1_3?crid=3TJDGPG4AUNO5&keywords=hitosino%2Btwo%2Bway%2B8mp&qid=1669354608&sprefix=hitosino%2Btwo%2Bway%2B8mp%2Caps%2C133&sr=8-3&ufe=app_do%3Aamzn1.fos.18ed3cb5-28d5-4975-8bc7-93deae8f9840&th=1): Stunning picture quality.
 
