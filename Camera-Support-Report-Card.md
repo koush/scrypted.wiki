@@ -22,7 +22,7 @@ None of these links are affiliate links. The links are ones that [@koush](https:
 [Amcrest AD410](https://www.amazon.com/Amcrest-Doorbell-Detection-Weatherproof-Wide-Angle/dp/B091KMT9GB/ref=sr_1_1?crid=1Y6SVFORAH6GS&keywords=ad410&qid=1669356288&s=electronics&sprefix=ad410%2Celectronics%2C145&sr=1-1&ufe=app_do%3Aamzn1.fos.18ed3cb5-28d5-4975-8bc7-93deae8f9840) is the only good choice besides the Unifi G4 Doorbells.
 Using a two way audio camera and combining it with a smart button to create a device group doorbell in Scrypted is a flexible and reliable solution. Within HomeKit and Alexa, the doorbell group will behave exactly like any other Doorbell. See the [DIY Doorbell](https://github.com/koush/scrypted/wiki/Do-It-Yourself-Doorbell).
 
-## 4K Cameras
+## 8MP/4K Cameras
 
   * One Way Audio
     * [Amcrest IP8M-T2669EW-AI](https://www.amazon.com/gp/product/B08CWGJY37/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1): At $100, this has 3 streams, and seems to be mispriced?
@@ -31,7 +31,7 @@ Using a two way audio camera and combining it with a smart button to create a de
   * Two Way Audio
     * [Hikvision (Hitosino) DS-2CD2386G2-ISU/SL](https://www.amazon.com/Outdoor-AcuSense-Security-Detection-DS-2CD2386G2-ISU/dp/B09H2T93W5/ref=sr_1_5?crid=30V71OA4O3K4W&keywords=DS-2CD2386G2-ISU%2FSL&qid=1669360972&sprefix=ds-2cd2386g2-isu%2Fsl%2Caps%2C106&sr=8-5&ufe=app_do%3Aamzn1.fos.18ed3cb5-28d5-4975-8bc7-93deae8f9840&th=1): Stunning picture quality.
 
-## 2K Cameras
+## 4MP/2K Cameras
 
   * PoE
     * One Way Audio
@@ -46,9 +46,9 @@ Using a two way audio camera and combining it with a smart button to create a de
     * Two Way Audio
       * [Amcrest IP4M-1041](https://www.amazon.com/Amcrest-UltraHD-Security-4-Megapixel-IP4M-1041W/dp/B095XD17K5/ref=sr_1_1_sspa?crid=27ASRHBUE0BM4&keywords=4mp+amcrest&qid=1669355229&s=electronics&sprefix=4mp+amcrest%2Celectronics%2C107&sr=1-1-spons&ufe=app_do%3Aamzn1.fos.18ed3cb5-28d5-4975-8bc7-93deae8f9840&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1): Indoor only. Have not found a good outdoor wireless two way audio camera besides the Unifi G4 Instant.
 
-## 1080P
+## 1080P/2MP
 
-The price point difference between 1080p and 2MP is minimal, just get a 2MP camera and run it at 1080p if you must.
+The price point difference between 1080p and 2K is minimal, just get a 2K camera and run it at 1080p if you must. The same brand recommendations as 2K apply.
 
 # Report Card
 
