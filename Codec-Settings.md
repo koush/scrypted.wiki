@@ -37,9 +37,13 @@ These following codec settings are the optimal settings for streaming destinatio
 
 * These settings apply for all the above streams.
 * h264 video. Do **NOT** use H.264+, "Super" H.264, H.264B, or any other fancy variant. **TURN IT OFF**. Sometimes this unsupported variant setting is called "Smart Code(c)" and it should be set to "Close" or "Off".
+* Any FPS between 10 and 30 is fine, and available FPS may depend on the camera and will determine the `Frame Interval`.
 * 4 second keyframe interval
   * `Keyframe Interval` is the number of seconds between keyframes. `Frame Interval` is the number frames between keyframes.
-  * Cameras are typically configured in `Frame Interval` rather than `Keyframe Interval`. The formula for `Frame Interval` value is: `Frame Interval = 4 * FPS`. So if `FPS` is `30` as specified, `Frame Interval` should be set to `120`.
+  * Cameras are typically configured in `Frame Interval` rather than `Keyframe Interval`. The formula for `Frame Interval` value is: `Frame Interval = 4 * FPS`. Examples:
+    * If `FPS` is `30`, `Frame Interval` should be set to `120`.
+    * If `FPS` is `20`, `Frame Interval` should be set to `80`.
+    * If `FPS` is `10`, `Frame Interval` should be set to `40`.
 * Audio codecs, in order of preference:
   * Opus (used for live streaming to HomeKit or web)
   * PCM-ulaw/G711u (raw format suitable for web)
