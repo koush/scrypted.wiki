@@ -20,7 +20,7 @@ None of these links are affiliate links. The links are ones that [@koush](https:
 ## Doorbell
 
 [Amcrest AD410](https://www.amazon.com/Amcrest-Doorbell-Detection-Weatherproof-Wide-Angle/dp/B091KMT9GB/ref=sr_1_1?crid=1Y6SVFORAH6GS&keywords=ad410&qid=1669356288&s=electronics&sprefix=ad410%2Celectronics%2C145&sr=1-1&ufe=app_do%3Aamzn1.fos.18ed3cb5-28d5-4975-8bc7-93deae8f9840) is the only good choice besides the Unifi G4 Doorbells.
-Using a two way audio camera and combining it with a smart button to create a device group doorbell in Scrypted is a flexible and reliable solution. Within HomeKit and Alexa, the doorbell group will behave exactly like any other Doorbell. See the [DIY Doorbell](https://github.com/koush/scrypted/wiki/Do-It-Yourself-Doorbell).
+Using a two way audio camera and combining it with a smart button to create a device group doorbell in Scrypted is a flexible and reliable solution. Within HomeKit, Google Home, and Alexa, the doorbell group will behave exactly like any other Doorbell. See the [DIY Doorbell](https://github.com/koush/scrypted/wiki/Do-It-Yourself-Doorbell).
 
 ## 8MP/4K Cameras
 
