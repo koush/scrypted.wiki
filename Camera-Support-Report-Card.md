@@ -1,16 +1,101 @@
+# Table of Contents 
+
+* [Buyer's Guide](https://github.com/koush/scrypted/wiki/Camera-Support-Report-Card/#buyers-guide)
+* [Report Card](https://github.com/koush/scrypted/wiki/Camera-Support-Report-Card/#report-card)
+* [Codec Settings](https://github.com/koush/scrypted/wiki/Codec-Settings)
+  * The codec settings advise these grades and recommendations.
+
+# Buyers Guide
+
+For optimal Scrypted performance in HomeKit, Alexa, Google Home, and [Scrypted NVR](https://demo.scrypted.app/#/demo), look for:
+  * Local RTSP
+  * H264 support (have rarely seen an H265 only camera)
+  * 2-3 (sub)streams. This provides Scrypted with the flexibility to provide the best stream for any connection.
+  * Configurable bitrate.
+
+I strongly recommend buying Unifi cameras, but this Buyer's Guide will focus on cameras that do not require adoption into the larger Unifi ecosystem. One can generally find better cameras at lower prices and more flexibility in choices.
+
+## 4K Cameras
+
+  * One Way Audio
+    * [Amcrest 4K AI](https://www.amazon.com/gp/product/B08CWGJY37/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1): At $100, this really seems to be mispriced?
+  * Two Way Audio
+    * [Hitosino](https://www.amazon.com/Security-OEM-Outdoor-Audible-Detection/dp/B09DG6P8XD/ref=sr_1_3?crid=3TJDGPG4AUNO5&keywords=hitosino%2Btwo%2Bway%2B8mp&qid=1669354608&sprefix=hitosino%2Btwo%2Bway%2B8mp%2Caps%2C133&sr=8-3&ufe=app_do%3Aamzn1.fos.18ed3cb5-28d5-4975-8bc7-93deae8f9840&th=1): Stunning picture quality.
+
+## 2K Cameras
+
+  * PoE
+    * One Way Audio
+      * Any Amcrest, Hikvision (Hitosino), or Reolink is fine really.
+    * Two Way Audio
+      * [Hitosino](https://www.amazon.com/HITOSINO-Acusense-Darkfighter-Camera-Built/dp/B092MGTHNS/ref=sr_1_10?crid=1SNGDCXTCUTQ7&keywords=hitosino%2Btwo%2Bway&qid=1669354931&s=electronics&sprefix=hitosino%2Btwo%2Bway%2Celectronics%2C105&sr=1-10&ufe=app_do%3Aamzn1.fos.18ed3cb5-28d5-4975-8bc7-93deae8f9840&th=1)
+  * Wireless
+    * One Way Audio
+      * [Tapo C310](https://www.amazon.com/security-camera-wireless-outdoor-tapo/dp/B08LHG2W7Y/ref=asc_df_B08LHG2W7Y/?tag=hyprod-20&linkCode=df0&hvadid=600153859656&hvpos=&hvnetw=g&hvrand=18132377741092454297&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9033320&hvtargid=pla-1129824239938&th=1)
+      * Reolink seems fine
+    * Two Way Audio
+      * [Amcrest IP4M-1041](https://www.amazon.com/Amcrest-UltraHD-Security-4-Megapixel-IP4M-1041W/dp/B095XD17K5/ref=sr_1_1_sspa?crid=27ASRHBUE0BM4&keywords=4mp+amcrest&qid=1669355229&s=electronics&sprefix=4mp+amcrest%2Celectronics%2C107&sr=1-1-spons&ufe=app_do%3Aamzn1.fos.18ed3cb5-28d5-4975-8bc7-93deae8f9840&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1): Indoor only. Have not found a good outdoor wireless two way audio camera besides the Unifi G4 Instant.
+
+## 1080P
+
+  * Wireless:
+  * Wired
+
+# Report Card
+
 This report card is intended to help guide your purchasing decisions.
 * Do not buy cloud cameras if you want smooth HomeKit streaming or NVR support.
 * Cameras with a B Codec rating or lower are non-configurable and not recommended.
 
-|Manufacturer|Local|Codecs|Motion|Two Way Audio|Snapshots|Doorbell|HKSV|Notes                                             |
-|------------|-----|------|------|-------------|---------|--------|----|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|Unifi       |Local|    A+|     A|            A|        B|       Y|   A| This is the only local camera known to support the Opus audio codec, which is the ideal codec for streaming. Snapshots are only refreshed every 10 seconds. Offers 3 streams.|
-|Amcrest     |Local|     A|  A   |            B|A        |       Y|   A|Amcrest Two Way Audio is buggy. If the camera supports ONVIF Two Way Audio, use that.                                                  |
-|Hikvision   |Local|     A|  A   |            A|         A|      N|   A|Audio codec must be set to G711ulaw (PCM-ulaw) for two way audio to work.|
-|ONVIF       |Local|     A| A    |            A|         A|      Y|   A|ONVIF Profile T supports motion notifications, which is not supported by all ONVIF cameras. Not all cameras support ONVIF Two Way Audio.|
-|Reolink     |Local|    A-| A    |            F|         A|      Y|   A|Offers 6 streams. 3 RTMP and 3 RTSP. RTSP is preferred by Scrypted but the Reolink implementation has been observed to be buggy.|
-|Synology    |Local|    A-| A    |            F|         A|      N|   A|Setup can be finicky with the web hooks.|
-|Ring        |Cloud|     D|     D|            A|         D|      Y|   C|Camera can not be pre buffered because motion events will not be delivered while viewing. SIP stream contains SEI information, requiring bitstream processing which adds latency. Motion is cloud delivered and slow/buggy. Snapshots must be pulled from a live stream, which can be expensive and use excessive bandwidth. **Ring Edge supports local video streaming**. Unable to configure codecs which may be unsuitable for remote streaming due to high bandwidth, and requires transcoding.|
-|Arlo        |Cloud|    C|     D|            F|         D|      N|    C|Camera can not be pre buffered because motion events will not be delivered while viewing. Two Way Audio is not implemented. Motion is cloud delivered and slow/buggy. Snapshots must be pulled from a live stream, which can be expensive and use excessive bandwidth.|
-|Google Gen 2|Cloud|     C|     F|            F|         F|      Y|   D|Camera can not be pre buffered because motion events will not be delivered while viewing. Spotty motion events. Difficult setup. No snapshots. Do not buy.|
-|Nest        |Cloud|     F|     D|            F|         D|      Y|   D|Camera can not be pre buffered because motion events will not be delivered while viewing. Spotty motion events. Difficult setup. Spotty snapshots. Do not buy.|
+|Manufacturer|Local|Codecs|Bitrate|Motion|Two Way Audio|Snapshots|Doorbell|HKSV|
+|------------|-----|------|-------|------|-------------|---------|--------|----|
+|Unifi       |Local|    A+|      C|     A|            A|        C|       Y|   A|
+|Amcrest     |Local|     A|      A|     A|            A|        A|       Y|   A|
+|Hikvision   |Local|     A|      A|     A|            A|        A|       N|   A|
+|ONVIF       |Local|     A|      A|     A|            A|        A|       Y|   A|
+|Reolink     |Local|    A-|      A|     A|            F|        A|       Y|   A|
+|Ring        |Cloud|     D|      F|     D|            A|        D|       Y|   C|
+|Tuya        |Cloud|     C|      F|     B|            F|        D|       N|   C|
+|Arlo        |Cloud|     C|      F|     D|            F|        D|       N|   C|
+|Google Gen 2|Cloud|     C|      F|     F|            F|        F|       Y|   D|
+|Nest        |Cloud|     F|      F|     D|            F|        D|       Y|   D|
+
+## Unifi
+
+This is the only local camera known to support the Opus audio codec, which is the ideal codec for streaming. Snapshots are only refreshed every 10 seconds. Offers 3 streams. Unifi does not support per stream configurable bitrate. This leaves Scrypted NVR's adaptive bitrate a bit crippled.
+
+## Amcrest
+
+The `Amcrest Two Way Audio` option can be buggy. If the camera supports ONVIF Two Way Audio, use that. Do not buy Amcrest Smart Home `ASH-` models. Those are not compatible with Scrypted. The `AD-` models work great.                                                
+
+## Hikvision
+
+Audio codec must be set to G711ulaw (PCM-ulaw) for two way audio to work.
+
+## Onvif
+
+Not all ONVIF cameras support motion events and two way audio. For example, Hikvision and Amcrest support both, but Reolink only supports Motion.
+
+## Reolink
+
+Offers 5 streams. 3 RTMP and 2 RTSP. RTSP is preferred by Scrypted but the Reolink implementation has been observed to be buggy.
+
+## Ring
+
+Camera can not be prebuffered because motion events will not be delivered while viewing. SIP stream contains SEI information, requiring bitstream processing which adds latency. Motion is cloud delivered and slow/buggy. Snapshots can't be requested while someone is viewing the stream and must be pulled from a live stream. This can be expensive and will use excessive bandwidth. **Ring Edge supports local video streaming**. Unable to configure codecs which may be unsuitable for remote streaming due to high bandwidth, and requires transcoding.
+
+## Arlo
+
+Camera can't be prebuffered because motion events will not be delivered while viewing. Two Way Audio is not implemented. Motion is cloud delivered and slow/buggy. Snapshots can't be requested while someone is viewing the stream and must be pulled from a live stream. This can be expensive and will use excessive bandwidth.
+
+## Google Camera Gen 2
+
+Camera can not be prebuffered because motion events will not be delivered while viewing. Spotty motion events. Difficult setup. No snapshots. Do not buy. Throw in garbage.
+
+## Nest
+
+Camera can not be prebuffered because motion events will not be delivered while viewing. Spotty motion events. Difficult setup. Spotty snapshots. Do not buy. Throw in garbage.
+
+## Tuya
+
+No notes yet. Seems better than other cloud cameras, but still severely limited.
