@@ -15,6 +15,8 @@ For optimal Scrypted performance in HomeKit, Alexa, Google Home, and [Scrypted N
 
 I strongly recommend buying Unifi cameras, but this Buyer's Guide will focus on cameras that do not require adoption into the Unifi ecosystem. One can generally find better cameras at lower prices and more flexibility in choices.
 
+None of these 
+
 ## Doorbell
 
 [Amcrest AD410](https://www.amazon.com/Amcrest-Doorbell-Detection-Weatherproof-Wide-Angle/dp/B091KMT9GB/ref=sr_1_1?crid=1Y6SVFORAH6GS&keywords=ad410&qid=1669356288&s=electronics&sprefix=ad410%2Celectronics%2C145&sr=1-1&ufe=app_do%3Aamzn1.fos.18ed3cb5-28d5-4975-8bc7-93deae8f9840) is the only good choice besides the Unifi G4 Doorbells.
@@ -23,11 +25,11 @@ Using a two way audio camera and combining it with a smart button to create a de
 ## 4K Cameras
 
   * One Way Audio
-    * [Amcrest 4K AI](https://www.amazon.com/gp/product/B08CWGJY37/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1): At $100, this has 3 streams, and seems to be mispriced?
+    * [Amcrest IP8M-T2669EW-AI](https://www.amazon.com/gp/product/B08CWGJY37/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1): At $100, this has 3 streams, and seems to be mispriced?
     * Hivkision models with 3 streams such as DS-2CD2086G2-IU.
     * Reolinks are cheap but only have 2 streams.
   * Two Way Audio
-    * [Hitosino](https://www.amazon.com/Security-OEM-Outdoor-Audible-Detection/dp/B09DG6P8XD/ref=sr_1_3?crid=3TJDGPG4AUNO5&keywords=hitosino%2Btwo%2Bway%2B8mp&qid=1669354608&sprefix=hitosino%2Btwo%2Bway%2B8mp%2Caps%2C133&sr=8-3&ufe=app_do%3Aamzn1.fos.18ed3cb5-28d5-4975-8bc7-93deae8f9840&th=1): Stunning picture quality.
+    * [Hitosino DS-2CD2386G2-ISU/SL](https://www.amazon.com/Security-OEM-Outdoor-Audible-Detection/dp/B09DG6P8XD/ref=sr_1_3?crid=3TJDGPG4AUNO5&keywords=hitosino%2Btwo%2Bway%2B8mp&qid=1669354608&sprefix=hitosino%2Btwo%2Bway%2B8mp%2Caps%2C133&sr=8-3&ufe=app_do%3Aamzn1.fos.18ed3cb5-28d5-4975-8bc7-93deae8f9840&th=1): Stunning picture quality.
 
 ## 2K Cameras
 
