@@ -52,6 +52,7 @@ The price point difference between 1080p and 2MP is minimal, just get a 2MP came
 This report card is intended to help guide your purchasing decisions.
 * Do not buy cloud cameras if you want smooth HomeKit streaming or NVR support.
 * Cameras with a B Codec rating or lower are non-configurable and not recommended.
+* Notes per plugin are included after the report card.
 
 |Manufacturer|Local|Codecs|Bitrate|Motion|Two Way Audio|Snapshots|Doorbell|HKSV|
 |------------|-----|------|-------|------|-------------|---------|--------|----|
