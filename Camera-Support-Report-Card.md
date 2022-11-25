@@ -45,8 +45,7 @@ Using a two way audio camera and combining it with a smart button to create a de
 
 ## 1080P
 
-  * Wireless:
-  * Wired
+The price point difference between 1080p and 2MP is minimal, just get a 2MP camera and run it at 1080p if you must.
 
 # Report Card
 
