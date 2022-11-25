@@ -17,7 +17,7 @@ Please add and update your experiences to help other users determine
 ## AD410 Doorbell
 |Status|Firmware Version|Settings|Plugin Version|Doorbell Type|Two-way Audio|Comments|
 |:------|:------|:------|:------|:------|:------|:------|
-|Working|1.000.0000000.7.R.210220| Custom|0.0.103|Amcrest|ONVIF|FPS=30 Keyframe=120 BitRate=2000 Audio.Compression=AAC Resolution=1440x1080
+|Working|1.000.0000000.7.R.210220| Custom|0.0.103|Amcrest|ONVIF (**see below)|FPS=30 Keyframe=120 BitRate=2000 Audio.Compression=AAC Resolution=1440x1080
 
 ## Dahua DHI-VTO2211G-WP Doorbell
 |Status|Firmware Version|Settings|Plugin Version|Doorbell Type|Two-way Audio|Comments|
@@ -28,3 +28,6 @@ Please add and update your experiences to help other users determine
 |Status|Firmware Version|Settings|Plugin Version|Doorbell Type|Two-way Audio|Comments|
 |:------|:------|:------|:------|:------|:------|:------|
 |Partial|V2.2.53 build 220713|Default|Hikvision 0.0.101|Hikvision|Hikvision|Onvif broken. Streaming video & audio and 2-way intercom work perfectly using Hikvision plugin. Not reporting events either through Onvif or ISAPI (alertStream endpoint exists but broken - not even giving heartbeat).
+
+** for AD410; whether on ONVIF or Amcrest 2-way audio, if you experience crashes when starting a talk back, you may need to change "Record Audio" to Off/Disabled in Amcrest Smart Home app.  This means local recording of audio will not occur (e.g., onto SD card).
+![image](https://user-images.githubusercontent.com/38480370/204055791-87f82a44-518d-46b3-8444-5c47d1e7f66a.png)
