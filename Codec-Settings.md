@@ -16,22 +16,22 @@ These following codec settings are the optimal settings for streaming destinatio
 ### 1 Main Stream, 1 Sub Stream
 
   * Main Stream (Max Available Resolution):
-    * 4K, 8 Mbit variable bitrate
-    * 2K, 3.5 Mbit variable bitrate
-    * 1080P, 2 Mbit variable bitrate
+    * 3840x2160, 8 Mbit variable bitrate
+    * 2688x1520, 3.5 Mbit variable bitrate
+    * 1920x1080, 2 Mbit variable bitrate
   * Sub Stream:
     * 1280x720 (or lower), 1 Mbit, variable bitrate
 
 ### 1 Main Stream, 2 Sub Streams
 
   * Main Stream (Max Available Resolution):
-    * 4K, 8 Mbit variable bitrate
-    * 2K, 3.5 Mbit variable bitrate
-    * 1080P, 2 Mbit variable bitrate
+    * 3840x2160, 8 Mbit variable bitrate
+    * 2688x1520, 3.5 Mbit variable bitrate
+    * 1920x1080, 2 Mbit variable bitrate
   * Sub Stream 1 or 2:
     * 1280x720, 1 Mbit, variable bitrate
   * Sub Stream 1 or 2:
-    * 640x480p, 500 Kbit variable bitrate
+    * 640x360, 500 Kbit variable bitrate
 
 # Codec Settings
 
