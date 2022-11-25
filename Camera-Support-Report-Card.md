@@ -90,7 +90,7 @@ Not all ONVIF cameras support motion events and two way audio. For example, Hikv
 
 ## Reolink
 
-Offers 5 streams. 3 RTMP and 2 RTSP. RTSP is preferred by Scrypted but the Reolink implementation has been observed to be buggy on some models. This may be resolved with firmware updates, possibly.
+Offers 5 streams. 3 RTMP and 2 RTSP. RTSP is preferred by Scrypted but the Reolink implementation has been observed to be buggy on some models. This may be resolved with firmware updates, possibly. Reolink does not provide an API for two way audio. If this were resolved, Reolink would be a strong recommendation for cameras and doorbells.
 
 ## Ring
 
