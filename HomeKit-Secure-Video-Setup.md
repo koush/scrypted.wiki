@@ -7,6 +7,7 @@
      * PAM Diff
 3. Add your camera in the appropriate plugin. **If the camera is behind an NVR, connect directly to the camera if possible.**
 4. [Configure the Camera Codecs](https://github.com/koush/scrypted/wiki/Codec-Settings) in the manufacturer web portal or app.
+     * Some cameras, like cloud cameras, do not allow configuring their codecs. If so, skip this step.
 5. Install the HomeKit Plugin.
 6. In the Camera's Scrypted settings, scan the QR code in the HomeKit app on iOS or Mac.
     * Do not use the QR code in the the HomeKit Plugin, this plugin is a bridge for bridging non-camera devices like switches, thermostats, etc. Cameras are run in standalone accessory mode by default, and are not bridged.
