@@ -27,7 +27,7 @@ Using a two way audio camera and combining it with a smart button to create a de
   * One Way Audio
     * [Amcrest IP8M-T2669EW-AI](https://www.amazon.com/gp/product/B08CWGJY37/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1): At $100, this has 3 streams, and seems to be mispriced?
     * Hivkision models with 3 streams such as DS-2CD2086G2-IU.
-    * Reolinks are cheap but only have 2 streams.
+    * Reolinks are cheap but only have 2 streams. Verify that they support h264 on the 4k stream before purchasing.
   * Two Way Audio
     * [Hikvision (Hitosino) DS-2CD2386G2-ISU/SL](https://www.amazon.com/Outdoor-AcuSense-Security-Detection-DS-2CD2386G2-ISU/dp/B09H2T93W5/ref=sr_1_5?crid=30V71OA4O3K4W&keywords=DS-2CD2386G2-ISU%2FSL&qid=1669360972&sprefix=ds-2cd2386g2-isu%2Fsl%2Caps%2C106&sr=8-5&ufe=app_do%3Aamzn1.fos.18ed3cb5-28d5-4975-8bc7-93deae8f9840&th=1): Stunning picture quality.
 
