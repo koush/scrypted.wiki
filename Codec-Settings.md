@@ -49,5 +49,5 @@ Choose the appropriate section below based on the camera's available streams:
     * If `FPS` is `10`, `Frame Interval` should be set to `40`.
 * Audio codecs, in order of preference:
   * Opus (used for live streaming to HomeKit or web)
-  * PCM-ulaw/G711u (raw format suitable for web)
+  * PCM-ulaw/G711u/G711mulaw (raw format suitable for web)
 
