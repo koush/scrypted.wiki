@@ -1,6 +1,6 @@
 # Table of Contents 
 
-* [Buyer's Guide](https://github.com/koush/scrypted/wiki/Camera-Buyer's-Guide)
+* [Buyer's Guide](https://github.com/koush/scrypted/wiki/Camera-Buyer's-Guide#buyers-guide)
 * [Report Card](https://github.com/koush/scrypted/wiki/Camera-Support-Report-Card/#report-card)
 * [Codec Settings](https://github.com/koush/scrypted/wiki/Codec-Settings)
   * The codec settings advise these grades and recommendations.
