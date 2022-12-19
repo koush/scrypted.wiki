@@ -1,3 +1,12 @@
+# Table of Contents 
+
+* [Buyer's Guide](https://github.com/koush/scrypted/wiki/Camera-Buyer's-Guide)
+* [Report Card](https://github.com/koush/scrypted/wiki/Camera-Support-Report-Card/#report-card)
+* [Codec Settings](https://github.com/koush/scrypted/wiki/Codec-Settings)
+  * The codec settings advise these grades and recommendations.
+
+# Buyer's Guide
+
 For optimal Scrypted performance in HomeKit, Alexa, Google Home, and [Scrypted NVR](https://demo.scrypted.app/#/demo), look for:
   * Local RTSP
   * Wired connection (power over ethernet). Use wireless sparingly.
