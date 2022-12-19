@@ -1,5 +1,3 @@
-# Buyers Guide
-
 For optimal Scrypted performance in HomeKit, Alexa, Google Home, and [Scrypted NVR](https://demo.scrypted.app/#/demo), look for:
   * Local RTSP
   * Wired connection (power over ethernet). Use wireless sparingly.
