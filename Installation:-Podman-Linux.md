@@ -1,4 +1,4 @@
-Tested with Podman v4.3.1 on Fedora IoT
+Tested with Podman v4.3.1 on Fedora IoT (Rootless is untested)
 
 Make a folder located at /var/opt/scrypted for Scrypted to store its data.  
 Create a file with the contents below at:  
