@@ -39,6 +39,10 @@ If you decide to take your doorbell offline for a Local Only experience, everyth
 `http://[IPADDRESS]/cgi-bin/configManager.cgi?action=setConfig&VSP_PaaS.Online=true`
 This will need to be run periodically via a script because this setting will revert after a few days.
 
+Another nice option is to disable the Amcrest watermark. Disable with the following commands:
+`http://[IPADDRESS]/cgi-bin/configManager.cgi?action=setConfig&VideoWidget[0].PictureTitle.EncodeBlend=false`
+`http://[IPADDRESS]/cgi-bin/configManager.cgi?action=setConfig&VideoWidget[0].PictureTitle.PreviewBlend=false`
+
 ## Dahua DHI-VTO2211G-WP Doorbell
 |Status|Firmware Version|Settings|Plugin Version|Doorbell Type|Two-way Audio|Comments|
 |:------|:------|:------|:------|:------|:------|:------|
