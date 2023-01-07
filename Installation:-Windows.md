@@ -2,7 +2,7 @@ Windows Installation is still experimental. Please report any issues.
 
 This [script](https://github.com/koush/scrypted/blob/main/docker/install-scrypted-dependencies-win.ps1) will download all the dependencies, including node, python, and install Scrypted as a service.
 
-1. [Install winget](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip). This is typically packaged with Windows on recent releases. 
+1. [Install winget](https://docs.microsoft.com/en-us/windows/package-manager/winget/). This is typically packaged with Windows on recent releases. 
 2. During installation, a firewall permission dialog may be shown. This must be set to allow all networks, including public networks.
 3. Use the Copy button in the snippet below to copy the entire script, and then paste the contents into a **PowerShell Terminal** to install Scrypted.
 
