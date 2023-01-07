@@ -37,24 +37,9 @@ rm ~/Library/LaunchAgents/app.scrypted.server.plist
 
 ## Windows
 
-Run `node` in Terminal and paste/run the following:
-
-```js
-var Service = require('node-windows').Service;
-
-var svc = new Service({
-  name: 'Scrypted',
-  description: 'Scrypted Home Automation',
-  script: process.env.HOME + '\\service.js',
-  env: [
-    {
-      name: "USERPROFILE",
-      value: process.env.HOME
-    },
-  ]
-});
-
-svc.uninstall();
+```
+sc.exe stop scrypted.exe
+sc.exe delete scrypted.exe
 ```
 
 ## Delete Local Files
