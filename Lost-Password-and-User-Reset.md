@@ -3,7 +3,7 @@ If you get locked out of Scrypted but still have administrator access to the ser
 Create a file at `~/.scrypted/volume/reset-login`:
 
 ```
-touch ~/. scrypted/volume/reset-login
+touch ~/.scrypted/volume/reset-login
 ```
 
 Reload the login page to be prompted to create a new admin account.
