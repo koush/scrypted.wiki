@@ -1,6 +1,6 @@
 1. Install Scrypted and go to the dashboard at https://localhost:10443/ (substitute localhost as appropriate for a remote server).
 2. Install the appropriate plugin for your camera. Using the manufacturer branded plugin is recommended. Many manufacturers also white label their products under different brands. For example, Dahua and Amcrest are the same manufacturer, and you can use the Amcrest plugin for both cameras. Many cameras also implement the ONVIF standard, and the ONVIF plugin may be compatible.
-   * HKSV requires cameras with motion alerts, and branded (or ONVIF) plugins provide motion alerts.
+   * HKSV requires cameras with motion alerts, and branded (or ONVIF) plugins provide motion alerts. Ensure that motion sensor is enabled on the camera's admin page. It is often off by default.
    * If there's no plugin for your camera, but it supports motion alerts using mail, use the generic RTSP, SMTP plugin, and Dummy Switch plugin to create a motion sensor. Then in camera's HomeKit settings, link the dummy switch motion sensor.
    * If there's no plugin *or* mail support for your camera, you can install the generic RTSP Plugin, Video Analysis Plugin and a motion detection plugin. This will use the processing power on your server to detect camera motion. The following motion detection plugins are available:
      * OpenCV (Higher memory and CPU usage, better results)
