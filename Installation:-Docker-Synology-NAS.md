@@ -2,6 +2,8 @@
 
 Before you start, make sure the homekit and apple devices with home app can access the synology. If you can't access the Synology, make sure to turn off the Synology's firewall under "Control Panel > Security > Firewall" or make exception for all ports for them. Homekit uses dynamic ports to access the scrypted.
 
+### Download Docker Image
+
 Start Docker and select "Registry" search for scrypted, select koush/scrypted and press "Download"
 ![Picture of download-page](http://scrypted.jorgen.net/img/1_download.png)
 
@@ -10,6 +12,8 @@ When the docker image is downloaded, select it and press "Launch"
 
 It will show the general settings, please press "Advanced Settings"
 ![Picture of general settings-page](http://scrypted.jorgen.net/img/3_general_settings.png)
+
+### Configure Docker Image 
 
 Select "Volume" tab and press "Add Folder", choose a folder on the nas where you would like to store all files used by Scrypted (that way all settings will survive upgrades of the docker image), and set the Mount path to /server/volume 
 ![Picture of launch-page](http://scrypted.jorgen.net/img/5_adv_vol.png)
