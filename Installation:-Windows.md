@@ -7,13 +7,13 @@ This [script](https://github.com/koush/scrypted/blob/main/docker/install-scrypte
 
 <img width="943" alt="image" src="https://user-images.githubusercontent.com/484912/214436582-56d64e70-90ee-4199-a465-7b4d4d1311d3.png">
 
-3. Set the [PowerShell execution policy](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7.3) to allow unsigned scripts
+3. Use the Copy button in the snippet below and paste it into Powershell to [allow execution of unsigned scripts](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7.3).
 
 ```powershell
 Set-ExecutionPolicy Unrestricted
 ```
 
-4. Use the Copy button in the snippet below to copy the entire script to install Scrypted.
+4. Use the Copy button in the snippet below to copy and paste it into Powershell to install Scrypted.
 
 ```powershell
 iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scrypted-dependencies-win.ps1'))
