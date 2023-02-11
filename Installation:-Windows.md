@@ -3,7 +3,7 @@ Windows Installation is still experimental. Please report any issues.
 This [script](https://github.com/koush/scrypted/blob/main/docker/install-scrypted-dependencies-win.ps1) will download all the dependencies, including Node.js, Additional Tools for Node.js, Python, and install Scrypted as a service.
 
 1. During installation, a firewall permission dialog may be shown. This must be set to allow all networks, including public networks.
-2. Open a **PowerShell Terminal** by clicking Start, type "Windows PowerShell (Administrator)"
+2. Open a **PowerShell Terminal** by clicking Start, type "Windows PowerShell (Run as Administrator)"
 
 <img width="943" alt="image" src="https://user-images.githubusercontent.com/484912/214436582-56d64e70-90ee-4199-a465-7b4d4d1311d3.png">
 
