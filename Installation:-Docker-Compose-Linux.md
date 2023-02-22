@@ -3,7 +3,9 @@ This [script](https://github.com/koush/scrypted/blob/main/docker/install-scrypte
 Use the Copy button in the snippet below to copy the entire script, and then paste the contents into Terminal to install Scrypted.
 
 ```sh
-curl -s https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scrypted-docker-compose.sh | sudo SERVICE_USER=$USER bash
+mkdir -p ~/.scrypted
+curl -s https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scrypted-docker-compose.sh > ~/.scrypted/install-scrypted-docker-compose.sh 
+sudo SERVICE_USER=$USER bash ~/.scrypted/install-scrypted-docker-compose.sh
 ```
 
 * There will be a prompt to install Docker and set up external storage for Scrypted NVR. Docker is required to be installed, so this provides a way to skip the automatic installation. External storage is completely optional and can be set up later.
