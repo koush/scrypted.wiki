@@ -49,3 +49,7 @@ Using a two way audio camera and combining it with a smart button to create a de
 ## 1080P/2MP
 
 The price point difference between 1080p and 2K is minimal, just get a 2K camera and run it at 1080p if you must. The same brand recommendations as 2K apply.
+
+  * Wireless
+    * Two Way Audio
+      * [Tapo C200](https://www.amazon.com/dp/B0829KDY9X?psc=1&ref=ppx_yo2ov_dt_b_product_details): This is an incredible camera for the price point of under $30. 1080p, two way audio, PTZ, and wireless.
