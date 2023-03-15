@@ -14,7 +14,7 @@ Most plugins are written in node.js, but some are written in Python. Most plugin
 |-----|------|---------|
 |`full`|Included|Included|
 |`lite`| Included |Not Included|
-|`thin`| Included |Not Included|
+|`thin`| Not Included |Not Included|
 
 
 ### Plugin Dependencies
