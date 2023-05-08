@@ -1,6 +1,6 @@
 Windows Installation is still experimental. Please report any issues.
 
-This [script](https://github.com/koush/scrypted/blob/main/install/docker/install-scrypted-dependencies-win.ps1) will download all the dependencies, including Node.js, Additional Tools for Node.js, Python, and install Scrypted as a service.
+This [script](https://github.com/koush/scrypted/blob/main/install/local/install-scrypted-dependencies-win.ps1) will download all the dependencies, including Node.js, Additional Tools for Node.js, Python, and install Scrypted as a service.
 
 1. Open a **PowerShell Terminal** by clicking Start, type "Windows PowerShell" and click "Run as Administrator" option
 
@@ -19,7 +19,7 @@ Set-ExecutionPolicy Unrestricted
 4. Use the Copy button in the snippet below to copy and paste it into Powershell to install Scrypted.
 
 ```powershell
-iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/koush/scrypted/main/install/docker/install-scrypted-dependencies-win.ps1'))
+iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/koush/scrypted/main/install/local/install-scrypted-dependencies-win.ps1'))
 ```
 
 Scrypted is now running at: https://localhost:10443/

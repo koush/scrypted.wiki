@@ -1,7 +1,7 @@
 ## Prerequisites
 
 * Node v16 (other versions, including v17, may not work)
-* Other various dependencies can be found in the Scrypted [Linux Dockerfile](https://github.com/koush/scrypted/blob/main/install/docker/Dockerfile.common) or the [Mac install script](https://github.com/koush/scrypted/blob/main/install/docker/install-scrypted-dependencies-mac.sh).
+* Other various dependencies can be found in the Scrypted [Linux Dockerfile](https://github.com/koush/scrypted/blob/main/install/docker/Dockerfile.full) or the [Mac install script](https://github.com/koush/scrypted/blob/main/install/local/install-scrypted-dependencies-mac.sh).
 
 ## Run in Terminal (Linux/Mac)
 
