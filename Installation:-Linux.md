@@ -4,12 +4,12 @@
 ***
 
 
-This [script](https://github.com/koush/scrypted/blob/main/docker/install-scrypted-dependencies-linux.sh) will download all the dependencies, including node 16, python, and install Scrypted as a service.
+This [script](https://github.com/koush/scrypted/blob/main/install/docker/install-scrypted-dependencies-linux.sh) will download all the dependencies, including node 16, python, and install Scrypted as a service.
 
 Use the Copy button in the snippet below to copy the entire script, and then paste the contents into Terminal to install Scrypted.
 
 ```sh
-curl -s https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scrypted-dependencies-linux.sh | sudo SERVICE_USER=$USER bash
+curl -s https://raw.githubusercontent.com/koush/scrypted/main/install/docker/install-scrypted-dependencies-linux.sh | sudo SERVICE_USER=$USER bash
 ```
 
 Scrypted is now running at: https://localhost:10443/

@@ -1,10 +1,10 @@
-This [script](https://github.com/koush/scrypted/blob/main/docker/install-scrypted-docker-compose.sh) will download all the dependencies, including docker (this can be skipped, see below) and the docker-compose.yml and install Scrypted as a service.
+This [script](https://github.com/koush/scrypted/blob/main/install/docker/install-scrypted-docker-compose.sh) will download all the dependencies, including docker (this can be skipped, see below) and the docker-compose.yml and install Scrypted as a service.
 
 Use the Copy button in the snippet below to copy the entire script, and then paste the contents into Terminal to install Scrypted.
 
 ```sh
 mkdir -p ~/.scrypted
-curl -s https://raw.githubusercontent.com/koush/scrypted/main/docker/install-scrypted-docker-compose.sh > ~/.scrypted/install-scrypted-docker-compose.sh 
+curl -s https://raw.githubusercontent.com/koush/scrypted/main/install/docker/install-scrypted-docker-compose.sh > ~/.scrypted/install-scrypted-docker-compose.sh 
 sudo SERVICE_USER=$USER bash ~/.scrypted/install-scrypted-docker-compose.sh
 ```
 
@@ -16,4 +16,4 @@ Note that it is `https` and that you'll be asked to approve/ignore the website c
 
 ## docker-compose.yml location
 
-The [docker-compose.yml](https://github.com/koush/scrypted/blob/main/docker/docker-compose.yml) is stored at `~/.scrypted/docker-compose.yml`.
+The [docker-compose.yml](https://github.com/koush/scrypted/blob/main/install/docker/docker-compose.yml) is stored at `~/.scrypted/docker-compose.yml`.
