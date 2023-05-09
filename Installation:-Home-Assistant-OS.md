@@ -1,6 +1,9 @@
 Scrypted can be installed within Home Assistant OS as an Addon.
 
-1. Add the Scrypted repository as a Home Assistant OS Addon Repository: 
+## 1. Add Scrypted Addon Repository 
+
+Add the Scrypted Addon Repository to a Home Assistant OS. 
+
 
 ```
 https://github.com/koush/scrypted
@@ -15,7 +18,9 @@ https://github.com/koush/scrypted
 <br/>
 <br/>
 
-2. Then search for Scrypted in the Home Assistant Addon Store to install it.
+## 2. Install Scrypted Addon
+
+Search for Scrypted in the Home Assistant Addon Store to install it.
 
 <img width="1065" alt="image" src="https://github.com/koush/scrypted/assets/73924/4d52cb62-e45a-4af1-9cb5-2829b892ce88">
 
@@ -25,7 +30,7 @@ https://github.com/koush/scrypted
 <br/>
 
 
-3. User Setup
+## 3. Admin Setup
 
 Scrypted supports Home Assistant Ingress for remote access and has a default admin account `homeassistant` automatically configured with a random password. It is recommended to create your own admin user to configure the Cloud plugin and other features:
 
