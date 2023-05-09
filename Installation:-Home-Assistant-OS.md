@@ -1,5 +1,10 @@
 Scrypted can be installed within Home Assistant OS as an Addon.
 
+<img width="360" alt="Screenshot 2023-05-09 at 10 36 02 AM" src="https://github.com/koush/scrypted/assets/73924/8a43fa7e-273b-43b2-96cf-d4ffb55a8c9e">
+
+<img width="360" alt="Screenshot 2023-05-09 at 10 35 39 AM" src="https://github.com/koush/scrypted/assets/73924/080bca44-169d-48f8-a1d3-7e13b1c2308b">
+
+
 ## 1. Add Scrypted Addon Repository 
 
 Add the Scrypted Addon Repository to a Home Assistant OS. 
