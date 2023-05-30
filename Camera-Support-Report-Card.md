@@ -14,9 +14,9 @@ This report card is intended to help guide your purchasing decisions.
 
 |Manufacturer|Local|Codecs|Bitrate|Motion|Two Way Audio|Snapshots|Doorbell|HKSV|
 |------------|-----|------|-------|------|-------------|---------|--------|----|
-|Unifi       |Local|    A+|      B|     A|            A|        C|       Y|   A|
-|Amcrest     |Local|     A|      A|     A|            A|        A|       Y|   A|
 |Hikvision   |Local|     A|      A|     A|            A|        A|       N|   A|
+|Amcrest     |Local|     A|      A|     A|            A|        A|       Y|   A|
+|Unifi       |Local|     A|      B|     A|            A|        C|       Y|   A|
 |ONVIF       |Local|     A|      A|     A|            A|        A|       Y|   A|
 |Reolink     |Local|    A-|      A|     A|F (see notes)|        A|       Y|   A|
 
