@@ -1,4 +1,3 @@
-# Do It yourself doorbell (Custom Doorbell Button)
 Custom doorbells are a great way to use an existing camera that points at your front door with a smart connected button that can act as a Homekit secure video doorbell. Note that the same configuration can be used to tie a motion sensor to a camera, just replace the "custom doorbell button" extension with the "custom motion sensor" extension and in your mqtt handler either use the `motion-sensor.ts` template or replace the `ScryptedInterface.BinarySensor` with `ScryptedInterface.MotionSensor`
 ## Requirements
 1. Camera with hardware motion alerts (or an RTSP camera with OpenCV plugin installed)
