@@ -8,26 +8,23 @@
 2. Install Watchtower. This will handle autoupdates of Scrypted.
 
 ```
-docker run \
-  -d --restart unless-stopped \
+docker run -d \
   --name watchtower \
+  --restart unless-stopped \
   -v /var/run/docker.sock:/var/run/docker.sock \
-  containrrr/watchtower \
+  containrrr/watchtower:latest \
   --interval 3600 --cleanup
 ```
 
 3. Run the following in Terminal to install Scrypted:
 
 ```sh
-# pull the image
-docker pull koush/scrypted
-# run the image, saving the database and configuration files in a subdirectory named "scrypted"
-docker run \
-  --network host \
-  -d --restart unless-stopped \
+docker run -d \
   --name scrypted \
-  -v ~/.scrypted/volume:/server/volume \
-  koush/scrypted
+  --network host \
+  --restart unless-stopped \
+  -v ~/.scrypted:/server/volume \
+  koush/scrypted:latest
 ```
 
 Scrypted is now running at: https://localhost:10443/
