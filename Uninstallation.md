@@ -43,9 +43,9 @@ sc.exe stop scrypted.exe
 sc.exe delete scrypted.exe
 ```
 
-## Delete Local Files
+## Delete Scrypted Configuration
 
-After Scrypted is stopped, the local files can be found and removed:
+After Scrypted is stopped, the local configuration files can be found and removed:
 
 ```sh
 sudo rm -rf ~/.scrypted
