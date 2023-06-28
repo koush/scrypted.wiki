@@ -18,7 +18,7 @@ This report card is intended to help guide your purchasing decisions.
 |Amcrest     |Local|     A|      A|     A|            A|        A|       Y|   A|
 |Unifi       |Local|     A|      B|     A|            A|        C|       Y|   A|
 |ONVIF       |Local|     A|      A|     B|            A|        A|       Y|   A|
-|Reolink     |Local|    A-|      A|     C|            A|        A|       Y|   A|
+|Reolink     |Local|    A-|      A|     C|           A*|        A|       Y|   A|
 |Tapo        |Local|    A-|      A|     C|            A|        F|       Y|   A|
 
 
@@ -50,7 +50,7 @@ Not all ONVIF cameras support motion events and two way audio. For example, Hikv
 
 ## Reolink
 
-Offers 5 streams. 3 RTMP and 2 RTSP. RTSP is preferred by Scrypted but the Reolink implementation has been observed to be buggy on some models. This may be resolved with firmware updates, possibly. Motion detection seems spotty.
+Offers 5 streams. 3 RTMP and 2 RTSP. RTSP is preferred by Scrypted but the Reolink implementation has been observed to be buggy on some models. This may be resolved with firmware updates, possibly. Motion detection seems spotty. Two way audio is only supported on the Doorbell.
 
 ## Tapo
 
