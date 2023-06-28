@@ -19,7 +19,7 @@ This report card is intended to help guide your purchasing decisions.
 |Unifi       |Local|     A|      B|     A|            A|        C|       Y|   A|
 |ONVIF       |Local|     A|      A|     B|            A|        A|       Y|   A|
 |Reolink     |Local|    A-|      A|     C|            A|        A|       Y|   A|
-|Tapo        |Local|    A-|      A|     C|            A|        A|       Y|   A|
+|Tapo        |Local|    A-|      A|     C|            A|        F|       Y|   A|
 
 
 ### DO NOT BUY
@@ -54,7 +54,7 @@ Offers 5 streams. 3 RTMP and 2 RTSP. RTSP is preferred by Scrypted but the Reoli
 
 ## Tapo
 
-Motion detection seems spotty.
+Motion detection seems spotty. The camera does not have a snapshot url. That means snapshots are decoded from the video stream, and this causes additional CPU load.
 
 ## Ring
 
