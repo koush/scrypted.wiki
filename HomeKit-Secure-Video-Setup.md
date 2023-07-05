@@ -1,5 +1,3 @@
-Below are steps for setting up the camera for use with HomeKit Secure Video. A [video tutorial](https://youtu.be/7U3O1Vg2-s4) is available.
-
 1. Install Scrypted and go to the dashboard at https://localhost:10443/ (substitute localhost as appropriate for a remote server).
 2. Install the appropriate plugin for your camera. Using the manufacturer branded plugin is recommended. Many manufacturers also white label their products under different brands. For example, Dahua and Amcrest are the same manufacturer, and you can use the Amcrest plugin for both cameras. Many cameras also implement the ONVIF standard, and the ONVIF plugin may be compatible.
    * HKSV requires cameras with motion alerts, and branded (or ONVIF) plugins provide motion alerts. Ensure that motion sensor is enabled on the camera's admin page. It is often off by default.
