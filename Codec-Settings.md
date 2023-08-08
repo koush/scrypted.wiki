@@ -50,4 +50,5 @@ Choose the appropriate section below based on the camera's available streams:
 * Audio codecs, in order of preference:
   * Opus (used for live streaming to HomeKit or web)
   * PCM-ulaw/G711u/G711mulaw (raw format suitable for web)
+  * AAC (required by Amcrest for two way audio). Frequency `8000` recommended for HomeKit Secure Video intercom.
 
