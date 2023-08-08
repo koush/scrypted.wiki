@@ -8,6 +8,8 @@ Please add and update your experiences to help other users determine
 * `Two-way Audio` = `Amcrest` or `ONVIF` (as  configured in Scrypted device settings)
 * `Comments` = Any comments regarding Motion alerts, Button presses, Low speaker volume, etc. (please add your Discord username here or other identifier)
 
+Set camera Video settings per [Codec Settings](https://github.com/koush/scrypted/wiki/Codec-Settings)
+
 ## IP4M-1041B / IP4M-1041W
 |Status|Firmware Version|Settings|Plugin Version|Doorbell Type|Two-way Audio|Comments|
 |:------|:------|:------|:------|:------|:------|:------|
