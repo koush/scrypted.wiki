@@ -48,7 +48,8 @@ Choose the appropriate section below based on the camera's available streams:
     * If `FPS` is `20`, `Frame Interval` should be set to `80`.
     * If `FPS` is `10`, `Frame Interval` should be set to `40`.
 * Audio codecs, in order of preference:
-  * Opus (used for live streaming to HomeKit or web)
-  * PCM-ulaw/G711u/G711mulaw (raw format suitable for web)
-  * AAC (required by Amcrest for two way audio). Frequency `8000` recommended for HomeKit Secure Video intercom.
+    |Manufacturer|Codec|Sample Rate|
+    |-|-|-|
+    |Amcrest/Dahua|AAC|8000|
+    |Other Manufacturer|PCM-ulaw/G711u/G711mulaw|8000|
 
