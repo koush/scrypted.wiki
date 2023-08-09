@@ -47,7 +47,7 @@ Choose the appropriate section below based on the camera's available streams:
     * If `FPS` is `30`, `Frame Interval` should be set to `120`.
     * If `FPS` is `20`, `Frame Interval` should be set to `80`.
     * If `FPS` is `10`, `Frame Interval` should be set to `40`.
-* Audio codecs, in order of preference:
+* Configure the audio codec on all streams by manufacturer recommendation below, and codec availability.
     |Manufacturer|Codec|Sample Rate|
     |-|-|-|
     |Amcrest/Dahua|AAC|8000|
