@@ -1,6 +1,6 @@
 # Requirements
 
-* Raspberry Pi 4 (older models will be slow)
+* Raspberry Pi 4 (older models will be slow or not work at all)
 * Raspbian Lite 64 Bit
 
 # Instructions
