@@ -1,4 +1,6 @@
-Scrypted NVR on Windows must install the [Install](https://docs.scrypted.app/desktop-application.html) or [Migrate](https://docs.scrypted.app/migration.html#migrating-to-the-desktop-application) to the Desktop Application.
+### Desktop App Installation
+
+Scrypted NVR on Windows must install the [Install](https://docs.scrypted.app/desktop-application.html) or [Migrate](https://docs.scrypted.app/migration.html#migrating-to-the-desktop-application) to the Desktop Application. The Desktop App requires a license and is a fully self contained and auto updating application. Free users may use the Command Line Installation below.
 
 
 ***
