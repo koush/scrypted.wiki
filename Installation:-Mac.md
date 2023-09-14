@@ -1,4 +1,4 @@
-### MAC APP Installation (currently prefered)
+### MAC APP Installation (currently preferred)
 Scrypted NVR on Mac must install the [Install](https://docs.scrypted.app/desktop-application.html) or [Migrate](https://docs.scrypted.app/migration.html#migrating-to-the-desktop-application) to the Desktop Application.
 
 
