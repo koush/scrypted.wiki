@@ -3,6 +3,7 @@ Scrypted NVR on Windows must install the [Install](https://docs.scrypted.app/des
 
 ***
 
+
 ### Command Line Installation
 
 This [script](https://github.com/koush/scrypted/blob/main/install/local/install-scrypted-dependencies-win.ps1) will download all the dependencies, including Node.js, Additional Tools for Node.js, Python, and install Scrypted as a service.
