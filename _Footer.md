@@ -1,0 +1,1 @@
+[Scrypted Docs](https://docs.scrypted.app) have moved. Please visit https://docs.scrypted.app.
