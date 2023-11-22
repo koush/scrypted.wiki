@@ -25,4 +25,4 @@ Set your GPU Memory as high as possible.
 
 ## 2. Installation
 
-Your Raspberry Pi is now ready. Continue with one of the generic [Linux Installation](https://github.com/koush/scrypted/blob/main/README.md#installation) options.
+Your Raspberry Pi is now ready. Continue with the [Linux - Docker Compose Installation](https://github.com/koush/scrypted/wiki/Installation:-Docker-Compose-Linux).
