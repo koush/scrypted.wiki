@@ -3,7 +3,6 @@ Scrypted docker images are available as alternative tags that can reduce the siz
 * koush/scrypted:`latest` (`full`)
 * koush/scrypted:`beta` (`full`)
 * koush/scrypted:`lite`
-* koush/scrypted:`thin`
 
 Most plugins are written in node.js, but some are written in Python. Most plugins rely on `ffmpeg`, but some use `Gstreamer`. The `lite` and `thin` builds remove those dependencies optionally.
 
